@@ -1,0 +1,22 @@
+# Rohdaten (nicht versionieren)
+monster_data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# LLM-Transformation: lokale Laufzeitdaten
+# data/ enthaelt SRD-Textauszuege und wird bei Bedarf mit extract.py neu erzeugt
+llm_transform/data/
+llm_transform/logs/*
+!llm_transform/logs/.gitkeep
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

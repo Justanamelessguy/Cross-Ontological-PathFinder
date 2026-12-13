@@ -1,0 +1,36 @@
+# Zentrale Konfiguration fuer die LLM-assisted Transformation (Kategorie 3).
+# Jede Variante der Ablation ist eine Aenderung HIER, nicht im Code.
+
+model:
+  name: "llama3.1:8b"               # Hauptmodell: Nachfolger von Llama 3 8B aus der Quelle
+                                    # (Reliability-Aware Structured Generation, ACM 2026).
+                                    # Quelle nutzt `llama3:8b` (Q4_0, Digest 365c0bd3c000).
+                                    # Modell-Digest pro Lauf im Log festhalten (`ollama list`).
+  comparison_models:                # Vergleichslaeufe: nur `name` tauschen, Rest identisch.
+    - "llama3:8b"                   # Modell der Quelle, zur Einordnung der neueren Version
+    # ERWEITERUNG: "qwen2.5:7b" (gilt als stark bei JSON/strukturierter Ausgabe)
+  host: "http://localhost:11434"
+  options:
+    temperature: 0
+    seed: 42
+    num_ctx: 8192                   # bewusst erhoehen; Ollama-Standard ist klein
+
+pipeline:
+  strategy: zero_shot               # BASIS.
+                                    # ERWEITERUNG: few_shot, few_shot_rules
+                                    # (Grund: Wirkung von Beispielen und Regelwissen messen)
+  max_tries: 0                      # BASIS: kein Repair.
+                                    # ERWEITERUNG: 2 (Validator-Fehlermeldung zurueck an das LLM)
+  use_candidates: false             # BASIS: freie Generierung.
+                                    # ERWEITERUNG: Auswahl aus Standard-Monsterfaehigkeiten
+  anonymize: true                   # Monstername nie im Prompt.
+                                    # Name-Bias-Test: false (nur als eigene, markierte Variante)
+
+paths:
+  dnd_data: "../monster_data/full_dataset/dnd35_expanded"
+  pf2e_data: "../monster_data/full_dataset/pf2e"
+  cases: "cases.csv"
+  cases_extracted: "data/cases_extracted.jsonl"
+  schema: "schema/ability.schema.json"
+  runs_log: "logs/runs.jsonl"
+  review_dir: "review"              # je Reviewer eine CSV (review_<run_id>_<name>.csv)

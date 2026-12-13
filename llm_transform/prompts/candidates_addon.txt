@@ -1,0 +1,4 @@
+Library of standard PF2e monster abilities:
+{candidates}
+
+If the source ability corresponds to one of these library abilities, set "candidate_id" to its id. The library entry will then replace your ability fields, so fill the other fields with your best guess. If no library ability matches, set "candidate_id" to "none" and describe the ability yourself.

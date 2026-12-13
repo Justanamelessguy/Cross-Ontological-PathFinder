@@ -1,0 +1,43 @@
+# Varianten der Ablation. Jede Variante ueberschreibt NUR, was sie von config.yaml unterscheidet.
+# Aufruf:  run.py --variant repair     |     run.py --all-variants
+# Erlaubte Schluessel unter "set": strategy, max_tries, anonymize, use_candidates, model
+#
+# Regel: pro Variante genau EINE inhaltliche Aenderung gegenueber ihrer Vorstufe
+# (siehe "after" in criteria.yaml). enabled: false = noch nicht umgesetzt, wird uebersprungen.
+
+variants:
+  baseline:
+    enabled: true
+    note: "Zero-Shot, kein Repair, Name maskiert (Ausgangspunkt)"
+    set: {}
+
+  repair:
+    enabled: true
+    note: "Stufe 3: Validator-Fehlermeldung geht zurueck ans Modell (max. 2 Wiederholungen)"
+    set: {max_tries: 2}
+
+  few_shot:
+    enabled: true           # Beispiele aus library/examples_dev.json (derzeit demo, siehe library/README.md)
+    note: "Stufe 1: 2-3 geloeste Beispiele im Prompt"
+    set: {strategy: few_shot}
+
+  few_shot_rules:
+    enabled: true           # Beispiele plus library/pf2e_rules.md (derzeit demo)
+    note: "Stufe 2: Beispiele plus kurzes PF2e-Regelwissen/Benchmarks"
+    set: {strategy: few_shot_rules}
+
+  candidates:
+    enabled: true           # Bibliothek library/candidates.json (derzeit demo)
+    note: "Stufe 4: Auswahl aus Kandidatenliste"
+    set: {use_candidates: true}
+
+  no_name:
+    enabled: true
+    note: "Sensitivitaet: Monstername im Prompt belassen (Name-Bias-Test)"
+    set: {anonymize: false}
+
+  llama3:
+    enabled: true
+    note: "Sensitivitaet: Modell der Quelle (llama3:8b), muss mit `ollama pull llama3:8b` installiert sein"
+    set: {model: "llama3:8b"}
+

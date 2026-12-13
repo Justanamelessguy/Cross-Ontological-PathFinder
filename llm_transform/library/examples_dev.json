@@ -1,0 +1,109 @@
+{
+  "_info": "Gesloeste Beispiele fuer die Strategien few_shot und few_shot_rules. Format und Regeln: library/README.md. status=demo heisst: Entwurf von der KI, NICHT geprueft, nicht fuer Ergebnisse im Bericht verwenden.",
+  "examples": [
+    {
+      "id": "ex-ghoul-paralysis",
+      "status": "demo",
+      "reviewed_by": "",
+      "monster": "ghoul",
+      "source": {
+        "attribute": "Special Attacks",
+        "value": "paralysis",
+        "stat_block": {
+          "Size/Type": "Medium Undead",
+          "Special Attacks": "Ghoul fever, paralysis",
+          "Special Qualities": "Darkvision 60 ft., undead traits, +2 turn resistance",
+          "Full Attack": "Bite +2 melee (1d6+1 plus paralysis) and 2 claws +0 melee (1d3 plus paralysis)"
+        },
+        "text": "Paralysis (Ex) Those hit by a ghoul's bite or claw attack must succeed on a DC 12 Fortitude save or be paralyzed for 1d4+1 rounds. Elves have immunity to this paralysis. The save DC is Charisma-based."
+      },
+      "answer": {
+        "status": "mapped",
+        "ability": {
+          "name": "Paralysis",
+          "action_type": "passive",
+          "traits": ["incapacitation"],
+          "frequency": "",
+          "requirements": "",
+          "trigger": "The creature hits with its jaws or claw Strike.",
+          "effect": "The target must succeed at a [[DC_1]] Fortitude save or be paralyzed for [[DURATION_1]]. Elves are immune to this effect.",
+          "saving_throw": "Fortitude",
+          "slots": [
+            {"id": "DC_1", "kind": "dc", "damage_type": "", "hint": "a standard save DC for the creature's level"},
+            {"id": "DURATION_1", "kind": "duration", "damage_type": "", "hint": "a few rounds"}
+          ]
+        },
+        "preserved_function": "A hit with bite or claw can paralyze the target on a failed Fortitude save for a short time; elves stay immune.",
+        "unmappable_reason": ""
+      }
+    },
+    {
+      "id": "ex-wolf-trip",
+      "status": "demo",
+      "reviewed_by": "",
+      "monster": "wolf",
+      "source": {
+        "attribute": "Special Attacks",
+        "value": "Trip",
+        "stat_block": {
+          "Size/Type": "Medium Animal",
+          "Special Attacks": "Trip",
+          "Special Qualities": "Low-light vision, scent",
+          "Full Attack": "Bite +3 melee (1d6+1)"
+        },
+        "text": "Trip (Ex) A wolf that hits with a bite attack can attempt to trip the opponent (+1 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the wolf."
+      },
+      "answer": {
+        "status": "mapped",
+        "ability": {
+          "name": "Knockdown",
+          "action_type": "free-action",
+          "traits": [],
+          "frequency": "",
+          "requirements": "",
+          "trigger": "The creature hits with its jaws Strike.",
+          "effect": "The creature attempts to Trip the target without spending an action.",
+          "saving_throw": "",
+          "slots": []
+        },
+        "preserved_function": "A bite that hits can knock the target prone as a free action; the D&D rule about a failed trip attempt has no PF2e counterpart and is dropped.",
+        "unmappable_reason": ""
+      }
+    },
+    {
+      "id": "ex-bralani-spell-like",
+      "status": "demo",
+      "reviewed_by": "",
+      "monster": "bralani",
+      "source": {
+        "attribute": "Special Attacks",
+        "value": "Spell-like abilities",
+        "stat_block": {
+          "Size/Type": "Medium Outsider (Chaotic, Extraplanar, Good)",
+          "Special Attacks": "Spell-like abilities, whirlwind blast",
+          "Special Qualities": "Alternate form, damage reduction 10/cold iron or evil, darkvision 60 ft., spell resistance 17, tongues",
+          "Full Attack": "+1 holy scimitar +11/+6 melee (1d6+4/18-20)"
+        },
+        "text": "Spell-Like Abilities At will\u2014 blur, charm person (DC 13), gust of wind (DC 14), mirror image, wind wall; 2/day\u2014 lightning bolt (DC 15), cure serious wounds (DC 15). Caster level 6th. The save DCs are Charisma-based."
+      },
+      "answer": {
+        "status": "mapped",
+        "ability": {
+          "name": "Divine Innate Spells",
+          "action_type": "passive",
+          "traits": ["divine"],
+          "frequency": "at will and twice per day",
+          "requirements": "",
+          "trigger": "",
+          "effect": "The creature can cast these spells innately with a single spell DC of [[DC_1]]. At will: blur, charm, gust of wind, mirror image, wall of wind. Twice per day each: lightning bolt, heal.",
+          "saving_throw": "",
+          "slots": [
+            {"id": "DC_1", "kind": "dc", "damage_type": "", "hint": "one spell DC used for all of the creature's spells"}
+          ]
+        },
+        "preserved_function": "The creature has the same list of spells with the same frequencies, cast innately; the many separate D&D save DCs become one PF2e spell DC.",
+        "unmappable_reason": ""
+      }
+    }
+  ]
+}

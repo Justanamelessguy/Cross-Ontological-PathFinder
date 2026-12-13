@@ -1,0 +1,49 @@
+# Kennzahlen, Schwellen und Eskalationsregeln. VOR der Auswertung festlegen, danach nicht mehr
+# aendern (jeder Lauf speichert einen Hash dieser Dateien; evaluate.py warnt bei Abweichung).
+#
+# Die Schwellen sind Vorschlaege (Stand 13.12.2026, nach dem 5-Faelle-Pilot) und mit dem
+# Team zu bestaetigen.
+
+# Schwellen gelten erst ab dieser Anzahl bewerteter Faelle; darunter nur Information.
+min_cases: 30
+
+# Kennzahlen.
+#  source: validator -> Anteil Faelle mit Validator-Status "ok" (automatisch)
+#  source: review    -> Anteil der Antworten in "good" bei der gleichnamigen Rubrik-Frage (Review)
+#  threshold         -> Zielwert; darunter wird Eskalation ausgeloest. Weglassen = nur Information.
+metrics:
+  validator_ok:        {source: validator, threshold: 0.80}
+  function_preserved:  {source: review, good: [ja], threshold: 0.60}
+  rules_correct:       {source: review, good: [ja], threshold: 0.70}
+  no_invention:        {source: review, good: [ja], threshold: 0.80}
+  mapping_decision_ok: {source: review, good: [ja]}
+
+# Eskalation: Variante "variant" wird getestet, wenn bei "after" mindestens eine der
+# Kennzahlen aus "trigger_any" unter ihrer Schwelle liegt. Erfolg: Verbesserung gegenueber
+# "after" um mindestens min_gain (0.10 = 10 Prozentpunkte) bei den Kennzahlen aus "measure"
+# ("trigger" = die ausloesenden), ohne Rueckgang (mehr als tolerance) bei "no_drop".
+# (Der Schluessel darf nicht "on" heissen: YAML liest das als true.)
+escalation:
+  - variant: repair
+    after: baseline
+    trigger_any: [validator_ok]
+    success: {measure: [validator_ok], min_gain: 0.10, no_drop: [function_preserved], tolerance: 0.05}
+
+  - variant: few_shot
+    after: baseline
+    trigger_any: [rules_correct, function_preserved]
+    success: {measure: trigger, min_gain: 0.10}
+
+  - variant: few_shot_rules
+    after: few_shot
+    trigger_any: [rules_correct]
+    success: {measure: [rules_correct], min_gain: 0.10}
+
+  - variant: candidates
+    after: few_shot_rules
+    trigger_any: [no_invention]
+    success: {measure: [no_invention], min_gain: 0.10}
+
+# Laufen immer, unabhaengig von Schwellen (Sensitivitaetsanalysen).
+sensitivity: [no_name, llama3]
+

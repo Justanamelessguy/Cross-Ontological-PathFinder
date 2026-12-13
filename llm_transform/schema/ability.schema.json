@@ -1,0 +1,109 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PF2e ability (LLM output, category 3)",
+  "description": "Output of the LLM per source ability. The LLM delivers structure and text only, NO balance numbers (damage, DC, healing, duration, resistance values). Numbers are written as placeholders [[ID]] in the text and described in 'slots'; the values are filled in later from the tables. All fields are required; use an empty string or empty list where a field does not apply. All text must be in English. (Conditional rules such as placeholders matching slots are checked by validate.py, not by this schema.)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "ability", "preserved_function", "unmappable_reason"],
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": ["mapped", "unmappable"],
+      "description": "mapped = there is a sensible PF2e equivalent; unmappable = there is none (then leave the ability fields empty and fill unmappable_reason)."
+    },
+    "ability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name", "action_type", "traits", "frequency", "requirements",
+        "trigger", "effect", "saving_throw", "slots"
+      ],
+      "properties": {
+        "name": { "type": "string" },
+        "action_type": {
+          "type": "string",
+          "enum": [
+            "", "passive", "free-action", "reaction",
+            "one-action", "two-actions", "three-actions"
+          ],
+          "description": "Empty only when status is unmappable."
+        },
+        "traits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "attack", "concentrate", "manipulate", "move", "flourish", "press",
+              "open", "rage", "auditory", "visual", "olfactory", "emotion",
+              "fear", "mental", "incapacitation", "death", "healing", "poison",
+              "disease", "curse", "arcane", "divine", "occult", "primal",
+              "magical", "evocation", "necromancy", "enchantment", "illusion",
+              "transmutation", "conjuration", "abjuration", "divination",
+              "fire", "cold", "acid", "electricity", "sonic", "force"
+            ]
+          },
+          "description": "Only traits that really apply."
+        },
+        "frequency": {
+          "type": "string",
+          "description": "E.g. 'once per day', 'once per round'. Empty if none."
+        },
+        "requirements": { "type": "string" },
+        "trigger": { "type": "string" },
+        "effect": {
+          "type": "string",
+          "description": "Effect text without balance numbers. Write numbers as placeholders [[ID]], e.g. [[DAMAGE_1]]."
+        },
+        "saving_throw": {
+          "type": "string",
+          "enum": ["", "Fortitude", "Reflex", "Will"],
+          "description": "Only the kind of save; the DC is a slot of kind dc."
+        },
+        "slots": {
+          "type": "array",
+          "description": "One entry per placeholder [[ID]] used in effect, trigger or requirements.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "kind", "damage_type", "hint"],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Z]+_[0-9]+$",
+                "description": "E.g. DAMAGE_1, DC_1."
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "damage", "dc", "healing", "duration", "range",
+                  "resistance", "weakness", "other"
+                ]
+              },
+              "damage_type": {
+                "type": "string",
+                "enum": [
+                  "", "slashing", "piercing", "bludgeoning", "fire", "cold",
+                  "acid", "electricity", "sonic", "poison", "mental", "force",
+                  "positive", "negative", "bleed", "precision"
+                ],
+                "description": "Only for damage, resistance or weakness; otherwise empty."
+              },
+              "hint": {
+                "type": "string",
+                "description": "Short English phrase in words only, no digits, saying how large the number should be relative to the creature, e.g. 'about one claw strike'."
+              }
+            }
+          }
+        }
+      }
+    },
+    "preserved_function": {
+      "type": "string",
+      "description": "One sentence: which function of the D&D ability is preserved."
+    },
+    "unmappable_reason": {
+      "type": "string",
+      "description": "Required when status is unmappable, otherwise an empty string."
+    }
+  }
+}

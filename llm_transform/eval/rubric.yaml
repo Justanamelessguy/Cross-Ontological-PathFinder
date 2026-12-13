@@ -1,0 +1,37 @@
+# Bewertungsrubrik fuer das menschliche Review.
+# Aenderungen hier wirken auf review_sheet.py, agreement.py, summarize.py und evaluate.py.
+# review/rubric.md wird daraus automatisch erzeugt (nicht von Hand aendern).
+#
+# Neue Frage = neuer Eintrag unter "questions" (Name ohne Leerzeichen).
+# "values" sind die erlaubten Antworten (Kleinbuchstaben). Leere Zelle = nicht bewertbar.
+
+intro: |
+  Bewertet wird der Output des Modells gegen die D&D-3.5-Quelle (Spalte `source_text`).
+  Unabhaengig bewerten, nicht mit dem anderen Reviewer sprechen. Leere Zelle = nicht bewertbar.
+  PF2e-Regeln bei Unsicherheit nachschlagen: https://2e.aonprd.com
+
+questions:
+  function_preserved:
+    values: [ja, teilweise, nein]
+    text: >-
+      Tut die PF2e-Faehigkeit am Tisch dasselbe wie die D&D-Faehigkeit?
+      ja = gleiche Funktion; teilweise = Kern erhalten, aber etwas Wichtiges fehlt oder
+      kommt dazu; nein = andere Funktion. Bei result_status=unmappable leer lassen.
+  rules_correct:
+    values: [ja, nein]
+    text: >-
+      Sind die PF2e-Angaben plausibel: Aktionstyp, Traits, Schadensart, Rettungswurf-Art?
+  no_invention:
+    values: [ja, nein]
+    text: >-
+      Steht nichts im Output, was die Quelle nicht hergibt (erfundene Effekte, Bedingungen,
+      Haeufigkeiten)? ja = nichts erfunden.
+  mapping_decision_ok:
+    values: [ja, nein]
+    text: >-
+      Ist die Entscheidung mapped bzw. unmappable angemessen? Bei unmappable: Ist der Grund richtig?
+
+footer: |
+  Zahlen (Schaden, DC) werden NICHT bewertet, die kommen aus den Tabellen.
+  Platzhalter wie [[DAMAGE_1]] sind gewollt und kein Fehler.
+  Freitext in `comment`: kurz begruenden, besonders bei "nein" und "teilweise".

@@ -1,0 +1,6 @@
+case_id,monster_id,source_attribute,source_value,split,intended_concept,status
+troll-01,troll,Special Attacks,Rend 2d6+9,dev,Folgeangriff nach zwei Klauentreffern,proposed
+troll-02,troll,Special Qualities,regeneration 5,dev,Regeneration mit Deaktivierung durch Feuer/Saeure,proposed
+zelekhut-01,zelekhut,Special Attacks,Spell-like abilities,dev,Zauberaehnliche Faehigkeiten mit Haeufigkeiten,proposed
+zelekhut-02,zelekhut,Special Qualities,damage reduction 10/chaotic,dev,Schadensreduktion mit Umgehung,proposed
+zombie-01,zombie,Special Qualities,Single actions only,dev,Eingeschraenkte Aktionen,proposed
