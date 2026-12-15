@@ -18,6 +18,7 @@ keine belastbaren Zahlen). Alle Daten in `library/` sind noch `demo` (KI-Entwurf
 | Beispiele, Regelkarte, Standardfähigkeiten liefern | [`library/README.md`](library/README.md) |
 | testen, bewerten, Schwellen/Varianten ändern | [`eval/README.md`](eval/README.md) |
 | wissen, welche Quellen wir wofür belegen können | [`QUELLEN.md`](QUELLEN.md) |
+| Stand vor Feedback-Update (Archiv für Präsentation) | [`BERICHT_stand_vor_feedback.md`](BERICHT_stand_vor_feedback.md) |
 
 ## Ablauf
 
