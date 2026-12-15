@@ -57,7 +57,13 @@ CASES = [
     ),
     (
         "Fehler: Slot ohne Platzhalter",
-        mutate(VALID_MAPPED, lambda o: o["ability"].update(effect="Reisst am Ziel.")),
+        mutate(
+            VALID_MAPPED,
+            lambda o: (
+                o["ability"].update(effect="Reisst am Ziel."),
+                o["ability"]["mechanics"].update(damage_effects=[]),
+            ),
+        ),
         "slot_without_placeholder",
     ),
     (
@@ -74,6 +80,55 @@ CASES = [
         "Fehler: Schema (falscher Aktionstyp)",
         mutate(VALID_MAPPED, lambda o: o["ability"].update(action_type="bonus")),
         "schema:",
+    ),
+    (
+        "Fehler: Slot ohne meaning",
+        mutate(VALID_MAPPED, lambda o: o["ability"]["slots"][0].update(meaning="")),
+        "slot_missing_meaning",
+    ),
+    (
+        "Fehler: Slot zu frueh resolved",
+        mutate(VALID_MAPPED, lambda o: o["ability"]["slots"][0].update(resolution_status="resolved")),
+        "slot_resolved_too_early",
+    ),
+    (
+        "Fehler: Platzhalter nur in mechanics.range",
+        mutate(
+            VALID_MAPPED,
+            lambda o: (
+                o["ability"].update(effect="Reisst am Ziel.", slots=[]),
+                o["ability"]["mechanics"].update(range="[[RANGE_1]]", damage_effects=[]),
+            ),
+        ),
+        "placeholder_without_slot",
+    ),
+    (
+        "Fehler: Zahl in mechanics.area",
+        mutate(VALID_MAPPED, lambda o: o["ability"]["mechanics"].update(area="30 feet cone")),
+        "number_leak",
+    ),
+    (
+        "Fehler: unmappable mit gefuelltem mechanics",
+        mutate(
+            VALID_UNMAPPABLE,
+            lambda o: o["ability"]["mechanics"].update(targets="one creature"),
+        ),
+        "unmappable_but_ability_filled",
+    ),
+    (
+        "Fehler: Zahl in slot.meaning",
+        mutate(VALID_MAPPED, lambda o: o["ability"]["slots"][0].update(meaning="about 2d6 damage")),
+        "number_leak",
+    ),
+    (
+        "Fehler: Condition ohne Name",
+        mutate(
+            VALID_MAPPED,
+            lambda o: o["ability"]["mechanics"].update(
+                conditions=[{"name": "", "value": "", "duration": "[[DURATION_1]]"}]
+            ),
+        ),
+        "condition_missing_name",
     ),
 ]
 

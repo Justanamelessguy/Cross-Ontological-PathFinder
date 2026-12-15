@@ -22,6 +22,12 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent  # .../llm_transform
 BOILERPLATE = "The Hypertext d20 SRD"
 CONTEXT_KEYS = ["Size/Type", "Special Attacks", "Special Qualities", "Full Attack", "Space/Reach"]
+# Metadaten aus cases.csv (IDs + Kategorie). Gehen NICHT ins LLM-Prompt (siehe context.py).
+META_KEYS = (
+    "case_id", "monster_id", "source_creature_id", "target_creature_id",
+    "source_ability_id", "mapping_category", "split", "status",
+    "source_attribute", "source_value", "intended_concept",
+)
 
 
 def clean(text: str) -> str:
@@ -42,8 +48,7 @@ def load_monster(dnd_dir: Path, monster_id: str) -> dict:
 
 def build_case(row: dict, dnd_dir: Path) -> dict:
     flags = []
-    base = {k: row[k] for k in ("case_id", "monster_id", "split", "status",
-                                "source_attribute", "source_value", "intended_concept")}
+    base = {k: row.get(k, "") for k in META_KEYS}
     try:
         monster = load_monster(dnd_dir, row["monster_id"])
     except FileNotFoundError:

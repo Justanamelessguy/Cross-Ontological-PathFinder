@@ -16,7 +16,11 @@ metrics:
   function_preserved:  {source: review, good: [ja], threshold: 0.60}
   rules_correct:       {source: review, good: [ja], threshold: 0.70}
   no_invention:        {source: review, good: [ja], threshold: 0.80}
-  mapping_decision_ok: {source: review, good: [ja]}
+  # Feedback: mapped/unmappable feiner bewerten (nicht pauschal Ablehnung belohnen).
+  mapping_outcome:
+    source: review
+    good: [correctly_mapped, correctly_rejected]
+    threshold: 0.70
 
 # Eskalation: Variante "variant" wird getestet, wenn bei "after" mindestens eine der
 # Kennzahlen aus "trigger_any" unter ihrer Schwelle liegt. Erfolg: Verbesserung gegenueber

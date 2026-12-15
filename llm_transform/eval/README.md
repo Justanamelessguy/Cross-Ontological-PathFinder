@@ -4,7 +4,7 @@ Alles in diesem Ordner ist fuer die Person gedacht, die testet und bewertet.
 
 | Datei | Wofuer | Wirkt auf |
 |---|---|---|
-| `rubric.yaml` | Review-Fragen und erlaubte Antworten | `review_sheet.py`, `agreement.py`, `summarize.py`, `evaluate.py`, `review/rubric.md` (wird erzeugt) |
+| `rubric.yaml` | Review-Fragen und erlaubte Antworten (inkl. `mapping_outcome`) | `review_sheet.py`, `agreement.py`, `summarize.py`, `evaluate.py`, `review/rubric.md` (wird erzeugt) |
 | `variants.yaml` | Varianten der Ablation (jede aendert nur Strategie, max_tries, anonymize, use_candidates oder Modell) | `run.py --variant X`, `run.py --all-variants` |
 | `criteria.yaml` | Kennzahlen, Schwellen, Eskalationsregeln, Mindestanzahl Faelle | `evaluate.py` |
 
@@ -34,6 +34,7 @@ Alles in diesem Ordner ist fuer die Person gedacht, die testet und bewertet.
 - Schwellen gelten erst ab `min_cases` bewerteten Faellen (darunter nur Information).
 - Anpassungen nur anhand von `dev`-Faellen; `test`-Faelle einmal am Ende (`--split test`).
 - Nach Aenderung der Rubrik: neue Review-Vorlagen erzeugen (bestehende Dateien bleiben unveraendert).
+- `mapping_outcome` ersetzt das fruehere ja/nein `mapping_decision_ok`. Alte Review-CSVs mit der alten Spalte sind mit der neuen Kennzahl nicht vergleichbar.
 
 ## Weitere Dateien, die ohne Code aenderbar sind
 

@@ -27,8 +27,8 @@ variants:
     set: {strategy: few_shot_rules}
 
   candidates:
-    enabled: true           # Bibliothek library/candidates.json (derzeit demo)
-    note: "Stufe 4: Auswahl aus Kandidatenliste"
+    enabled: false          # aus: Demo-Bibliothek nicht in Laeufen; Code/JSON bleiben
+    note: "Stufe 4: Auswahl aus Kandidatenliste (deaktiviert, use_candidates nur hier true)"
     set: {use_candidates: true}
 
   no_name:

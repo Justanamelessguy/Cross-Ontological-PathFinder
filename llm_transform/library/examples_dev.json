@@ -22,16 +22,55 @@
         "ability": {
           "name": "Paralysis",
           "action_type": "passive",
-          "traits": ["incapacitation"],
+          "traits": [
+            "incapacitation"
+          ],
           "frequency": "",
           "requirements": "",
           "trigger": "The creature hits with its jaws or claw Strike.",
           "effect": "The target must succeed at a [[DC_1]] Fortitude save or be paralyzed for [[DURATION_1]]. Elves are immune to this effect.",
           "saving_throw": "Fortitude",
           "slots": [
-            {"id": "DC_1", "kind": "dc", "damage_type": "", "hint": "a standard save DC for the creature's level"},
-            {"id": "DURATION_1", "kind": "duration", "damage_type": "", "hint": "a few rounds"}
-          ]
+            {
+              "id": "DC_1",
+              "kind": "dc",
+              "damage_type": "",
+              "hint": "a standard save DC for the creature's level",
+              "meaning": "Fortitude DC of the paralysis",
+              "resolution_status": "pending",
+              "required": true
+            },
+            {
+              "id": "DURATION_1",
+              "kind": "duration",
+              "damage_type": "",
+              "hint": "a few rounds",
+              "meaning": "duration of the paralysis",
+              "resolution_status": "pending",
+              "required": true
+            }
+          ],
+          "mechanics": {
+            "targets": "one creature hit by the jaws or claw Strike",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "unaffected",
+              "failure": "paralyzed for [[DURATION_1]]",
+              "critical_failure": ""
+            },
+            "conditions": [
+              {
+                "name": "paralyzed",
+                "value": "",
+                "duration": "[[DURATION_1]]"
+              }
+            ],
+            "damage_effects": [],
+            "immunities_exceptions": "Elves are immune to this paralysis",
+            "restrictions": ""
+          }
         },
         "preserved_function": "A hit with bite or claw can paralyze the target on a failed Fortitude save for a short time; elves stay immune.",
         "unmappable_reason": ""
@@ -64,7 +103,28 @@
           "trigger": "The creature hits with its jaws Strike.",
           "effect": "The creature attempts to Trip the target without spending an action.",
           "saving_throw": "",
-          "slots": []
+          "slots": [],
+          "mechanics": {
+            "targets": "one creature hit by the jaws Strike",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [
+              {
+                "name": "prone",
+                "value": "",
+                "duration": ""
+              }
+            ],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
         },
         "preserved_function": "A bite that hits can knock the target prone as a free action; the D&D rule about a failed trip attempt has no PF2e counterpart and is dropped.",
         "unmappable_reason": ""
@@ -84,22 +144,47 @@
           "Special Qualities": "Alternate form, damage reduction 10/cold iron or evil, darkvision 60 ft., spell resistance 17, tongues",
           "Full Attack": "+1 holy scimitar +11/+6 melee (1d6+4/18-20)"
         },
-        "text": "Spell-Like Abilities At will\u2014 blur, charm person (DC 13), gust of wind (DC 14), mirror image, wind wall; 2/day\u2014 lightning bolt (DC 15), cure serious wounds (DC 15). Caster level 6th. The save DCs are Charisma-based."
+        "text": "Spell-Like Abilities At will— blur, charm person (DC 13), gust of wind (DC 14), mirror image, wind wall; 2/day— lightning bolt (DC 15), cure serious wounds (DC 15). Caster level 6th. The save DCs are Charisma-based."
       },
       "answer": {
         "status": "mapped",
         "ability": {
           "name": "Divine Innate Spells",
           "action_type": "passive",
-          "traits": ["divine"],
+          "traits": [
+            "divine"
+          ],
           "frequency": "at will and twice per day",
           "requirements": "",
           "trigger": "",
           "effect": "The creature can cast these spells innately with a single spell DC of [[DC_1]]. At will: blur, charm, gust of wind, mirror image, wall of wind. Twice per day each: lightning bolt, heal.",
           "saving_throw": "",
           "slots": [
-            {"id": "DC_1", "kind": "dc", "damage_type": "", "hint": "one spell DC used for all of the creature's spells"}
-          ]
+            {
+              "id": "DC_1",
+              "kind": "dc",
+              "damage_type": "",
+              "hint": "one spell DC used for all of the creature's spells",
+              "meaning": "innate spell save DC",
+              "resolution_status": "pending",
+              "required": true
+            }
+          ],
+          "mechanics": {
+            "targets": "as the individual spell",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": "cast as innate spells with the listed frequencies"
+          }
         },
         "preserved_function": "The creature has the same list of spells with the same frequencies, cast innately; the many separate D&D save DCs become one PF2e spell DC.",
         "unmappable_reason": ""

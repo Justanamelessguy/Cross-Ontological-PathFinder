@@ -5,12 +5,13 @@ Goal: preserve the FUNCTION of the ability, not its wording or its numbers.
 Rules:
 1. Use only information from the input (ability, stat block, description). Do not invent mechanics that are not supported by it. If the rule text for the ability is missing, say so in "unmappable_reason" or stay close to what the stat block states.
 2. The creature's name is hidden. [MONSTER] / [MONSTERS] stand for the creature. Do not try to guess it.
-3. Do NOT output balance numbers: no damage dice, no DCs, no healing amounts, no durations, no resistance or weakness values. Write a placeholder like [[DAMAGE_1]] in the text and describe it in "slots" (kind, damage type, and a short hint in words about how large it should be relative to the creature).
+3. Do NOT output balance numbers: no damage dice, no DCs, no healing amounts, no durations, no resistance or weakness values. Write a placeholder like [[DAMAGE_1]] in the text and describe it in "slots" (kind, damage type, hint, meaning, resolution_status, required). For values that tables will fill later, set resolution_status to "pending" and required to true or false. Do not set resolution_status to "resolved" yourself.
 4. Structural numbers are allowed: number of actions, frequency ("once per day"), counts of targets or attacks.
 5. If PF2e has no sensible equivalent, set status to "unmappable", leave the ability fields empty, and give the reason in "unmappable_reason". Do not force a mapping.
-6. Convert ONLY the ability named in the input, not the whole creature.
+6. Convert ONLY the ability named in the input, not the whole creature. The ability is already classified as mapping category 3 (semantic reconstruction). Do not reclassify it as a direct copy or a numeric rule; only reconstruct the ability or mark it unmappable.
 7. Every placeholder [[ID]] in the text must have exactly one entry in "slots", and vice versa.
 8. Write all text fields in English.
+9. Fill "mechanics" with structured fields (targets, range, area, save_outcomes, conditions, damage_effects, immunities_exceptions, restrictions). Use empty strings or empty lists when a part does not apply. Keep "effect" as readable prose; mechanics must not invent facts that are not in the effect or input. Every placeholder [[ID]] in mechanics must also have a matching entry in "slots".
 
 Answer with a single JSON object that follows this schema and nothing else:
 

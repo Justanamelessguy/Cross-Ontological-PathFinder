@@ -26,12 +26,24 @@ questions:
     text: >-
       Steht nichts im Output, was die Quelle nicht hergibt (erfundene Effekte, Bedingungen,
       Haeufigkeiten)? ja = nichts erfunden.
-  mapping_decision_ok:
-    values: [ja, nein]
+  mapping_outcome:
+    values:
+      - correctly_mapped
+      - correctly_rejected
+      - incorrectly_mapped
+      - incorrectly_rejected
+      - partially_mapped
     text: >-
-      Ist die Entscheidung mapped bzw. unmappable angemessen? Bei unmappable: Ist der Grund richtig?
+      Qualitaet der Mapping-Entscheidung (gegen Quelle und PF2e-Sinn).
+      correctly_mapped = status=mapped und die Faehigkeit passt;
+      correctly_rejected = status=unmappable und die Ablehnung ist berechtigt;
+      incorrectly_mapped = gemappt, aber falsch oder erfunden;
+      incorrectly_rejected = unmappable, obwohl eine sinnvolle Entsprechung existiert;
+      partially_mapped = Kern stimmt, aber wichtige Teile fehlen oder sind falsch.
+      Eine der fuenf Antworten; leere Zelle = nicht bewertbar.
 
 footer: |
   Zahlen (Schaden, DC) werden NICHT bewertet, die kommen aus den Tabellen.
   Platzhalter wie [[DAMAGE_1]] sind gewollt und kein Fehler.
-  Freitext in `comment`: kurz begruenden, besonders bei "nein" und "teilweise".
+  mapping_outcome belohnt nicht pauschal unmappable: incorrectly_rejected zaehlt negativ.
+  Freitext in `comment`: kurz begruenden, besonders bei "nein", "teilweise" und negativem mapping_outcome.

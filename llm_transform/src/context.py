@@ -7,8 +7,10 @@ BASIS:       Quellfaehigkeit, Statblock-Felder, Beschreibung mit maskiertem Name
 ERWEITERUNG: PF2e-Level, Rolle, PF2e-Angriffe des Monsters (Teil 3),
              Benchmark-Werte, Kandidatenliste (siehe build_context, Parameter extra).
 
-Das LLM sieht NIE: monster_id, case_id, intended_concept, split, status, flags.
-(intended_concept ist die menschliche Loesungsidee und wuerde die Antwort verraten.)
+Das LLM sieht NIE: monster_id, case_id, intended_concept, split, status, flags,
+source_creature_id, target_creature_id, source_ability_id, mapping_category.
+(intended_concept ist die menschliche Loesungsidee und wuerde die Antwort verraten.
+IDs gehoeren nur ins Run-Log fuer die Evaluation, nicht in den Prompt.)
 
 Test (Repo-Root):  .\\.venv\\Scripts\\python.exe llm_transform\\src\\context.py
 """

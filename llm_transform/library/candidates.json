@@ -6,7 +6,9 @@
       "status": "demo",
       "reviewed_by": "",
       "name": "Rend",
-      "aliases": ["rend"],
+      "aliases": [
+        "rend"
+      ],
       "summary": "Extra automatic damage when two Strikes of the same kind hit the same enemy in a round.",
       "source_url": "https://2e.aonprd.com/MonsterAbilities.aspx?ID=30",
       "ability": {
@@ -19,8 +21,37 @@
         "effect": "The creature tears at the enemy and automatically deals [[DAMAGE_1]] to it.",
         "saving_throw": "",
         "slots": [
-          {"id": "DAMAGE_1", "kind": "damage", "damage_type": "slashing", "hint": "about the damage of one of the two Strikes"}
-        ]
+          {
+            "id": "DAMAGE_1",
+            "kind": "damage",
+            "damage_type": "slashing",
+            "hint": "about the damage of one of the two Strikes",
+            "meaning": "Rend bonus damage after two Strikes",
+            "resolution_status": "pending",
+            "required": true
+          }
+        ],
+        "mechanics": {
+          "targets": "the same enemy hit by two listed Strikes",
+          "range": "",
+          "area": "",
+          "save_outcomes": {
+            "critical_success": "",
+            "success": "",
+            "failure": "",
+            "critical_failure": ""
+          },
+          "conditions": [],
+          "damage_effects": [
+            {
+              "placeholder": "[[DAMAGE_1]]",
+              "damage_type": "slashing",
+              "when": "after two matching Strikes hit"
+            }
+          ],
+          "immunities_exceptions": "",
+          "restrictions": ""
+        }
       },
       "preserved_function": "Bonus damage after two successful claw-type hits on one enemy."
     },
@@ -29,19 +60,45 @@
       "status": "demo",
       "reviewed_by": "",
       "name": "Improved Grab",
-      "aliases": ["improved grab", "grab"],
+      "aliases": [
+        "improved grab",
+        "grab"
+      ],
       "summary": "A hit with the listed Strike lets the creature grab the target without spending an action.",
       "source_url": "",
       "ability": {
         "name": "Improved Grab",
         "action_type": "free-action",
-        "traits": ["attack"],
+        "traits": [
+          "attack"
+        ],
         "frequency": "",
         "requirements": "",
         "trigger": "The creature hits an enemy with the listed Strike.",
         "effect": "The creature automatically Grabs the enemy.",
         "saving_throw": "",
-        "slots": []
+        "slots": [],
+        "mechanics": {
+          "targets": "one creature hit by the listed Strike",
+          "range": "",
+          "area": "",
+          "save_outcomes": {
+            "critical_success": "",
+            "success": "",
+            "failure": "",
+            "critical_failure": ""
+          },
+          "conditions": [
+            {
+              "name": "grabbed",
+              "value": "",
+              "duration": ""
+            }
+          ],
+          "damage_effects": [],
+          "immunities_exceptions": "",
+          "restrictions": ""
+        }
       },
       "preserved_function": "A successful hit starts a grapple without a separate check."
     },
@@ -50,7 +107,10 @@
       "status": "demo",
       "reviewed_by": "",
       "name": "Knockdown",
-      "aliases": ["trip", "knockdown"],
+      "aliases": [
+        "trip",
+        "knockdown"
+      ],
       "summary": "A hit with the listed Strike lets the creature try to knock the target prone for free.",
       "source_url": "https://2e.aonprd.com/MonsterAbilities.aspx?ID=20",
       "ability": {
@@ -62,7 +122,28 @@
         "trigger": "The creature hits with the listed Strike.",
         "effect": "The creature attempts to Trip the target without spending an action.",
         "saving_throw": "",
-        "slots": []
+        "slots": [],
+        "mechanics": {
+          "targets": "one creature hit by the listed Strike",
+          "range": "",
+          "area": "",
+          "save_outcomes": {
+            "critical_success": "",
+            "success": "",
+            "failure": "",
+            "critical_failure": ""
+          },
+          "conditions": [
+            {
+              "name": "prone",
+              "value": "",
+              "duration": ""
+            }
+          ],
+          "damage_effects": [],
+          "immunities_exceptions": "",
+          "restrictions": ""
+        }
       },
       "preserved_function": "A hit can knock the target prone."
     },
@@ -71,22 +152,63 @@
       "status": "demo",
       "reviewed_by": "",
       "name": "Constrict",
-      "aliases": ["constrict"],
+      "aliases": [
+        "constrict"
+      ],
       "summary": "One action: damage to a creature the monster is holding.",
       "source_url": "",
       "ability": {
         "name": "Constrict",
         "action_type": "one-action",
-        "traits": ["attack"],
+        "traits": [
+          "attack"
+        ],
         "frequency": "",
         "requirements": "The creature has a target grabbed or restrained.",
         "trigger": "",
         "effect": "The creature squeezes the target and deals [[DAMAGE_1]] to it. The target can attempt a basic save at [[DC_1]].",
         "saving_throw": "Fortitude",
         "slots": [
-          {"id": "DAMAGE_1", "kind": "damage", "damage_type": "bludgeoning", "hint": "about the damage of one of the creature's melee Strikes"},
-          {"id": "DC_1", "kind": "dc", "damage_type": "", "hint": "a standard save DC for the creature's level"}
-        ]
+          {
+            "id": "DAMAGE_1",
+            "kind": "damage",
+            "damage_type": "bludgeoning",
+            "hint": "about the damage of one of the creature's melee Strikes",
+            "meaning": "Constrict damage while grabbed",
+            "resolution_status": "pending",
+            "required": true
+          },
+          {
+            "id": "DC_1",
+            "kind": "dc",
+            "damage_type": "",
+            "hint": "a standard save DC for the creature's level",
+            "meaning": "Constrict basic save DC",
+            "resolution_status": "pending",
+            "required": true
+          }
+        ],
+        "mechanics": {
+          "targets": "one grabbed or restrained creature",
+          "range": "",
+          "area": "",
+          "save_outcomes": {
+            "critical_success": "",
+            "success": "half damage or as basic save",
+            "failure": "full [[DAMAGE_1]]",
+            "critical_failure": ""
+          },
+          "conditions": [],
+          "damage_effects": [
+            {
+              "placeholder": "[[DAMAGE_1]]",
+              "damage_type": "bludgeoning",
+              "when": "on Constrict"
+            }
+          ],
+          "immunities_exceptions": "",
+          "restrictions": "requires the target to be grabbed or restrained"
+        }
       },
       "preserved_function": "Ongoing crushing damage to a held creature."
     },
@@ -95,21 +217,48 @@
       "status": "demo",
       "reviewed_by": "",
       "name": "Regeneration",
-      "aliases": ["regeneration"],
+      "aliases": [
+        "regeneration"
+      ],
       "summary": "Passive: heals every turn; switched off by named damage types.",
       "source_url": "",
       "ability": {
         "name": "Regeneration",
         "action_type": "passive",
-        "traits": ["healing"],
+        "traits": [
+          "healing"
+        ],
         "frequency": "",
         "requirements": "",
         "trigger": "",
         "effect": "The creature regains [[HEALING_1]] Hit Points at the start of each of its turns. This healing is deactivated for a turn if the creature takes damage of the listed deactivating types.",
         "saving_throw": "",
         "slots": [
-          {"id": "HEALING_1", "kind": "healing", "damage_type": "", "hint": "a sizeable fraction of the creature's Hit Points per turn"}
-        ]
+          {
+            "id": "HEALING_1",
+            "kind": "healing",
+            "damage_type": "",
+            "hint": "a sizeable fraction of the creature's Hit Points per turn",
+            "meaning": "regeneration Hit Points per turn",
+            "resolution_status": "pending",
+            "required": true
+          }
+        ],
+        "mechanics": {
+          "targets": "self",
+          "range": "",
+          "area": "",
+          "save_outcomes": {
+            "critical_success": "",
+            "success": "",
+            "failure": "",
+            "critical_failure": ""
+          },
+          "conditions": [],
+          "damage_effects": [],
+          "immunities_exceptions": "",
+          "restrictions": "healing deactivated for a turn by listed damage types"
+        }
       },
       "preserved_function": "Fast self-healing each turn that only specific damage types can stop."
     },
@@ -118,21 +267,48 @@
       "status": "demo",
       "reviewed_by": "",
       "name": "Fast Healing",
-      "aliases": ["fast healing"],
+      "aliases": [
+        "fast healing"
+      ],
       "summary": "Passive: heals a fixed amount every turn.",
       "source_url": "",
       "ability": {
         "name": "Fast Healing",
         "action_type": "passive",
-        "traits": ["healing"],
+        "traits": [
+          "healing"
+        ],
         "frequency": "",
         "requirements": "",
         "trigger": "",
         "effect": "The creature regains [[HEALING_1]] Hit Points at the start of each of its turns.",
         "saving_throw": "",
         "slots": [
-          {"id": "HEALING_1", "kind": "healing", "damage_type": "", "hint": "a modest amount per turn"}
-        ]
+          {
+            "id": "HEALING_1",
+            "kind": "healing",
+            "damage_type": "",
+            "hint": "a modest amount per turn",
+            "meaning": "fast healing Hit Points per turn",
+            "resolution_status": "pending",
+            "required": true
+          }
+        ],
+        "mechanics": {
+          "targets": "self",
+          "range": "",
+          "area": "",
+          "save_outcomes": {
+            "critical_success": "",
+            "success": "",
+            "failure": "",
+            "critical_failure": ""
+          },
+          "conditions": [],
+          "damage_effects": [],
+          "immunities_exceptions": "",
+          "restrictions": ""
+        }
       },
       "preserved_function": "Steady self-healing every turn."
     },
@@ -141,22 +317,66 @@
       "status": "demo",
       "reviewed_by": "",
       "name": "Frightful Presence",
-      "aliases": ["frightful presence", "fear aura"],
+      "aliases": [
+        "frightful presence",
+        "fear aura"
+      ],
       "summary": "Passive aura: nearby creatures must save or become frightened.",
       "source_url": "",
       "ability": {
         "name": "Frightful Presence",
         "action_type": "passive",
-        "traits": ["emotion", "fear", "mental"],
+        "traits": [
+          "emotion",
+          "fear",
+          "mental"
+        ],
         "frequency": "",
         "requirements": "",
         "trigger": "A creature enters or starts its turn within [[RANGE_1]] of the creature.",
         "effect": "The creature must attempt a [[DC_1]] Will save or become frightened.",
         "saving_throw": "Will",
         "slots": [
-          {"id": "RANGE_1", "kind": "range", "damage_type": "", "hint": "a medium distance around the creature"},
-          {"id": "DC_1", "kind": "dc", "damage_type": "", "hint": "a standard save DC for the creature's level"}
-        ]
+          {
+            "id": "RANGE_1",
+            "kind": "range",
+            "damage_type": "",
+            "hint": "a medium distance around the creature",
+            "meaning": "aura range of frightful presence",
+            "resolution_status": "pending",
+            "required": true
+          },
+          {
+            "id": "DC_1",
+            "kind": "dc",
+            "damage_type": "",
+            "hint": "a standard save DC for the creature's level",
+            "meaning": "Will DC of frightful presence",
+            "resolution_status": "pending",
+            "required": true
+          }
+        ],
+        "mechanics": {
+          "targets": "creatures in the aura",
+          "range": "[[RANGE_1]]",
+          "area": "emanation around the creature",
+          "save_outcomes": {
+            "critical_success": "",
+            "success": "unaffected",
+            "failure": "frightened",
+            "critical_failure": ""
+          },
+          "conditions": [
+            {
+              "name": "frightened",
+              "value": "",
+              "duration": ""
+            }
+          ],
+          "damage_effects": [],
+          "immunities_exceptions": "",
+          "restrictions": ""
+        }
       },
       "preserved_function": "Nearby enemies can be scared by the creature's presence."
     },
@@ -165,7 +385,9 @@
       "status": "demo",
       "reviewed_by": "",
       "name": "Sneak Attack",
-      "aliases": ["sneak attack"],
+      "aliases": [
+        "sneak attack"
+      ],
       "summary": "Passive: extra precision damage against off-guard targets.",
       "source_url": "",
       "ability": {
@@ -178,8 +400,37 @@
         "effect": "The creature deals an additional [[DAMAGE_1]] with its Strikes against off-guard targets.",
         "saving_throw": "",
         "slots": [
-          {"id": "DAMAGE_1", "kind": "damage", "damage_type": "precision", "hint": "a small bonus compared to a normal Strike"}
-        ]
+          {
+            "id": "DAMAGE_1",
+            "kind": "damage",
+            "damage_type": "precision",
+            "hint": "a small bonus compared to a normal Strike",
+            "meaning": "sneak attack precision damage",
+            "resolution_status": "pending",
+            "required": true
+          }
+        ],
+        "mechanics": {
+          "targets": "one off-guard creature hit by a Strike",
+          "range": "",
+          "area": "",
+          "save_outcomes": {
+            "critical_success": "",
+            "success": "",
+            "failure": "",
+            "critical_failure": ""
+          },
+          "conditions": [],
+          "damage_effects": [
+            {
+              "placeholder": "[[DAMAGE_1]]",
+              "damage_type": "precision",
+              "when": "on Strike against off-guard target"
+            }
+          ],
+          "immunities_exceptions": "",
+          "restrictions": "only against off-guard targets"
+        }
       },
       "preserved_function": "Extra damage when the target cannot defend itself well."
     }

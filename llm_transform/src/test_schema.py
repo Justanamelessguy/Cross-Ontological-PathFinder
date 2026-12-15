@@ -9,6 +9,7 @@ import sys
 from pathlib import Path
 
 from jsonschema import Draft7Validator
+from validate import empty_mechanics
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = json.loads((ROOT / "schema" / "ability.schema.json").read_text(encoding="utf-8"))
@@ -30,8 +31,32 @@ VALID_MAPPED = {
                 "kind": "damage",
                 "damage_type": "slashing",
                 "hint": "zusaetzlicher Schaden, ungefaehr ein Klauen-Strike",
+                "meaning": "bonus damage after two claw Strikes",
+                "resolution_status": "pending",
+                "required": True,
             }
         ],
+        "mechanics": {
+            "targets": "the same enemy hit by two claw Strikes",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+                "critical_success": "",
+                "success": "",
+                "failure": "",
+                "critical_failure": "",
+            },
+            "conditions": [],
+            "damage_effects": [
+                {
+                    "placeholder": "[[DAMAGE_1]]",
+                    "damage_type": "slashing",
+                    "when": "after two claw Strikes hit",
+                }
+            ],
+            "immunities_exceptions": "",
+            "restrictions": "",
+        },
     },
     "preserved_function": "Bonusschaden nach zwei Klauentreffern.",
     "unmappable_reason": "",
@@ -49,6 +74,7 @@ VALID_UNMAPPABLE = {
         "effect": "",
         "saving_throw": "",
         "slots": [],
+        "mechanics": empty_mechanics(),
     },
     "preserved_function": "",
     "unmappable_reason": "Keine Entsprechung in PF2e.",
@@ -97,6 +123,26 @@ CASES = [
     (
         "ungueltig: Slot-kind unbekannt",
         mutate(VALID_MAPPED, lambda o: o["ability"]["slots"][0].update(kind="magic")),
+        False,
+    ),
+    (
+        "ungueltig: Slot ohne resolution_status",
+        mutate(VALID_MAPPED, lambda o: o["ability"]["slots"][0].pop("resolution_status")),
+        False,
+    ),
+    (
+        "ungueltig: Slot ohne meaning",
+        mutate(VALID_MAPPED, lambda o: o["ability"]["slots"][0].pop("meaning")),
+        False,
+    ),
+    (
+        "ungueltig: mechanics fehlt",
+        mutate(VALID_MAPPED, lambda o: o["ability"].pop("mechanics")),
+        False,
+    ),
+    (
+        "ungueltig: resolution_status unbekannt",
+        mutate(VALID_MAPPED, lambda o: o["ability"]["slots"][0].update(resolution_status="done")),
         False,
     ),
 ]

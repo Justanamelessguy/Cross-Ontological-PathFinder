@@ -16,7 +16,7 @@
       "additionalProperties": false,
       "required": [
         "name", "action_type", "traits", "frequency", "requirements",
-        "trigger", "effect", "saving_throw", "slots"
+        "trigger", "effect", "saving_throw", "slots", "mechanics"
       ],
       "properties": {
         "name": { "type": "string" },
@@ -52,20 +52,114 @@
         "trigger": { "type": "string" },
         "effect": {
           "type": "string",
-          "description": "Effect text without balance numbers. Write numbers as placeholders [[ID]], e.g. [[DAMAGE_1]]."
+          "description": "Readable effect prose without balance numbers. Placeholders [[ID]] allowed. Structured details also go in mechanics."
         },
         "saving_throw": {
           "type": "string",
           "enum": ["", "Fortitude", "Reflex", "Will"],
           "description": "Only the kind of save; the DC is a slot of kind dc."
         },
+        "mechanics": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Machine-readable mechanics. Use empty strings or empty lists when a part does not apply. Must not invent facts missing from effect/input.",
+          "required": [
+            "targets", "range", "area", "save_outcomes", "conditions",
+            "damage_effects", "immunities_exceptions", "restrictions"
+          ],
+          "properties": {
+            "targets": {
+              "type": "string",
+              "description": "Who is affected, e.g. 'one creature hit by the Strike'. Empty if none."
+            },
+            "range": {
+              "type": "string",
+              "description": "Range text; placeholders like [[RANGE_1]] allowed. Empty if none."
+            },
+            "area": {
+              "type": "string",
+              "description": "Area shape/size if any; placeholders allowed. Empty if none."
+            },
+            "save_outcomes": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["critical_success", "success", "failure", "critical_failure"],
+              "description": "PF2e degrees of success. Leave all empty if there is no save.",
+              "properties": {
+                "critical_success": { "type": "string" },
+                "success": { "type": "string" },
+                "failure": { "type": "string" },
+                "critical_failure": { "type": "string" }
+              }
+            },
+            "conditions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["name", "value", "duration"],
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "description": "Condition name, e.g. paralyzed, frightened, grabbed."
+                  },
+                  "value": {
+                    "type": "string",
+                    "description": "Condition value if any (words or empty); no balance digits."
+                  },
+                  "duration": {
+                    "type": "string",
+                    "description": "e.g. [[DURATION_1]] or empty."
+                  }
+                }
+              }
+            },
+            "damage_effects": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["placeholder", "damage_type", "when"],
+                "properties": {
+                  "placeholder": {
+                    "type": "string",
+                    "description": "e.g. [[DAMAGE_1]] or empty string."
+                  },
+                  "damage_type": {
+                    "type": "string",
+                    "enum": [
+                      "", "slashing", "piercing", "bludgeoning", "fire", "cold",
+                      "acid", "electricity", "sonic", "poison", "mental", "force",
+                      "positive", "negative", "bleed", "precision"
+                    ]
+                  },
+                  "when": {
+                    "type": "string",
+                    "description": "e.g. 'on hit' or 'on failed save'."
+                  }
+                }
+              }
+            },
+            "immunities_exceptions": {
+              "type": "string",
+              "description": "Who/what is immune or excepted. Empty if none."
+            },
+            "restrictions": {
+              "type": "string",
+              "description": "Limits, e.g. once per round. Empty if none."
+            }
+          }
+        },
         "slots": {
           "type": "array",
-          "description": "One entry per placeholder [[ID]] used in effect, trigger or requirements.",
+          "description": "One entry per placeholder [[ID]] used in effect, trigger, requirements, or mechanics.",
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["id", "kind", "damage_type", "hint"],
+            "required": [
+              "id", "kind", "damage_type", "hint",
+              "meaning", "resolution_status", "required"
+            ],
             "properties": {
               "id": {
                 "type": "string",
@@ -91,6 +185,19 @@
               "hint": {
                 "type": "string",
                 "description": "Short English phrase in words only, no digits, saying how large the number should be relative to the creature, e.g. 'about one claw strike'."
+              },
+              "meaning": {
+                "type": "string",
+                "description": "What this parameter is for (no digits), e.g. 'Fortitude DC of the paralysis'."
+              },
+              "resolution_status": {
+                "type": "string",
+                "enum": ["pending", "resolved", "not_applicable"],
+                "description": "pending = balance value still to fill from tables; resolved = filled later by tables (not by the LLM); not_applicable = no numeric fill needed."
+              },
+              "required": {
+                "type": "boolean",
+                "description": "true if the ability needs this parameter; false if optional."
               }
             }
           }

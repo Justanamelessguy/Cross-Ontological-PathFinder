@@ -14,6 +14,7 @@ Varianten (Strategie, max_tries, anonymize, Modell) stehen in eval/variants.yaml
 config.yaml, nicht hier. Das Label eines Laufs ist der Variantenname (oder --label).
 """
 import argparse
+import hashlib
 import json
 import sys
 import time
@@ -43,6 +44,22 @@ def load_cases(cfg):
     ]
 
 
+def partition_by_category(cases):
+    """Faelle nach mapping_category gruppieren (Kat. 1/2/3 getrennte Wege).
+
+    Dieses Modul (LLM) nutzt nur buckets['3']. Spaeter: Kat. 1 deterministisch,
+    Kat. 2 Regeln; 'other' = fehlend/ungueltig.
+    """
+    buckets = {"1": [], "2": [], "3": [], "other": []}
+    for c in cases:
+        cat = str(c.get("mapping_category", "")).strip()
+        if cat in ("1", "2", "3"):
+            buckets[cat].append(c)
+        else:
+            buckets["other"].append(c)
+    return buckets
+
+
 def attempt_record(a):
     """Ein Versuch fuers Log (Rohantwort bleibt erhalten, damit nichts verloren geht)."""
     r = a["result"]
@@ -59,7 +76,18 @@ def attempt_record(a):
     }
 
 
+def schema_hash(schema_obj):
+    """Kurzer Hash des Schemas, das dem Modell tatsaechlich uebergeben wurde (inkl. Kandidaten-Erweiterung)."""
+    raw = json.dumps(schema_obj, ensure_ascii=False, sort_keys=True)
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:12]
+
+
 def run_case(case, cfg, schema, run_id, label, model=None, variant=None):
+    if str(case.get("mapping_category", "")).strip() != "3":
+        raise ValueError(
+            f"{case.get('case_id')}: mapping_category={case.get('mapping_category')!r}, "
+            "LLM-Pipeline nur fuer Kategorie 3"
+        )
     pipeline = cfg["pipeline"]
     ctx, ctx_meta = build_context(case, anonymize=pipeline["anonymize"])
 
@@ -85,6 +113,10 @@ def run_case(case, cfg, schema, run_id, label, model=None, variant=None):
         "eval_hash": eval_hash(),  # Stand von eval/*.yaml zum Zeitpunkt des Laufs
         "timestamp": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "case_id": case["case_id"],
+        "source_creature_id": case.get("source_creature_id", ""),
+        "target_creature_id": case.get("target_creature_id", ""),
+        "source_ability_id": case.get("source_ability_id", ""),
+        "mapping_category": case.get("mapping_category", ""),
         "split": case["split"],
         "status": out["status"],  # ok | validation_failed | model_error
         "result": out["parsed"],  # geparstes JSON (auch bei validation_failed)
@@ -99,6 +131,7 @@ def run_case(case, cfg, schema, run_id, label, model=None, variant=None):
             "options": first["options"],
         },
         "prompt_hash": prompt_hash(messages),
+        "schema_hash": schema_hash(run_schema),
         "library": library_usage(pipeline["strategy"], pipeline["use_candidates"], exclude),
         "context_meta": ctx_meta,  # u. a. name_replacements, name_leaked
         "extract_flags": case["flags"],  # z. B. term_not_in_description
@@ -151,6 +184,18 @@ def main():
         if unknown:
             sys.exit(f"Unbekannte Faelle: {', '.join(unknown)}. Verfuegbar: {', '.join(by_id)}")
         cases = [by_id[c] for c in args.cases]
+
+    by_cat = partition_by_category(cases)
+    for cat in ("1", "2", "other"):
+        if by_cat[cat]:
+            label_cat = "ungueltig/leer" if cat == "other" else cat
+            print(
+                f"Nicht an LLM (Kat. {label_cat}):",
+                ", ".join(c["case_id"] for c in by_cat[cat]),
+            )
+    cases = by_cat["3"]
+    if not cases:
+        sys.exit("Keine Faelle mit mapping_category=3.")
 
     if args.all_variants:
         variants = load_variants()

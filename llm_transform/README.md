@@ -118,13 +118,26 @@ Baseline. Optimiert wird nur anhand von `dev`-Fällen; `test`-Fälle erst am End
 | Schwellen, Eskalationsregeln | `eval/criteria.yaml` | vor der Auswertung festlegen |
 
 Nach jeder Änderung an Prompt, Schema oder Library: neuen Lauf starten. Alte Läufe bleiben im Log (nur anhängen)
-und sind über `prompt_hash`, `library.hash` und `eval_hash` zuordenbar.
+und sind über `prompt_hash`, `schema_hash`, `library.hash` und `eval_hash` zuordenbar.
 
 ## Reproduzierbarkeit und Log
 
-- `logs/runs.jsonl` enthält je Fall: `run_id`, `label`, `variant`, Config, Modell-Digest, `prompt_hash`, `eval_hash`, `library` (Hash, benutzte Beispiele, Anzahl Demo-Einträge) und alle Versuche mit Rohantwort.
-- `logs/` und `data/` sind nicht im Git (`.gitignore`). Wer die Läufe teilen will, schickt die Datei separat.
-- Läufe mit Demo-Daten (`library.demo_entries > 0`) warnt `evaluate.py`: nicht für den Bericht.
+Jede Zeile in `logs/runs.jsonl` ist ein Fall eines Laufs (Provenance für Evaluation und Bericht):
+
+| Feld | Inhalt |
+|---|---|
+| `run_id`, `label`, `variant`, `timestamp` | welcher Lauf |
+| `case_id`, `source_creature_id`, `target_creature_id`, `source_ability_id`, `mapping_category`, `split` | Identifiers (nicht im Prompt) |
+| `model`, `digest`, `ollama_version` | welches Modell |
+| `config` | Strategie, max_tries, anonymize, use_candidates, Ollama-options |
+| `prompt_hash`, `schema_hash`, `eval_hash` | Stand von Prompt, Schema (ggf. mit Kandidaten), eval/*.yaml |
+| `library` | Hash, Beispiele, demo_entries |
+| `status`, `result` | Validator-Ergebnis und finales JSON |
+| `attempts` | je Versuch: raw, errors, warnings, tokens, seconds |
+| `context_meta`, `extract_flags` | Maskierung / Extraktionshinweise |
+
+`logs/` und `data/` sind nicht im Git (`.gitignore`). Wer die Läufe teilen will, schickt die Datei separat.
+Läufe mit Demo-Daten (`library.demo_entries > 0`) warnt `evaluate.py`: nicht für den Bericht.
 
 ## Bekannte Grenzen
 
