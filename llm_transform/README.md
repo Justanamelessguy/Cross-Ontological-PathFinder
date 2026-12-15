@@ -7,10 +7,11 @@ strukturierte PF2e-Fähigkeit überführt.
 Resistenz) lässt es als Platzhalter `[[DC_1]]` stehen und beschreibt sie in `slots`. Die Werte kommen später aus
 den Tabellen der Kollegen. Ein Validator prüft, dass keine Zahlen durchrutschen.
 
-**Stand:** Die Baseline läuft Ende zu Ende. Getestet wurde nur auf 5 handverlesenen Pilotfällen (reiner Funktionstest,
-keine belastbaren Zahlen). Alle Daten in `library/` sind noch `demo` (KI-Entwurf, nicht geprüft).
+**Stand:** Feedback aus [`../feedback_LLM.md`](../feedback_LLM.md) ist umgesetzt (nur Kat. 3, IDs, `mechanics`/Slot-Metadaten,
+`mapping_outcome`, Provenance). Baseline läuft Ende zu Ende. Getestet auf 5 LLM-Pilotfällen plus 2 Filter-Fixtures Kat. 1/2
+(Funktionstest, keine belastbaren Zahlen). `library/` ist noch `demo`. Variante `candidates` ist deaktiviert (Teamentscheid B).
 
-## Drei Einstiege
+## Einstiege
 
 | Ich will … | Lies |
 |---|---|
@@ -18,50 +19,57 @@ keine belastbaren Zahlen). Alle Daten in `library/` sind noch `demo` (KI-Entwurf
 | Beispiele, Regelkarte, Standardfähigkeiten liefern | [`library/README.md`](library/README.md) |
 | testen, bewerten, Schwellen/Varianten ändern | [`eval/README.md`](eval/README.md) |
 | wissen, welche Quellen wir wofür belegen können | [`QUELLEN.md`](QUELLEN.md) |
-| Stand vor Feedback-Update (Archiv für Präsentation) | [`BERICHT_stand_vor_feedback.md`](BERICHT_stand_vor_feedback.md) |
+| Stand **nach** Feedback (Präsentation) | [`BERICHT_stand_nach_feedback.md`](BERICHT_stand_nach_feedback.md) |
+| Stand vor Feedback (Archiv) | [`BERICHT_stand_vor_feedback.md`](BERICHT_stand_vor_feedback.md) |
 
 ## Ablauf
 
 ```
-cases.csv ──► extract.py ──► data/cases_extracted.jsonl
-                                   │
-                                   ▼
-                       context.py  (Kontext ohne Monstername/ID, [MONSTER]-Maskierung)
-                                   │
-                                   ▼
-                       prompts.py  (zero_shot | few_shot | few_shot_rules, + Kandidatenliste)
-                                   │
-                                   ▼
-                       model.py    (Ollama, Schema als `format`, Seed 42, Temperatur 0)
-                                   │
-                                   ▼
-              validate.py / repair.py  (Schema, Platzhalter ↔ Slots, keine Zahlen)
-                                   │
-                                   ▼
-                       run.py ──► logs/runs.jsonl   (eine Zeile je Fall und Lauf)
-                                   │
-              review_sheet.py ──► review/*.csv  ──► Mensch bewertet (Rubrik)
-                                   │
-              summarize.py · agreement.py (Kappa) · evaluate.py (Varianten + Schwellen)
+cases.csv (IDs + mapping_category)
+    ──► extract.py ──► data/cases_extracted.jsonl
+                              │
+                              ▼
+              run.py: partition_by_category → nur mapping_category=3 ans LLM
+                              │
+                              ▼
+              context.py  (ohne IDs/Namen; [MONSTER]-Maskierung)
+                              │
+                              ▼
+              prompts.py  (zero_shot | few_shot | few_shot_rules; Candidates optional/aus)
+                              │
+                              ▼
+              model.py    (Ollama, Schema als `format`, Seed 42, Temperatur 0)
+                              │
+                              ▼
+              validate.py / repair.py  (Schema, Slots, mechanics, keine Zahlen)
+                              │
+                              ▼
+              logs/runs.jsonl   (IDs + Hashes + Versuche)
+                              │
+              review_sheet.py ──► review/*.csv  ──► Mensch (inkl. mapping_outcome)
+                              │
+              summarize.py · agreement.py · evaluate.py
 ```
 
 Was jeder Schritt tut:
 
-1. **`extract.py`**: liest für jeden Fall in `cases.csv` den D&D-Stat-Block und den kompletten bereinigten Beschreibungstext.
-2. **`context.py`**: baut den Kontext. `monster_id`, `case_id` und `intended_concept` gehen **nie** ins Modell. Der Monstername wird durch `[MONSTER]` ersetzt (Schutz vor Name-Bias).
-3. **`prompts.py`**: Systemanweisung (`prompts/system_zero_shot.txt`) plus Schema; je nach Strategie Beispiele und Regelkarte aus `library/`; optional Kandidatenliste.
-4. **`model.py`**: ruft Ollama `/api/chat` auf, erzwingt die Antwortform über `ability.schema.json`, protokolliert Modell-Digest und Token.
-5. **`validate.py`**: prüft Schema, bedingte Regeln (`mapped` braucht Inhalt, `unmappable` braucht Grund), Platzhalter ↔ Slots und Zahlen-Lecks (Würfel, SG, Einheiten; jede Ziffer in `hint` ist ein Fehler).
-6. **`repair.py`**: optional (`max_tries`): Fehlerliste geht zurück ans Modell. Status: `ok`, `validation_failed`, `model_error`.
-7. **`run.py`**: verbindet alles, hängt je Fall eine Zeile an `logs/runs.jsonl` (Variante, Hashes, Config, alle Versuche mit Rohantwort).
-8. **Review/Auswertung**: Menschen bewerten mit der Rubrik (`eval/rubric.yaml`); `evaluate.py` vergleicht Varianten und wendet die Schwellen aus `eval/criteria.yaml` an.
+1. **`extract.py`**: liest `cases.csv` inkl. IDs und `mapping_category`, dazu D&D-Stat-Block und bereinigte Beschreibung.
+2. **`run.py` / Partition**: nur Fälle mit `mapping_category=3` gehen ins LLM; Kat. 1/2 werden geloggt und übersprungen.
+3. **`context.py`**: baut den Prompt-Kontext. IDs, `mapping_category`, `intended_concept` u. a. gehen **nie** ins Modell. Monstername → `[MONSTER]`.
+4. **`prompts.py`**: Systemanweisung (`prompts/system_zero_shot.txt`, inkl. „Do not reclassify“) plus Schema; je nach Strategie Beispiele/Regelkarte; Kandidatenliste nur wenn `use_candidates` an.
+5. **`model.py`**: Ollama `/api/chat`, Antwortform über `ability.schema.json`, Digest und Token im Log.
+6. **`validate.py`**: Schema, `mapped`/`unmappable`-Regeln, Platzhalter ↔ Slots (auch in `mechanics`), Slot-Metadaten, Zahlen-Lecks.
+7. **`repair.py`**: optional (`max_tries`): Fehlerliste zurück ans Modell. Status: `ok`, `validation_failed`, `model_error`.
+8. **`run.py`**: hängt je Fall eine Zeile an `logs/runs.jsonl` (IDs, Variante, `prompt_hash`/`schema_hash`/`eval_hash`, Attempts).
+9. **Review/Auswertung**: Rubrik inkl. `mapping_outcome`; `evaluate.py` vergleicht Varianten und Schwellen aus `eval/criteria.yaml`.
 
 ### Ergebnisformat (kurz)
 
-`status` = `mapped` oder `unmappable`. Bei `mapped` steht in `ability`: Name, Aktionstyp, Traits, Häufigkeit,
-Voraussetzung, Auslöser, Effekt (mit `[[ID]]`), Rettungswurf und `slots` (ID, Art, Schadensart, Hinweis).
-Dazu `preserved_function` (erhaltene Funktion) und `unmappable_reason`. Genaue Definition: `schema/ability.schema.json`.
-
+`status` = `mapped` oder `unmappable`. Bei `mapped` enthält `ability`: Name, Aktionstyp, Traits, Häufigkeit,
+Voraussetzung, Auslöser, Effekt (Prosa mit `[[ID]]`), Rettungswurf, `slots` (id, kind, damage_type, hint,
+**meaning**, **resolution_status**, **required**) und **`mechanics`** (targets, range, area, save_outcomes,
+conditions, damage_effects, immunities_exceptions, restrictions). Dazu `preserved_function` und
+`unmappable_reason`. Details: `schema/ability.schema.json`.
 ## Schnellstart (PowerShell, Repo-Root)
 
 ```powershell
@@ -88,6 +96,7 @@ Weitere Befehle (Reviews, Auswertung): `eval/README.md`.
 ```powershell
 .\.venv\Scripts\python.exe llm_transform\src\test_schema.py
 .\.venv\Scripts\python.exe llm_transform\src\test_validate.py
+.\.venv\Scripts\python.exe llm_transform\src\test_pipeline.py     # Partition, IDs, Leckage, Outcomes
 .\.venv\Scripts\python.exe llm_transform\src\test_agreement.py
 .\.venv\Scripts\python.exe llm_transform\src\test_library.py
 .\.venv\Scripts\python.exe llm_transform\src\check_library.py     # prüft library/
@@ -106,15 +115,15 @@ Baseline. Optimiert wird nur anhand von `dev`-Fällen; `test`-Fälle erst am End
 | Antwort abgeschnitten | `num_predict` in `src/model.py` | derzeit 1024; im Log erscheint `done_reason` |
 | Reparaturversuche | `pipeline.max_tries` oder Variante `repair` | 0 = aus, 2 = Rückmeldung an das Modell |
 | Strategie | `pipeline.strategy` oder Variante | `zero_shot`, `few_shot`, `few_shot_rules` |
-| Kandidatenauswahl | `pipeline.use_candidates` oder Variante `candidates` | Standardfähigkeiten aus `library/candidates.json` |
+| Kandidatenauswahl | `pipeline.use_candidates` / Variante `candidates` | **derzeit aus** (`enabled: false` in `variants.yaml`); Code/JSON bleiben |
 | Name im Prompt | `pipeline.anonymize` oder Variante `no_name` | `false` = Sensitivitätstest |
-| Anweisung ans Modell | `prompts/system_zero_shot.txt` | 8 Regeln; Text immer Englisch |
-| Kandidaten-Anweisung | `prompts/candidates_addon.txt` | |
-| Beispiele, Regelkarte, Kandidaten | `library/*` | siehe `library/README.md` |
-| Erlaubte Werte (Aktionstyp, Traits …) | `schema/ability.schema.json` | nur mit dem Team abstimmen; danach `check_library.py` |
-| Strenge des Validators | `src/validate.py` | Muster für Würfel, SG, Einheiten |
-| Fälle (dev/test) | `cases.csv`, danach `extract.py` | mind. 30 Fälle für belastbare Aussagen |
-| Review-Fragen | `eval/rubric.yaml` | danach neue Review-Vorlagen erzeugen |
+| Anweisung ans Modell | `prompts/system_zero_shot.txt` | 9 Regeln; Text Englisch; keine Reklassifikation |
+| Kandidaten-Anweisung | `prompts/candidates_addon.txt` | nur relevant wenn Candidates an |
+| Beispiele, Regelkarte, Kandidaten | `library/*` | siehe `library/README.md` (Demo) |
+| Erlaubte Werte / `mechanics` | `schema/ability.schema.json` | mit Team abstimmen; danach `check_library.py` |
+| Strenge des Validators | `src/validate.py` | Würfel, SG, Einheiten, Slot-/Mechanics-Regeln |
+| Fälle (dev/test) | `cases.csv` + `mapping_category`, danach `extract.py` | mind. 30 Kat.-3-Fälle für belastbare Aussagen |
+| Review-Fragen | `eval/rubric.yaml` | inkl. `mapping_outcome`; danach Review-Vorlagen neu erzeugen |
 | Schwellen, Eskalationsregeln | `eval/criteria.yaml` | vor der Auswertung festlegen |
 
 Nach jeder Änderung an Prompt, Schema oder Library: neuen Lauf starten. Alte Läufe bleiben im Log (nur anhängen)
@@ -141,8 +150,9 @@ Läufe mit Demo-Daten (`library.demo_entries > 0`) warnt `evaluate.py`: nicht f�
 
 ## Bekannte Grenzen
 
-- Nur Kategorie 3 (Spezialfähigkeiten). Zahlen und Level-Anpassung gehören zu anderen Teilen.
-- Pilot auf 5 Fällen: `action_type` oft leer oder falsch; das Modell wählt fast nie `unmappable`; D&D-Zahlen rutschen in `hint`; Repair hebt die Validator-Quote, aber nicht automatisch die inhaltliche Qualität.
-- Das PF2e-Original aus dem Scrape enthält bei Standardfähigkeiten oft nur einen Link ohne Text.
-- Die KI-Vorschau-Bewertung (`review/..._ai_preview.csv`) ist **kein** menschliches Review.
-- Offen: echte Library-Daten, Fallliste, menschliches Review, Sensitivitätsläufe (`no_name`, `llama3`), Übergabeformat an den Zusammenbau (S11).
+- Nur Kategorie 3 geht ans LLM; Kat. 1/2 sind Filter-Fixtures bzw. andere Module. Zahlen/Level gehören zu anderen Teilen.
+- Pilot: 5 LLM-Fälle (+ 2 Filter); `action_type` oft leer/falsch; selten `unmappable`; Zahlen in `hint`; Repair ≠ inhaltliche Qualität.
+- `target_creature_id` in den Pilotfällen oft noch leer (sobald Mapping/PF2e-Referenz da ist, nachziehen).
+- Library weiter `demo`; Candidates-Variante absichtlich deaktiviert.
+- KI-Vorschau-Review (`review/..._ai_preview.csv`) ist **kein** menschliches Review.
+- Offen: echte Library, ≥30 Kat.-3-Fälle, Human Review der neuen Struktur, Sensitivität (`no_name`, `llama3`), Platzhalter-Tabelle, Übergabe S11.
