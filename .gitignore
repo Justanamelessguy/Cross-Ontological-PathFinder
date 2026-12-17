@@ -61,12 +61,22 @@ llm_transform/logs/*
 monster_scrape.log
 llm_matching.log
 
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.so
+
 # Test output and audit logs (can be regenerated)
 cross-ontology-eval/artifacts/*.stdout
 
-# Python cache and temporary files
-__pycache__/
-*.py[cod]
+# Generated LLM candidates and intermediate outputs
+cross-ontology-eval/monster_equivalences/best_guess.json
+cross-ontology-eval/monster_equivalences/candidates.json
+cross-ontology-eval/monster_equivalences/unmatched.json
+cross-ontology-eval/monster_equivalences_expanded/*
+
+# Logs (can be regenerated)
+*.log
 
 # Temporary files and editor artifacts
 .DS_Store
@@ -74,6 +84,3 @@ Thumbs.db
 ~$*
 .idea/
 .vscode/
-
-# Generated LLM candidates (exclude these, keep identical.json)
-cross-ontology-eval/monster_equivalences/expansion/*  # Generated expansion variants
