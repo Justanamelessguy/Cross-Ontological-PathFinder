@@ -67,5 +67,3 @@ Thumbs.db
 ~$*
 .idea/
 .vscode/
-# MVP identical.json results - human-validated reference dataset
-mvp_results/
