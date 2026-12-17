@@ -31,6 +31,9 @@ monster_equivalences_expanded/unmatched.json
 artifacts/
 docs/
 
+# MVP identical.json results - human-validated reference dataset
+mvp_results/
+
 # Test results and cache
 .pytest_cache/
 .coverage
@@ -64,3 +67,5 @@ Thumbs.db
 ~$*
 .idea/
 .vscode/
+# MVP identical.json results - human-validated reference dataset
+mvp_results/
