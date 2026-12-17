@@ -1,0 +1,1592 @@
+{
+  "manifest": {
+    "adapter_version": "1.0.0",
+    "run_id": "20261215T215000Z",
+    "n_selected_records": 12,
+    "n_exported_cases": 12,
+    "n_skipped": 0,
+    "skipped": [],
+    "source_run_log": "/home/sven-gahlinger/git-repos/Cross-Ontological-PathFinder/llm_transform/logs/runs.jsonl",
+    "source_cases": "/home/sven-gahlinger/git-repos/Cross-Ontological-PathFinder/llm_transform/data/cat3_benchmark_cases.jsonl",
+    "annotations": "llm_transform/eval/ability_references_draft_v1.json",
+    "reviews": []
+  },
+  "cases": [
+    {
+      "case_id": "air_elemental_elder__special_attacks__air_mastery",
+      "source_creature_id": "air_elemental_elder",
+      "target_pf2e_reference_id": "creature-2976",
+      "source_ability": {
+        "source_ability_id": "abl:ba417ea3955cca24",
+        "name": "Air mastery",
+        "original_text": "Source attribute: Special Attacks\nSource value: Air mastery\n\nAir Elemental Air elementals speak Auran, though they rarely choose to do so. Combat Their rapid speed makes air elementals useful on vast battlefields or in extended aerial combat. Air Mastery (Ex) Airborne creatures take a -1 penalty on attack and damage rolls against an air elemental. Whirlwind (Su) The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental’s size. The elemental controls the exact height, but it must be at least 10 feet. The elemental’s movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature’s space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see table for details) and may be lifted into the air. An affected creature must succeed on a Reflex save when it comes into contact with the whirlwind or take the indicated damage. It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking the indicated damage each round. A creature that can fly is allowed a Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful. The DC for saves against the whirlwind’s effects varies with the elemental’s size (see the table). The save DC is Strength based. Creatures trapped in the whirlwind cannot move except to go where the elemental carries them or to escape the whirlwind. Creatures caught in the whirlwind can otherwise act normally, but must succeed on a Concentration check (DC 15 + spell level) to cast a spell. Creatures caught in the whirlwind take a -4 penalty to Dexterity and a -2 penalty on attack rolls. The elemental can have only as many creatures trapped inside the whirlwind at one time as will fit inside the whirlwind’s volume. The elemental can eject any carried creatures whenever it wishes, depositing them wherever the whirlwind happens to be. A summoned elemental always ejects trapped creatures before returning to its home plane. If the whirlwind’s base touches the ground, it creates a swirling cloud of debris. This cloud is centered on the elemental and has a diameter equal to half the whirlwind’s height. The cloud obscures all vision, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment, while those farther away have total concealment. Those caught in the cloud must succeed on a Concentration check (DC 15 + spell level) to cast a spell. An elemental in whirlwind form cannot make slam attacks and does not threaten the area around it.",
+        "extracted_context": {
+          "source_attribute": "Special Attacks",
+          "source_value": "Air mastery",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Huge Elemental (Air, Extraplanar)"
+            ],
+            "Special Attacks": [
+              "Air mastery, whirlwind"
+            ],
+            "Special Qualities": [
+              "Damage reduction 10/-, darkvision 60 ft., elemental traits"
+            ],
+            "Full Attack": [
+              "2 slams +27 melee (2d8+6)"
+            ],
+            "Space/Reach": [
+              "15 ft./15 ft."
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Air Mastery",
+        "target_text": "Airborne creatures take a -1 penalty on attack and damage rolls against the elemental.",
+        "structured": {
+          "target": "one creature hit by the Strike",
+          "mechanics_raw": {
+            "targets": "one creature hit by the Strike",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {},
+        "rationale": "The ability imposes a penalty on attack and damage rolls made by airborne creatures against the elemental."
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "test",
+        "validator_status": "validation_failed",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "991915c8edce",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 0,
+          "name_leaked": false
+        },
+        "extract_flags": [],
+        "attempts_count": 3,
+        "errors_last": [
+          "mapped_but_empty:action_type"
+        ],
+        "warnings_last": [
+          "number_in_text:effect:Airborne creatures take a -1 penalty on attack and damage ro"
+        ],
+        "preserved_function": "The ability imposes a penalty on attack and damage rolls made by airborne creatures against the elemental.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "air_elemental_elder",
+          "source_ability_id": "abl:ba417ea3955cca24",
+          "target_reference_id": "creature-2976",
+          "graph_ability_node_id_hint": "abl:b2647602123295a5",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    },
+    {
+      "case_id": "air_elemental_elder__special_attacks__whirlwind",
+      "source_creature_id": "air_elemental_elder",
+      "target_pf2e_reference_id": "creature-2976",
+      "source_ability": {
+        "source_ability_id": "abl:3e46aa503a7bdf89",
+        "name": "whirlwind",
+        "original_text": "Source attribute: Special Attacks\nSource value: whirlwind\n\nAir Elemental Air elementals speak Auran, though they rarely choose to do so. Combat Their rapid speed makes air elementals useful on vast battlefields or in extended aerial combat. Air Mastery (Ex) Airborne creatures take a -1 penalty on attack and damage rolls against an air elemental. Whirlwind (Su) The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental’s size. The elemental controls the exact height, but it must be at least 10 feet. The elemental’s movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature’s space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see table for details) and may be lifted into the air. An affected creature must succeed on a Reflex save when it comes into contact with the whirlwind or take the indicated damage. It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking the indicated damage each round. A creature that can fly is allowed a Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful. The DC for saves against the whirlwind’s effects varies with the elemental’s size (see the table). The save DC is Strength based. Creatures trapped in the whirlwind cannot move except to go where the elemental carries them or to escape the whirlwind. Creatures caught in the whirlwind can otherwise act normally, but must succeed on a Concentration check (DC 15 + spell level) to cast a spell. Creatures caught in the whirlwind take a -4 penalty to Dexterity and a -2 penalty on attack rolls. The elemental can have only as many creatures trapped inside the whirlwind at one time as will fit inside the whirlwind’s volume. The elemental can eject any carried creatures whenever it wishes, depositing them wherever the whirlwind happens to be. A summoned elemental always ejects trapped creatures before returning to its home plane. If the whirlwind’s base touches the ground, it creates a swirling cloud of debris. This cloud is centered on the elemental and has a diameter equal to half the whirlwind’s height. The cloud obscures all vision, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment, while those farther away have total concealment. Those caught in the cloud must succeed on a Concentration check (DC 15 + spell level) to cast a spell. An elemental in whirlwind form cannot make slam attacks and does not threaten the area around it.",
+        "extracted_context": {
+          "source_attribute": "Special Attacks",
+          "source_value": "whirlwind",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Huge Elemental (Air, Extraplanar)"
+            ],
+            "Special Attacks": [
+              "Air mastery, whirlwind"
+            ],
+            "Special Qualities": [
+              "Damage reduction 10/-, darkvision 60 ft., elemental traits"
+            ],
+            "Full Attack": [
+              "2 slams +27 melee (2d8+6)"
+            ],
+            "Space/Reach": [
+              "15 ft./15 ft."
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Whirlwind",
+        "target_text": "The elemental transforms into a whirlwind. It can move through the air or along a surface at its fly speed without provoking attacks of opportunity. If it moves into or through a creature's space, or if a creature touches or enters the whirlwind, that creature must succeed on a Reflex save or take [[DAMAGE_1]]. On a critical failure of this save, the creature is lifted into the air and held suspended, taking [[DAMAGE_2]] each round until it escapes. A flying creature can escape by succeeding on a Reflex save each round but still takes damage. Creatures caught in the whirlwind suffer penalties to Dexterity and attack rolls, cannot move except where carried, and must succeed on Concentration checks to cast spells. The base of the whirlwind creates a cloud of debris that obscures vision.",
+        "structured": {
+          "action_cost": "one-action",
+          "frequency": "once every [[DURATION_1]]",
+          "target": "one or more creatures touched or entered by the whirlwind",
+          "area": "a swirling column of air [[RANGE_1]] wide at the base and up to [[RANGE_2]] tall, centered on the elemental",
+          "save": {
+            "kind": "Reflex"
+          },
+          "critical_success": "The creature escapes the whirlwind if flying (or is unaffected if not caught), but still takes damage.",
+          "success": "The creature avoids being lifted or held suspended and takes only half damage (if applicable) or simply takes the initial damage once.",
+          "failure": "The creature is caught in the whirlwind, taking [[DAMAGE_1]] immediately. If it fails a second save (implied by 'second Reflex save'), it is held suspended and takes [[DAMAGE_2]] each round.",
+          "critical_failure": "The creature is lifted into the air and held suspended, taking [[DAMAGE_2]] each round.",
+          "conditions": [
+            {
+              "name": "held",
+              "value": "",
+              "duration": "until it escapes or is ejected"
+            }
+          ],
+          "damage": [
+            {
+              "placeholder": "[[DAMAGE_1]]",
+              "damage_type": "force",
+              "when": "on failed save upon contact"
+            },
+            {
+              "placeholder": "[[DAMAGE_2]]",
+              "damage_type": "force",
+              "when": "each round while held suspended"
+            }
+          ],
+          "restrictions": "The elemental can have only as many creatures trapped inside the whirlwind at one time as will fit inside the whirlwind's volume.",
+          "mechanics_raw": {
+            "targets": "one or more creatures touched or entered by the whirlwind",
+            "range": "",
+            "area": "a swirling column of air [[RANGE_1]] wide at the base and up to [[RANGE_2]] tall, centered on the elemental",
+            "save_outcomes": {
+              "critical_success": "The creature escapes the whirlwind if flying (or is unaffected if not caught), but still takes damage.",
+              "success": "The creature avoids being lifted or held suspended and takes only half damage (if applicable) or simply takes the initial damage once.",
+              "failure": "The creature is caught in the whirlwind, taking [[DAMAGE_1]] immediately. If it fails a second save (implied by 'second Reflex save'), it is held suspended and takes [[DAMAGE_2]] each round.",
+              "critical_failure": "The creature is lifted into the air and held suspended, taking [[DAMAGE_2]] each round."
+            },
+            "conditions": [
+              {
+                "name": "held",
+                "value": "",
+                "duration": "until it escapes or is ejected"
+              }
+            ],
+            "damage_effects": [
+              {
+                "placeholder": "[[DAMAGE_1]]",
+                "damage_type": "force",
+                "when": "on failed save upon contact"
+              },
+              {
+                "placeholder": "[[DAMAGE_2]]",
+                "damage_type": "force",
+                "when": "each round while held suspended"
+              }
+            ],
+            "immunities_exceptions": "",
+            "restrictions": "The elemental can have only as many creatures trapped inside the whirlwind at one time as will fit inside the whirlwind's volume."
+          },
+          "saving_throw_kind": "Reflex"
+        },
+        "placeholders": {
+          "DURATION_1": "pending_balancing",
+          "RANGE_1": "pending_balancing",
+          "RANGE_2": "pending_balancing",
+          "DAMAGE_1": "pending_balancing",
+          "DAMAGE_2": "pending_balancing"
+        },
+        "rationale": "The ability allows the elemental to transform into a moving whirlwind that can lift and damage creatures caught within it, obscuring vision with debris."
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "test",
+        "validator_status": "validation_failed",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "73d861b9608b",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 0,
+          "name_leaked": false
+        },
+        "extract_flags": [],
+        "attempts_count": 3,
+        "errors_last": [
+          "slot_without_placeholder:DURATION_1"
+        ],
+        "warnings_last": [],
+        "preserved_function": "The ability allows the elemental to transform into a moving whirlwind that can lift and damage creatures caught within it, obscuring vision with debris.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "air_elemental_elder",
+          "source_ability_id": "abl:3e46aa503a7bdf89",
+          "target_reference_id": "creature-2976",
+          "graph_ability_node_id_hint": "abl:eed064f630e0d000",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    },
+    {
+      "case_id": "air_elemental_elder__special_qualities__damage_reduction_10",
+      "source_creature_id": "air_elemental_elder",
+      "target_pf2e_reference_id": "creature-2976",
+      "source_ability": {
+        "source_ability_id": "abl:2a853da23647dfc9",
+        "name": "Damage reduction 10/-",
+        "original_text": "Source attribute: Special Qualities\nSource value: Damage reduction 10/-\n\nAir Elemental Air elementals speak Auran, though they rarely choose to do so. Combat Their rapid speed makes air elementals useful on vast battlefields or in extended aerial combat. Air Mastery (Ex) Airborne creatures take a -1 penalty on attack and damage rolls against an air elemental. Whirlwind (Su) The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental’s size. The elemental controls the exact height, but it must be at least 10 feet. The elemental’s movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature’s space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see table for details) and may be lifted into the air. An affected creature must succeed on a Reflex save when it comes into contact with the whirlwind or take the indicated damage. It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking the indicated damage each round. A creature that can fly is allowed a Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful. The DC for saves against the whirlwind’s effects varies with the elemental’s size (see the table). The save DC is Strength based. Creatures trapped in the whirlwind cannot move except to go where the elemental carries them or to escape the whirlwind. Creatures caught in the whirlwind can otherwise act normally, but must succeed on a Concentration check (DC 15 + spell level) to cast a spell. Creatures caught in the whirlwind take a -4 penalty to Dexterity and a -2 penalty on attack rolls. The elemental can have only as many creatures trapped inside the whirlwind at one time as will fit inside the whirlwind’s volume. The elemental can eject any carried creatures whenever it wishes, depositing them wherever the whirlwind happens to be. A summoned elemental always ejects trapped creatures before returning to its home plane. If the whirlwind’s base touches the ground, it creates a swirling cloud of debris. This cloud is centered on the elemental and has a diameter equal to half the whirlwind’s height. The cloud obscures all vision, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment, while those farther away have total concealment. Those caught in the cloud must succeed on a Concentration check (DC 15 + spell level) to cast a spell. An elemental in whirlwind form cannot make slam attacks and does not threaten the area around it.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "Damage reduction 10/-",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Huge Elemental (Air, Extraplanar)"
+            ],
+            "Special Attacks": [
+              "Air mastery, whirlwind"
+            ],
+            "Special Qualities": [
+              "Damage reduction 10/-, darkvision 60 ft., elemental traits"
+            ],
+            "Full Attack": [
+              "2 slams +27 melee (2d8+6)"
+            ],
+            "Space/Reach": [
+              "15 ft./15 ft."
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "unmappable",
+        "mapped": false,
+        "unmappable": true,
+        "target_name": "",
+        "target_text": "",
+        "structured": {
+          "mechanics_raw": {
+            "targets": "",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {},
+        "rationale": ""
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "test",
+        "validator_status": "ok",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "ce8e9c0b544b",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 0,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "term_not_in_description"
+        ],
+        "attempts_count": 1,
+        "errors_last": [],
+        "warnings_last": [],
+        "preserved_function": "",
+        "unmappable_reason": "The input ability 'Damage reduction 10/-' is a creature stat block property (a passive defense trait) rather than an active ability with a name, action type, or effect description to convert. It does not have a function to preserve in the context of converting an active monster ability.",
+        "graph_links": {
+          "source_creature_id": "air_elemental_elder",
+          "source_ability_id": "abl:2a853da23647dfc9",
+          "target_reference_id": "creature-2976",
+          "graph_ability_node_id_hint": "abl:af144a22e752a3d8",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    },
+    {
+      "case_id": "air_elemental_elder__special_qualities__darkvision_60_ft",
+      "source_creature_id": "air_elemental_elder",
+      "target_pf2e_reference_id": "creature-2976",
+      "source_ability": {
+        "source_ability_id": "abl:8534c360d71fe01f",
+        "name": "darkvision 60 ft",
+        "original_text": "Source attribute: Special Qualities\nSource value: darkvision 60 ft\n\nAir Elemental Air elementals speak Auran, though they rarely choose to do so. Combat Their rapid speed makes air elementals useful on vast battlefields or in extended aerial combat. Air Mastery (Ex) Airborne creatures take a -1 penalty on attack and damage rolls against an air elemental. Whirlwind (Su) The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental’s size. The elemental controls the exact height, but it must be at least 10 feet. The elemental’s movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature’s space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see table for details) and may be lifted into the air. An affected creature must succeed on a Reflex save when it comes into contact with the whirlwind or take the indicated damage. It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking the indicated damage each round. A creature that can fly is allowed a Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful. The DC for saves against the whirlwind’s effects varies with the elemental’s size (see the table). The save DC is Strength based. Creatures trapped in the whirlwind cannot move except to go where the elemental carries them or to escape the whirlwind. Creatures caught in the whirlwind can otherwise act normally, but must succeed on a Concentration check (DC 15 + spell level) to cast a spell. Creatures caught in the whirlwind take a -4 penalty to Dexterity and a -2 penalty on attack rolls. The elemental can have only as many creatures trapped inside the whirlwind at one time as will fit inside the whirlwind’s volume. The elemental can eject any carried creatures whenever it wishes, depositing them wherever the whirlwind happens to be. A summoned elemental always ejects trapped creatures before returning to its home plane. If the whirlwind’s base touches the ground, it creates a swirling cloud of debris. This cloud is centered on the elemental and has a diameter equal to half the whirlwind’s height. The cloud obscures all vision, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment, while those farther away have total concealment. Those caught in the cloud must succeed on a Concentration check (DC 15 + spell level) to cast a spell. An elemental in whirlwind form cannot make slam attacks and does not threaten the area around it.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "darkvision 60 ft",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Huge Elemental (Air, Extraplanar)"
+            ],
+            "Special Attacks": [
+              "Air mastery, whirlwind"
+            ],
+            "Special Qualities": [
+              "Damage reduction 10/-, darkvision 60 ft., elemental traits"
+            ],
+            "Full Attack": [
+              "2 slams +27 melee (2d8+6)"
+            ],
+            "Space/Reach": [
+              "15 ft./15 ft."
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Darkvision",
+        "target_text": "The creature can see in dim light without being blinded, and can distinguish colors and shapes in darkness as if it were bright light.",
+        "structured": {
+          "mechanics_raw": {
+            "targets": "",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {},
+        "rationale": "The creature gains the ability to see in darkness as if it were bright light, up to a specific distance."
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "test",
+        "validator_status": "validation_failed",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "84268d63b8a2",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 0,
+          "name_leaked": false
+        },
+        "extract_flags": [],
+        "attempts_count": 3,
+        "errors_last": [
+          "mapped_but_empty:action_type"
+        ],
+        "warnings_last": [],
+        "preserved_function": "The creature gains the ability to see in darkness as if it were bright light, up to a specific distance.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "air_elemental_elder",
+          "source_ability_id": "abl:8534c360d71fe01f",
+          "target_reference_id": "creature-2976",
+          "graph_ability_node_id_hint": "abl:031462f7b3c62594",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    },
+    {
+      "case_id": "air_elemental_elder__special_qualities__elemental_traits",
+      "source_creature_id": "air_elemental_elder",
+      "target_pf2e_reference_id": "creature-2976",
+      "source_ability": {
+        "source_ability_id": "abl:f3805835e6d16cd2",
+        "name": "elemental traits",
+        "original_text": "Source attribute: Special Qualities\nSource value: elemental traits\n\nAir Elemental Air elementals speak Auran, though they rarely choose to do so. Combat Their rapid speed makes air elementals useful on vast battlefields or in extended aerial combat. Air Mastery (Ex) Airborne creatures take a -1 penalty on attack and damage rolls against an air elemental. Whirlwind (Su) The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental’s size. The elemental controls the exact height, but it must be at least 10 feet. The elemental’s movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature’s space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see table for details) and may be lifted into the air. An affected creature must succeed on a Reflex save when it comes into contact with the whirlwind or take the indicated damage. It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking the indicated damage each round. A creature that can fly is allowed a Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful. The DC for saves against the whirlwind’s effects varies with the elemental’s size (see the table). The save DC is Strength based. Creatures trapped in the whirlwind cannot move except to go where the elemental carries them or to escape the whirlwind. Creatures caught in the whirlwind can otherwise act normally, but must succeed on a Concentration check (DC 15 + spell level) to cast a spell. Creatures caught in the whirlwind take a -4 penalty to Dexterity and a -2 penalty on attack rolls. The elemental can have only as many creatures trapped inside the whirlwind at one time as will fit inside the whirlwind’s volume. The elemental can eject any carried creatures whenever it wishes, depositing them wherever the whirlwind happens to be. A summoned elemental always ejects trapped creatures before returning to its home plane. If the whirlwind’s base touches the ground, it creates a swirling cloud of debris. This cloud is centered on the elemental and has a diameter equal to half the whirlwind’s height. The cloud obscures all vision, including darkvision, beyond 5 feet. Creatures 5 feet away have concealment, while those farther away have total concealment. Those caught in the cloud must succeed on a Concentration check (DC 15 + spell level) to cast a spell. An elemental in whirlwind form cannot make slam attacks and does not threaten the area around it.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "elemental traits",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Huge Elemental (Air, Extraplanar)"
+            ],
+            "Special Attacks": [
+              "Air mastery, whirlwind"
+            ],
+            "Special Qualities": [
+              "Damage reduction 10/-, darkvision 60 ft., elemental traits"
+            ],
+            "Full Attack": [
+              "2 slams +27 melee (2d8+6)"
+            ],
+            "Space/Reach": [
+              "15 ft./15 ft."
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Whirlwind",
+        "target_text": "The elemental transforms into a whirlwind. The whirlwind is [[RANGE_1]] wide at the base and up to [[RANGE_2]] tall, with a minimum height of [[RANGE_3]]. While in this form, the elemental moves through air or along surfaces without provoking attacks of opportunity. If the whirlwind's base touches the ground, it creates a swirling cloud of debris centered on the elemental with a diameter equal to half the whirlwind's height. This cloud obscures vision beyond [[RANGE_4]] feet; creatures within this range have concealment, while those farther away have total concealment.",
+        "structured": {
+          "action_cost": "one-action",
+          "frequency": "once every [[DURATION_1]]",
+          "target": "one or more creatures touching or entering the whirlwind",
+          "range": "Self (transformation) / [[RANGE_1]] wide at base",
+          "area": "A vertical column [[RANGE_2]] tall and [[RANGE_3]] wide at the base, plus a debris cloud with diameter equal to half the height.",
+          "save": {
+            "kind": "Reflex"
+          },
+          "success": "The creature takes damage from the whirlwind but is not lifted or held. If flying, it can escape the whirlwind.",
+          "failure": "The creature takes damage and may be lifted into the air and held suspended in the winds.",
+          "conditions": [
+            {
+              "name": "lifted",
+              "value": "",
+              "duration": "Each round while trapped"
+            }
+          ],
+          "damage": [
+            {
+              "placeholder": "[[DAMAGE_1]]",
+              "damage_type": "force",
+              "when": "on failed save or each round while held"
+            }
+          ],
+          "restrictions": "The elemental cannot make slam attacks or threaten area while in this form.",
+          "mechanics_raw": {
+            "targets": "one or more creatures touching or entering the whirlwind",
+            "range": "Self (transformation) / [[RANGE_1]] wide at base",
+            "area": "A vertical column [[RANGE_2]] tall and [[RANGE_3]] wide at the base, plus a debris cloud with diameter equal to half the height.",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "The creature takes damage from the whirlwind but is not lifted or held. If flying, it can escape the whirlwind.",
+              "failure": "The creature takes damage and may be lifted into the air and held suspended in the winds.",
+              "critical_failure": ""
+            },
+            "conditions": [
+              {
+                "name": "lifted",
+                "value": "",
+                "duration": "Each round while trapped"
+              }
+            ],
+            "damage_effects": [
+              {
+                "placeholder": "[[DAMAGE_1]]",
+                "damage_type": "force",
+                "when": "on failed save or each round while held"
+              }
+            ],
+            "immunities_exceptions": "",
+            "restrictions": "The elemental cannot make slam attacks or threaten area while in this form."
+          },
+          "saving_throw_kind": "Reflex"
+        },
+        "placeholders": {
+          "DURATION_1": "pending_balancing",
+          "RANGE_1": "pending_balancing",
+          "RANGE_2": "pending_balancing",
+          "RANGE_3": "pending_balancing",
+          "RANGE_4": "pending_balancing",
+          "DAMAGE_1": "pending_balancing"
+        },
+        "rationale": "The ability allows the elemental to transform into a moving whirlwind that deals damage and can lift smaller creatures, while creating an obscuring debris cloud."
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "test",
+        "validator_status": "validation_failed",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "a9571aa9ba7a",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 0,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "term_not_in_description"
+        ],
+        "attempts_count": 3,
+        "errors_last": [
+          "slot_without_placeholder:DURATION_1"
+        ],
+        "warnings_last": [],
+        "preserved_function": "The ability allows the elemental to transform into a moving whirlwind that deals damage and can lift smaller creatures, while creating an obscuring debris cloud.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "air_elemental_elder",
+          "source_ability_id": "abl:f3805835e6d16cd2",
+          "target_reference_id": "creature-2976",
+          "graph_ability_node_id_hint": "abl:1c23e5ee8b0d95b8",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    },
+    {
+      "case_id": "animated_object_huge__special_qualities__construct_traits",
+      "source_creature_id": "animated_object_huge",
+      "target_pf2e_reference_id": "creature-2821",
+      "source_ability": {
+        "source_ability_id": "abl:96606f8a88901c3e",
+        "name": "Construct traits",
+        "original_text": "Source attribute: Special Qualities\nSource value: Construct traits\n\nAnimated Object Animated objects come in all sizes, shapes, and colors. They owe their existence as creatures to spells such as animate objects or similar supernatural abilities. Combat Animated objects fight only as directed by the animator. They follow orders without question and to the best of their abilities. Since they do not need to breathe and never tire, they can be extremely capable minions. An animated object can have one or more of the following special abilities, depending on its form. Blind (Ex) A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent’s head, causing that creature to be blinded until removed. Constrict (Ex) A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 1½ times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multiple creatures at once, if they all are at least two sizes smaller than the object and can fit under it. Hardness (Ex) An animated object has the same hardness it had before it was animated. Improved Speed (Ex) The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multiple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed. Trample (Ex) An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object’s slam damage + 1½ times its Strength bonus. Opponents who do not make attacks of opportunity against the object can attempt Reflex saves (DC 10 + ½ object’s HD + object’s Str modifier) to halve the damage.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "Construct traits",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Huge Construct"
+            ],
+            "Special Attacks": [
+              "See text"
+            ],
+            "Special Qualities": [
+              "Construct traits, darkvision 60 ft., low-light vision; also see text"
+            ],
+            "Full Attack": [
+              "Slam +9 melee (2d6+7)"
+            ],
+            "Space/Reach": [
+              "15 ft./10 ft. (long) 15 ft./15 ft. (tall)"
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Construct traits",
+        "target_text": "[[MONSTER]] is an animated object. It does not need to breathe and never tires. If it has two legs or a similar shape allowing faster movement, its base land speed increases by [[SPEED_1]]. If it has multiple legs, its base land speed increases by [[SPEED_2]]. If it has wheels, its base land speed increases by [[SPEED_3]]. If it is made of wood, it can float and has a swim speed equal to half its land speed. If it is a rope or similar sinuous object, it has a climb speed equal to half its land speed. If it is sheetlike, it can fly with clumsy maneuverability at half its normal speed.",
+        "structured": {
+          "mechanics_raw": {
+            "targets": "",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {
+          "SPEED_1": "pending_balancing",
+          "SPEED_2": "pending_balancing",
+          "SPEED_3": "pending_balancing"
+        },
+        "rationale": "The ability grants the creature the standard traits and movement bonuses associated with being an animated object in D&D 3.5, including immunities to fatigue/breathing needs and conditional speed/movement bonuses based on its physical form."
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "dev",
+        "validator_status": "validation_failed",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "863ac84f7227",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 0,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "term_not_in_description"
+        ],
+        "attempts_count": 3,
+        "errors_last": [
+          "mapped_but_empty:action_type"
+        ],
+        "warnings_last": [],
+        "preserved_function": "The ability grants the creature the standard traits and movement bonuses associated with being an animated object in D&D 3.5, including immunities to fatigue/breathing needs and conditional speed/movement bonuses based on its physical form.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "animated_object_huge",
+          "source_ability_id": "abl:96606f8a88901c3e",
+          "target_reference_id": "creature-2821",
+          "graph_ability_node_id_hint": "abl:f5403e188c1f8ea6",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    },
+    {
+      "case_id": "animated_object_huge__special_qualities__darkvision_60_ft",
+      "source_creature_id": "animated_object_huge",
+      "target_pf2e_reference_id": "creature-2821",
+      "source_ability": {
+        "source_ability_id": "abl:c3beb16acc2f0cd8",
+        "name": "darkvision 60 ft",
+        "original_text": "Source attribute: Special Qualities\nSource value: darkvision 60 ft\n\nAnimated Object Animated objects come in all sizes, shapes, and colors. They owe their existence as creatures to spells such as animate objects or similar supernatural abilities. Combat Animated objects fight only as directed by the animator. They follow orders without question and to the best of their abilities. Since they do not need to breathe and never tire, they can be extremely capable minions. An animated object can have one or more of the following special abilities, depending on its form. Blind (Ex) A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent’s head, causing that creature to be blinded until removed. Constrict (Ex) A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 1½ times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multiple creatures at once, if they all are at least two sizes smaller than the object and can fit under it. Hardness (Ex) An animated object has the same hardness it had before it was animated. Improved Speed (Ex) The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multiple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed. Trample (Ex) An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object’s slam damage + 1½ times its Strength bonus. Opponents who do not make attacks of opportunity against the object can attempt Reflex saves (DC 10 + ½ object’s HD + object’s Str modifier) to halve the damage.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "darkvision 60 ft",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Huge Construct"
+            ],
+            "Special Attacks": [
+              "See text"
+            ],
+            "Special Qualities": [
+              "Construct traits, darkvision 60 ft., low-light vision; also see text"
+            ],
+            "Full Attack": [
+              "Slam +9 melee (2d6+7)"
+            ],
+            "Space/Reach": [
+              "15 ft./10 ft. (long) 15 ft./15 ft. (tall)"
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Darkvision",
+        "target_text": "[[MONSTER]] can see in the dark up to [[RANGE_1]].",
+        "structured": {
+          "range": "[[RANGE_1]] feet",
+          "mechanics_raw": {
+            "targets": "",
+            "range": "[[RANGE_1]] feet",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {
+          "RANGE_1": "pending_balancing"
+        },
+        "rationale": "The ability grants the creature the capacity to see in darkness within a specific radius."
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "dev",
+        "validator_status": "validation_failed",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "6b960b320dd1",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 0,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "term_not_in_description"
+        ],
+        "attempts_count": 3,
+        "errors_last": [
+          "mapped_but_empty:action_type"
+        ],
+        "warnings_last": [],
+        "preserved_function": "The ability grants the creature the capacity to see in darkness within a specific radius.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "animated_object_huge",
+          "source_ability_id": "abl:c3beb16acc2f0cd8",
+          "target_reference_id": "creature-2821",
+          "graph_ability_node_id_hint": "abl:35500d71543da95d",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    },
+    {
+      "case_id": "animated_object_huge__special_qualities__low_light_vision_also_see_text",
+      "source_creature_id": "animated_object_huge",
+      "target_pf2e_reference_id": "creature-2821",
+      "source_ability": {
+        "source_ability_id": "abl:aaaabd77f51bbd58",
+        "name": "low-light vision ; also see text",
+        "original_text": "Source attribute: Special Qualities\nSource value: low-light vision ; also see text\n\nAnimated Object Animated objects come in all sizes, shapes, and colors. They owe their existence as creatures to spells such as animate objects or similar supernatural abilities. Combat Animated objects fight only as directed by the animator. They follow orders without question and to the best of their abilities. Since they do not need to breathe and never tire, they can be extremely capable minions. An animated object can have one or more of the following special abilities, depending on its form. Blind (Ex) A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent’s head, causing that creature to be blinded until removed. Constrict (Ex) A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 1½ times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multiple creatures at once, if they all are at least two sizes smaller than the object and can fit under it. Hardness (Ex) An animated object has the same hardness it had before it was animated. Improved Speed (Ex) The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multiple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed. Trample (Ex) An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object’s slam damage + 1½ times its Strength bonus. Opponents who do not make attacks of opportunity against the object can attempt Reflex saves (DC 10 + ½ object’s HD + object’s Str modifier) to halve the damage.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "low-light vision ; also see text",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Huge Construct"
+            ],
+            "Special Attacks": [
+              "See text"
+            ],
+            "Special Qualities": [
+              "Construct traits, darkvision 60 ft., low-light vision; also see text"
+            ],
+            "Full Attack": [
+              "Slam +9 melee (2d6+7)"
+            ],
+            "Space/Reach": [
+              "15 ft./10 ft. (long) 15 ft./15 ft. (tall)"
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Low-Light Vision",
+        "target_text": "[[MONSTER]] can see in dim light as if it were bright light, and in darkness as if it were dim light.",
+        "structured": {
+          "action_cost": "passive",
+          "mechanics_raw": {
+            "targets": "",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {},
+        "rationale": "The ability grants the creature the capacity to perceive in low-light conditions, effectively treating dim light as bright and darkness as dim."
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "dev",
+        "validator_status": "ok",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "9ca8a5c5f8b7",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 0,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "term_not_in_description"
+        ],
+        "attempts_count": 2,
+        "errors_last": [],
+        "warnings_last": [],
+        "preserved_function": "The ability grants the creature the capacity to perceive in low-light conditions, effectively treating dim light as bright and darkness as dim.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "animated_object_huge",
+          "source_ability_id": "abl:aaaabd77f51bbd58",
+          "target_reference_id": "creature-2821",
+          "graph_ability_node_id_hint": "abl:adec60b65df14cc2",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    },
+    {
+      "case_id": "animated_object_medium__special_qualities__construct_traits",
+      "source_creature_id": "animated_object_medium",
+      "target_pf2e_reference_id": "creature-2820",
+      "source_ability": {
+        "source_ability_id": "abl:3ded9c80ff10072b",
+        "name": "Construct traits",
+        "original_text": "Source attribute: Special Qualities\nSource value: Construct traits\n\nAnimated Object Animated objects come in all sizes, shapes, and colors. They owe their existence as creatures to spells such as animate objects or similar supernatural abilities. Combat Animated objects fight only as directed by the animator. They follow orders without question and to the best of their abilities. Since they do not need to breathe and never tire, they can be extremely capable minions. An animated object can have one or more of the following special abilities, depending on its form. Blind (Ex) A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent’s head, causing that creature to be blinded until removed. Constrict (Ex) A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 1½ times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multiple creatures at once, if they all are at least two sizes smaller than the object and can fit under it. Hardness (Ex) An animated object has the same hardness it had before it was animated. Improved Speed (Ex) The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multiple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed. Trample (Ex) An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object’s slam damage + 1½ times its Strength bonus. Opponents who do not make attacks of opportunity against the object can attempt Reflex saves (DC 10 + ½ object’s HD + object’s Str modifier) to halve the damage.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "Construct traits",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Medium Construct"
+            ],
+            "Special Attacks": [
+              "See text"
+            ],
+            "Special Qualities": [
+              "Construct traits, darkvision 60 ft., low-light vision; also see text"
+            ],
+            "Full Attack": [
+              "Slam +2 melee (1d6+1)"
+            ],
+            "Space/Reach": [
+              "5 ft./5 ft."
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "unmappable",
+        "mapped": false,
+        "unmappable": true,
+        "target_name": "",
+        "target_text": "",
+        "structured": {
+          "mechanics_raw": {
+            "targets": "",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {},
+        "rationale": ""
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "dev",
+        "validator_status": "ok",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "66a67d722440",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 0,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "term_not_in_description"
+        ],
+        "attempts_count": 1,
+        "errors_last": [],
+        "warnings_last": [],
+        "preserved_function": "",
+        "unmappable_reason": "The input 'Construct traits' is a category of passive racial/creature traits (including darkvision, low-light vision, and the specific rules for animated objects like hardness, movement bonuses, etc.) rather than a single named ability with a distinct trigger and effect. The provided description lists general rules for 'Animated Objects' but does not describe a specific, isolated ability named 'Construct traits' that can be mapped to a single PF2e ability entry. Per the instructions, I cannot invent mechanics or split these general passive traits into a single ability without a clear source name and specific effect text for that particular ability.",
+        "graph_links": {
+          "source_creature_id": "animated_object_medium",
+          "source_ability_id": "abl:3ded9c80ff10072b",
+          "target_reference_id": "creature-2820",
+          "graph_ability_node_id_hint": "abl:e503e2f98f732b59",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    },
+    {
+      "case_id": "animated_object_medium__special_qualities__darkvision_60_ft",
+      "source_creature_id": "animated_object_medium",
+      "target_pf2e_reference_id": "creature-2820",
+      "source_ability": {
+        "source_ability_id": "abl:b1aff13e86594137",
+        "name": "darkvision 60 ft",
+        "original_text": "Source attribute: Special Qualities\nSource value: darkvision 60 ft\n\nAnimated Object Animated objects come in all sizes, shapes, and colors. They owe their existence as creatures to spells such as animate objects or similar supernatural abilities. Combat Animated objects fight only as directed by the animator. They follow orders without question and to the best of their abilities. Since they do not need to breathe and never tire, they can be extremely capable minions. An animated object can have one or more of the following special abilities, depending on its form. Blind (Ex) A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent’s head, causing that creature to be blinded until removed. Constrict (Ex) A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 1½ times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multiple creatures at once, if they all are at least two sizes smaller than the object and can fit under it. Hardness (Ex) An animated object has the same hardness it had before it was animated. Improved Speed (Ex) The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multiple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed. Trample (Ex) An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object’s slam damage + 1½ times its Strength bonus. Opponents who do not make attacks of opportunity against the object can attempt Reflex saves (DC 10 + ½ object’s HD + object’s Str modifier) to halve the damage.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "darkvision 60 ft",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Medium Construct"
+            ],
+            "Special Attacks": [
+              "See text"
+            ],
+            "Special Qualities": [
+              "Construct traits, darkvision 60 ft., low-light vision; also see text"
+            ],
+            "Full Attack": [
+              "Slam +2 melee (1d6+1)"
+            ],
+            "Space/Reach": [
+              "5 ft./5 ft."
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Darkvision",
+        "target_text": "[[RANGE_1]] of dark vision in total darkness.",
+        "structured": {
+          "range": "[[RANGE_1]]",
+          "mechanics_raw": {
+            "targets": "",
+            "range": "[[RANGE_1]]",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {
+          "RANGE_1": "pending_balancing"
+        },
+        "rationale": "The creature can see in darkness as if it were dim light, and in total darkness as if it were dim light."
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "dev",
+        "validator_status": "validation_failed",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "e4048d6d0a25",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 0,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "term_not_in_description"
+        ],
+        "attempts_count": 3,
+        "errors_last": [
+          "mapped_but_empty:action_type"
+        ],
+        "warnings_last": [],
+        "preserved_function": "The creature can see in darkness as if it were dim light, and in total darkness as if it were dim light.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "animated_object_medium",
+          "source_ability_id": "abl:b1aff13e86594137",
+          "target_reference_id": "creature-2820",
+          "graph_ability_node_id_hint": "abl:537c40d921dc870d",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    },
+    {
+      "case_id": "animated_object_medium__special_qualities__low_light_vision_also_see_text",
+      "source_creature_id": "animated_object_medium",
+      "target_pf2e_reference_id": "creature-2820",
+      "source_ability": {
+        "source_ability_id": "abl:c7ed151d073f568f",
+        "name": "low-light vision ; also see text",
+        "original_text": "Source attribute: Special Qualities\nSource value: low-light vision ; also see text\n\nAnimated Object Animated objects come in all sizes, shapes, and colors. They owe their existence as creatures to spells such as animate objects or similar supernatural abilities. Combat Animated objects fight only as directed by the animator. They follow orders without question and to the best of their abilities. Since they do not need to breathe and never tire, they can be extremely capable minions. An animated object can have one or more of the following special abilities, depending on its form. Blind (Ex) A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent’s head, causing that creature to be blinded until removed. Constrict (Ex) A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 1½ times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multiple creatures at once, if they all are at least two sizes smaller than the object and can fit under it. Hardness (Ex) An animated object has the same hardness it had before it was animated. Improved Speed (Ex) The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multiple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed. Trample (Ex) An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object’s slam damage + 1½ times its Strength bonus. Opponents who do not make attacks of opportunity against the object can attempt Reflex saves (DC 10 + ½ object’s HD + object’s Str modifier) to halve the damage.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "low-light vision ; also see text",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Medium Construct"
+            ],
+            "Special Attacks": [
+              "See text"
+            ],
+            "Special Qualities": [
+              "Construct traits, darkvision 60 ft., low-light vision; also see text"
+            ],
+            "Full Attack": [
+              "Slam +2 melee (1d6+1)"
+            ],
+            "Space/Reach": [
+              "5 ft./5 ft."
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Low-Light Vision",
+        "target_text": "[[MONSTER]] can see in dim light as if it were bright light, and in darkness as if it were dim light.",
+        "structured": {
+          "action_cost": "passive",
+          "mechanics_raw": {
+            "targets": "",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {},
+        "rationale": "The ability grants the creature enhanced vision in low-light conditions, allowing it to perceive dim light as bright and darkness as dim."
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "dev",
+        "validator_status": "ok",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "62f672e22e28",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 0,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "term_not_in_description"
+        ],
+        "attempts_count": 2,
+        "errors_last": [],
+        "warnings_last": [],
+        "preserved_function": "The ability grants the creature enhanced vision in low-light conditions, allowing it to perceive dim light as bright and darkness as dim.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "animated_object_medium",
+          "source_ability_id": "abl:c7ed151d073f568f",
+          "target_reference_id": "creature-2820",
+          "graph_ability_node_id_hint": "abl:8f72442cff56f609",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    },
+    {
+      "case_id": "ankheg__special_attacks__improved_grab",
+      "source_creature_id": "ankheg",
+      "target_pf2e_reference_id": "creature-2822",
+      "source_ability": {
+        "source_ability_id": "abl:12595aac276182c2",
+        "name": "Improved grab",
+        "original_text": "Source attribute: Special Attacks\nSource value: Improved grab\n\nAnkheg The ankheg is a burrowing monster with a taste for fresh meat. An ankheg has six legs, and some specimens are yellow rather than brown. It is about 10 feet long and weighs about 800 pounds. An ankheg burrows with legs and mandibles. A burrowing ankheg usually does not make a usable tunnel, but can construct a tunnel; it burrows at half speed when it does so. It often digs a winding tunnel up to 40 feet below the surface in the rich soil of forests or farmlands. The tunnel is 5 feet tall and wide, and from 60 to 150 feet long ([1d10 + 5] × 10). Combat An ankheg usually lies 5 to 10 feet below the surface until its antennae detect the approach of prey. It then burrows up to attack. (Treat this as a charge, even though the ankheg does not need to move 10 feet before attacking.) Clusters of ankhegs share the same territory but do not cooperate. Improved Grab (Ex) To use this ability, an ankheg must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If the ankheg is damaged after grabbing its prey, it retreats backward down its tunnel at its land speed (not its burrow speed), dragging the victim with it. Spit Acid (Ex) 30-ft. line, once every 6 hours; damage 4d4 acid, Reflex DC 14 half. One such attack depletes the ankheg’s acid supply for 6 hours. It cannot spit acid or deal acid damage during this time. The save DC is Constitution-based. An ankheg does not use this ability unless it is desperate or frustrated. It most often spits acid when reduced to fewer than half its full normal hit points or when it has not successfully grabbed an opponent.",
+        "extracted_context": {
+          "source_attribute": "Special Attacks",
+          "source_value": "Improved grab",
+          "mapping_category": "3",
+          "stat_block_fields": {
+            "Size/Type": [
+              "Large Magical Beast"
+            ],
+            "Special Attacks": [
+              "Improved grab, spit acid"
+            ],
+            "Special Qualities": [
+              "Darkvision 60 ft., low-light vision, tremorsense 60 ft."
+            ],
+            "Full Attack": [
+              "Bite +7 melee (2d6+7 plus 1d4 acid)"
+            ],
+            "Space/Reach": [
+              "10 ft./5 ft."
+            ]
+          }
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Improved Grab",
+        "target_text": "The creature can start a grapple as a free action without provoking an attack of opportunity. If the creature is damaged after grabbing its prey, it retreats backward down its tunnel at its land speed (not its burrow speed), dragging the victim with it.",
+        "structured": {
+          "action_cost": "free-action",
+          "requirements": "Hit with bite attack",
+          "target": "one creature hit by the bite attack",
+          "mechanics_raw": {
+            "targets": "one creature hit by the bite attack",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {},
+        "rationale": "The ability allows the creature to automatically initiate a grapple on a successful bite hit and retreat with the victim if damaged."
+      },
+      "reviewed_reference": {
+        "expected_decision": null,
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": []
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T215000Z",
+        "variant": "baseline",
+        "label": "silver_benchmark_smoke_qwen35_9b",
+        "mapping_category": "3",
+        "split": "test",
+        "validator_status": "ok",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "34417b763e4d",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 12,
+          "name_leaked": false
+        },
+        "extract_flags": [],
+        "attempts_count": 1,
+        "errors_last": [],
+        "warnings_last": [],
+        "preserved_function": "The ability allows the creature to automatically initiate a grapple on a successful bite hit and retreat with the victim if damaged.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "ankheg",
+          "source_ability_id": "abl:12595aac276182c2",
+          "target_reference_id": "creature-2822",
+          "graph_ability_node_id_hint": "abl:8b851abcd547e117",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T215000Z"
+    }
+  ]
+}

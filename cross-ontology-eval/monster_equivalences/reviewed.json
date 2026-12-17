@@ -1,0 +1,39 @@
+{
+  "Aasimar": {
+    "dnd_name": "Aasimar",
+    "pf2e_name": "Yamah",
+    "pf2e_id": "creature-4093",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4093",
+    "score": 0.535,
+    "candidate_index": 1,
+    "reviewed_at": "2026-12-10T17:54:39"
+  },
+  "Aboleth": {
+    "dnd_name": "Aboleth",
+    "pf2e_name": "Alghollthu Master",
+    "pf2e_id": "creature-2",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2",
+    "score": 0.5501,
+    "candidate_index": 0,
+    "reviewed_at": "2026-12-10T17:31:16"
+  },
+  "Aboleth Mage": {
+    "dnd_name": "Aboleth Mage",
+    "skipped": true,
+    "reviewed_at": "2026-12-10T17:25:02"
+  },
+  "Abyssal Greater Basilisk": {
+    "dnd_name": "Abyssal Greater Basilisk",
+    "pf2e_name": "Eylthia's Basilisk",
+    "pf2e_id": "creature-3993",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3993",
+    "score": 0.6523,
+    "candidate_index": 1,
+    "reviewed_at": "2026-12-10T17:27:25"
+  },
+  "Achaierai": {
+    "dnd_name": "Achaierai",
+    "skipped": true,
+    "reviewed_at": "2026-12-10T17:28:22"
+  }
+}

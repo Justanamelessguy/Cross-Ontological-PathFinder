@@ -1,0 +1,122 @@
+{
+  "artifacts": {
+    "generated_graph": "artifacts/pipeline_audit/llm_off_troll/generated_graph.json",
+    "generated_ir": "artifacts/pipeline_audit/llm_off_troll/generated_ir.json",
+    "generated_ontology": "artifacts/pipeline_audit/llm_off_troll/generated_ontology.json",
+    "generated_rules": "artifacts/pipeline_audit/llm_off_troll/generated_rules.json",
+    "manifest": "artifacts/pipeline_audit/llm_off_troll/manifest.json",
+    "partition_report": "artifacts/pipeline_audit/llm_off_troll/partition_report.json",
+    "reference_eval": "artifacts/pipeline_audit/llm_off_troll/reference_eval.json",
+    "reference_graph": "artifacts/pipeline_audit/llm_off_troll/reference_graph.json",
+    "reference_ir": "artifacts/pipeline_audit/llm_off_troll/reference_ir.json",
+    "results": "artifacts/pipeline_audit/llm_off_troll/transformation_results.json"
+  },
+  "manifest": {
+    "category_status_counts": {
+      "1": {
+        "ok": 5
+      },
+      "2": {
+        "ok": 4,
+        "unresolved": 8
+      },
+      "3": {
+        "skipped": 8,
+        "unmappable": 9
+      },
+      "unclassified": {}
+    },
+    "component_count": 34,
+    "config_hashes": {
+      "aliases_sha256": "4976613c1ab00d94f9e77f7efa2ccf9a34c3f52c40144e2aa7da5441f24c64bc",
+      "annotation_store_sha256": "3b3dbd05e1b9d14642adcd4a9e88911e9fd78fc905ec7bea2a8da1c0c4f569d7",
+      "attribute_mapping_spec_sha256": "9564bf831a0f448c2529ffa0a2b350bad37a5ea1c3ca8710dc199e566f1673ac",
+      "eval_config_sha256": "610b5ef2b193aaf0b8ec0d8c5151660b4b6bea9e6704c6eecec9e7726f8ec557",
+      "ontology_sha256": "03c3c8310fb7d8a19f2a06a2974a6d6d6665d75a6d95ab31179b8b295a32ac5e",
+      "pf2e_rules_sha256": "8ca70348aacdba4b0167687055eb243851c67232bf6507a5b451ec04932650b5",
+      "semantic_references_sha256": "663074efbf19b5f29614dd888b8e69c96fddb2aae8e25478da7a1ccbc1735f6a"
+    },
+    "config_versions": {
+      "adapter": "1.0.0",
+      "aliases": "1.0.0",
+      "code": "0.1.0",
+      "converter": "1.0.0",
+      "eval_config": "1.0.0",
+      "graph_schema": "1.0.0",
+      "ir_schema": "1.0.0",
+      "ontology": "1.0.0",
+      "parser": "1.0.0"
+    },
+    "dataset_version": "610b5ef2b193aaf0b8ec0d8c5151660b4b6bea9e6704c6eecec9e7726f8ec557",
+    "generated_graph_hash": "6b0071952a6e1f54ed5bca35815284d176c610d14db63f40d7f2b1e8fd980b1f",
+    "generated_ir_hash": "6037a572cbd1d8f84719fc204656f54b4a0342e32c20d92f5da717790987b73f",
+    "llm_mode": "off",
+    "partition_report": {
+      "category_1": [
+        "cmp:60de27cff01dd42c",
+        "cmp:622ab6cdcc300fc9",
+        "cmp:13fda3a3ab0509c4",
+        "cmp:3afad7054b023450",
+        "cmp:0d567fbd720e9d97"
+      ],
+      "category_1_count": 5,
+      "category_2": [
+        "cmp:50516340f75eeae0",
+        "cmp:caee252212e81ddf",
+        "cmp:8c40e8a5a45645fa",
+        "cmp:8f3d95937f0a464c",
+        "cmp:fd549e5b49e6a6c8",
+        "cmp:3735eb23809d835b",
+        "cmp:4ae9a6add087570b",
+        "cmp:6921e7152217be4e",
+        "cmp:bdb37b4bca23c302",
+        "cmp:568cca79445fb25b",
+        "cmp:241cfbc509af9968",
+        "cmp:3acc3a213281248f"
+      ],
+      "category_2_count": 12,
+      "category_3": [
+        "cmp:6f830bc2f2daa73c",
+        "cmp:f4e1512152424a48",
+        "cmp:eaeb650236efa09b",
+        "cmp:8cc1a0dfea8d13dc",
+        "cmp:79966b4562e48c8d",
+        "cmp:9c368271a9f9ff4a",
+        "cmp:4328d2ef627ebd87",
+        "cmp:4d56429db7564841",
+        "cmp:fd211d7a5d531655",
+        "cmp:0e7b2554fe7c583c",
+        "cmp:44836fbfe9a72949",
+        "cmp:27379c535ccefd7c",
+        "cmp:dbbb868283425b86",
+        "cmp:83866cadf6078ec4",
+        "cmp:e3de6ad74fe4a6ad",
+        "cmp:30c9265f1a61471d",
+        "cmp:3e1da9d39b9aff23"
+      ],
+      "category_3_count": 17,
+      "extraction_failures": [],
+      "unclassified": [],
+      "unclassified_count": 0
+    },
+    "result_count": 34,
+    "result_outcome_counts": {
+      "insufficient_source_information": 16,
+      "not_applicable": 9,
+      "transferred": 5,
+      "transformed": 4
+    },
+    "result_status_counts": {
+      "ok": 9,
+      "skipped": 8,
+      "unmappable": 9,
+      "unresolved": 8
+    },
+    "source_creature_id": "dnd35_troll",
+    "source_path": "/home/sven-gahlinger/git-repos/Cross-Ontological-PathFinder/cross-ontology-eval/monster_data/dnd35_expanded/dnd35_troll.json",
+    "target_creature_id": "creature-395",
+    "target_path": "/home/sven-gahlinger/git-repos/Cross-Ontological-PathFinder/cross-ontology-eval/monster_data/pf2e/pf2e_troll_395.json",
+    "transform_run_id": "audit_off"
+  },
+  "transform_run_id": "audit_off"
+}

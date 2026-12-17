@@ -1,0 +1,688 @@
+{
+  "provenance": {
+    "analysis": "preliminary_unmappable_decision_assessment",
+    "generated_at": "2026-12-16T05:19:22.586970+00:00",
+    "source_run_id": "20261215Tfull1",
+    "source_runs_log": "/home/sven-gahlinger/git-repos/Cross-Ontological-PathFinder/llm_transform/logs/runs.jsonl",
+    "source_cases": "/home/sven-gahlinger/git-repos/Cross-Ontological-PathFinder/llm_transform/data/cat3_full_identical_cases.jsonl",
+    "independent_model": "qwen3.5:9b",
+    "independent_model_host": "http://172.17.0.1:11434",
+    "independent_model_think": false,
+    "independent_model_options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict_decision": 500,
+      "num_predict_reconstruction": 700
+    },
+    "original_model_from_run": "qwen3.5:9b",
+    "config_hash": "b21bc71cfca278865748e773fff29cb59481ab989614dfa7aee0e72b5817791b",
+    "script": "llm_transform/src/assess_unmappable.py",
+    "notes": [
+      "Original generation outputs and eval results were not modified.",
+      "Independent model did not receive first model decision or explanation.",
+      "PF2e evidence is deterministic term/name matching only; not semantic equivalence proof.",
+      "Model agreement is not ground truth. No accuracy/precision claimed without expert-confirmed references."
+    ],
+    "independent_model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "independent_model_details": {
+      "parent_model": "model.gguf",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "9.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 4096,
+      "runner": "llamacpp"
+    },
+    "original_model_digest_from_run": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+    "pf2e_index": {
+      "creatures_indexed": 4128,
+      "rules_docs": [
+        "cross-ontology-eval/config/pf2e_rules_v1.json",
+        "cross-ontology-eval/config/ontology_v1.json",
+        "cross-ontology-eval/config/attribute_mapping_spec_v1.json"
+      ],
+      "rules_docs_sha256": {
+        "cross-ontology-eval/config/pf2e_rules_v1.json": "8ca70348aacdba4b0167687055eb243851c67232bf6507a5b451ec04932650b5",
+        "cross-ontology-eval/config/ontology_v1.json": "03c3c8310fb7d8a19f2a06a2974a6d6d6665d75a6d95ab31179b8b295a32ac5e",
+        "cross-ontology-eval/config/attribute_mapping_spec_v1.json": "9564bf831a0f448c2529ffa0a2b350bad37a5ea1c3ca8710dc199e566f1673ac"
+      }
+    },
+    "n_records": 3,
+    "label_counts": {
+      "requires_fundamental_redesign": 1,
+      "insufficient_source_information": 2
+    }
+  },
+  "records": [
+    {
+      "case_id": "angel_astral_deva__special_qualities__resistance_to_electricity_10_and_fire_10",
+      "source_creature_id": "angel_astral_deva",
+      "source_ability_id": "abl:30ef8b1211953e8a",
+      "source_attribute": "Special Qualities",
+      "source_ability_name": "resistance to electricity 10 and fire 10",
+      "pair_verification_status": "llm_identical_unreviewed",
+      "target_pf2e_name": "Astral Deva",
+      "original_source_text_excerpt": "Angel, Astral Deva An astral deva is about 7½ feet tall and weighs about 250 pounds. Combat An astral deva is not afraid to enter melee combat. It takes a fierce joy in bashing evil foes with its powerful +3 heavy mace of disruption. An astral deva’s natural weapons, as well as any weapons it wields, are treated as good-aligned for the purpose of overcoming damage reduction. Spell-Like Abilities At will— aid, continual flame, detect evil, discern lies (DC 19), dispel evil (DC 20), dispel magic, ",
+      "evidence": {
+        "original_model_decision": {
+          "decision": "unmappable",
+          "explanation": "The input describes a passive 'Special Quality' (resistance) rather than an active ability with triggers, effects, or actions. Per Rule 1 ('Use only information from the input') and Rule 5 ('If PF2e has no sensible equivalent...'), this cannot be converted into an active PF2e ability structure without inventing mechanics.",
+          "preserved_function": "The ability grants the creature a fixed reduction in damage taken from electricity and fire, which is a static trait rather than an active ability.",
+          "validator_status": "ok",
+          "model": "qwen3.5:9b",
+          "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+          "run_id": "20261215Tfull1"
+        },
+        "independent_model_decision": {
+          "parsed": {
+            "decision": "mappable",
+            "confidence": "high",
+            "rationale": "The ability 'resistance to electricity 10 and fire 10' is a standard defensive trait in D&D 3.5e that maps directly to the Pathfinder 2e monster stat block entry under 'Defenses'. In PF2e, this is represented by adding 'Resistance: Electricity 10, Fire 10' to the creature's defenses section. No fundamental redesign or missing rules are required; it is a direct mechanical translation of damage reduction concepts.",
+            "pf2e_mechanics_considered": [
+              "Monster Defenses (Resistance)",
+              "Damage Type Reduction"
+            ],
+            "needs_redesign": false,
+            "insufficient_source": false
+          },
+          "raw": "{\n  \"decision\": \"mappable\",\n  \"confidence\": \"high\",\n  \"rationale\": \"The ability 'resistance to electricity 10 and fire 10' is a standard defensive trait in D&D 3.5e that maps directly to the Pathfinder 2e monster stat block entry under 'Defenses'. In PF2e, this is represented by adding 'Resistance: Electricity 10, Fire 10' to the creature's defenses section. No fundamental redesign or missing rules are required; it is a direct mechanical translation of damage reduction concepts.\",\n  \"pf2e_mechanics_considered\": [\n    \"Monster Defenses (Resistance)\",\n    \"Damage Type Reduction\"\n  ],\n  \"needs_redesign\": false,\n  \"insufficient_source\": false\n}",
+          "ok": true,
+          "error": null,
+          "model": "qwen3.5:9b",
+          "done_reason": "stop",
+          "prompt_eval_count": 697,
+          "eval_count": 177
+        },
+        "deterministic_pf2e_evidence": {
+          "search_terms": [
+            "resistance to electricity 10 and fire 10",
+            "special qualities",
+            "resistance",
+            "damage reduction",
+            "disease",
+            "aura",
+            "and",
+            "electricity",
+            "fire"
+          ],
+          "hits": [
+            {
+              "kind": "rules_ontology",
+              "source": "cross-ontology-eval/config/ontology_v1.json",
+              "matched_terms": [
+                "electricity",
+                "fire"
+              ],
+              "note": "term match in rules/ontology/spec (not semantic equivalence)"
+            },
+            {
+              "kind": "rules_ontology",
+              "source": "cross-ontology-eval/config/attribute_mapping_spec_v1.json",
+              "matched_terms": [
+                "special qualities",
+                "resistance",
+                "aura",
+                "and"
+              ],
+              "note": "term match in rules/ontology/spec (not semantic equivalence)"
+            },
+            {
+              "kind": "rules_ontology",
+              "source": "cross-ontology-eval/config/pf2e_rules_v1.json",
+              "matched_terms": [
+                "resistance",
+                "and",
+                "electricity",
+                "fire"
+              ],
+              "note": "term match in rules/ontology/spec (not semantic equivalence)"
+            },
+            {
+              "kind": "target_pf2e_statblock",
+              "source": "cross-ontology-eval/monster_data/pf2e/pf2e_astral_deva_16.json",
+              "matched_terms": [
+                "disease",
+                "aura",
+                "and",
+                "fire"
+              ],
+              "snippets": [
+                "=86), [heal](/spells.aspx?id=148), [remove curse](/spells.aspx?id=250), [remove disease](/spells.aspx?id=251), [remove fear](/spells.aspx?id=252)\\n- **constant (5th)**\\n[tongues](/spells.aspx?id=340)\\n\\n**divine rituals** dc 36\\n\\n- **1st**\\n[angelic messenger",
+                "ap=\\\"medium\\\">\\n**hp** 285\\n\\n</row>\\n\\n**weaknesses**\\nevil 15\\n\\n**traveler’s aura** ([abjuration](/traits.aspx?id=2), [aura](/traits.aspx?id=206), [divine](/traits.aspx?id=48)) 20 feet. creatures in the astral deva’s aura are protected from ambient environm",
+                "elligence\": 4, \"level\": 14, \"markdown\": \"<title level=\\\"1\\\" pfs=\\\"standard\\\">[astral deva (emissary angel)](/monsters.aspx?id=16)</title>\\n\\n<row gap=\\\"medium\\\">\\n\\n<column gap=\\\"medium\\\" flex=\\\"1 1 400px\\\">\\n\\nastral devas are the elite messengers",
+                "deity. an astral deva created by sarenrae, for example, might have hair made of fire, while one created by torag might look more dwarven, and one created by desna could have butterfly wings instead of feathered wings. it’s not unusual for astral devas created "
+              ],
+              "note": "term match in paired PF2e target statblock (not semantic equivalence)"
+            },
+            {
+              "kind": "pf2e_corpus_examples",
+              "matches": [
+                {
+                  "creature": "Ancient Brass Dragon",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_ancient_brass_dragon_144.json",
+                  "matched_terms": [
+                    "aura",
+                    "and",
+                    "fire"
+                  ]
+                },
+                {
+                  "creature": "Stone-Breasted Owl",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_stone_breasted_owl_2464.json",
+                  "matched_terms": [
+                    "resistance",
+                    "disease",
+                    "and"
+                  ]
+                },
+                {
+                  "creature": "Tar Zombie Mammoth",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_tar_zombie_mammoth_1819.json",
+                  "matched_terms": [
+                    "disease",
+                    "and",
+                    "fire"
+                  ]
+                },
+                {
+                  "creature": "Vorrea Talminari",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_vorrea_talminari_4797.json",
+                  "matched_terms": [
+                    "resistance",
+                    "and",
+                    "fire"
+                  ]
+                },
+                {
+                  "creature": "Karumzek Swarm",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_karumzek_swarm_1655.json",
+                  "matched_terms": [
+                    "resistance",
+                    "and"
+                  ]
+                },
+                {
+                  "creature": "Urdefhan Tormentor",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_urdefhan_tormentor_4600.json",
+                  "matched_terms": [
+                    "disease",
+                    "and"
+                  ]
+                },
+                {
+                  "creature": "Nightgaunt",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_nightgaunt_4488.json",
+                  "matched_terms": [
+                    "resistance",
+                    "and",
+                    "fire"
+                  ]
+                },
+                {
+                  "creature": "Narwhal",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_narwhal_1245.json",
+                  "matched_terms": [
+                    "resistance",
+                    "and"
+                  ]
+                }
+              ],
+              "note": "name/term matches in other PF2e statblocks; examples only, not equivalence proof"
+            }
+          ],
+          "target_statblock_match": {
+            "kind": "target_pf2e_statblock",
+            "source": "cross-ontology-eval/monster_data/pf2e/pf2e_astral_deva_16.json",
+            "matched_terms": [
+              "disease",
+              "aura",
+              "and",
+              "fire"
+            ],
+            "snippets": [
+              "=86), [heal](/spells.aspx?id=148), [remove curse](/spells.aspx?id=250), [remove disease](/spells.aspx?id=251), [remove fear](/spells.aspx?id=252)\\n- **constant (5th)**\\n[tongues](/spells.aspx?id=340)\\n\\n**divine rituals** dc 36\\n\\n- **1st**\\n[angelic messenger",
+              "ap=\\\"medium\\\">\\n**hp** 285\\n\\n</row>\\n\\n**weaknesses**\\nevil 15\\n\\n**traveler’s aura** ([abjuration](/traits.aspx?id=2), [aura](/traits.aspx?id=206), [divine](/traits.aspx?id=48)) 20 feet. creatures in the astral deva’s aura are protected from ambient environm",
+              "elligence\": 4, \"level\": 14, \"markdown\": \"<title level=\\\"1\\\" pfs=\\\"standard\\\">[astral deva (emissary angel)](/monsters.aspx?id=16)</title>\\n\\n<row gap=\\\"medium\\\">\\n\\n<column gap=\\\"medium\\\" flex=\\\"1 1 400px\\\">\\n\\nastral devas are the elite messengers",
+              "deity. an astral deva created by sarenrae, for example, might have hair made of fire, while one created by torag might look more dwarven, and one created by desna could have butterfly wings instead of feathered wings. it’s not unusual for astral devas created "
+            ],
+            "note": "term match in paired PF2e target statblock (not semantic equivalence)"
+          }
+        },
+        "candidate_reconstruction": {
+          "parsed": {
+            "can_reconstruct": false,
+            "candidate_name": "Astral Deva",
+            "candidate_action": "resistance to electricity 10 and fire 10",
+            "candidate_effect": "You have resistance 10 to electricity and fire.",
+            "candidate_traits": [
+              "Special Qualities"
+            ],
+            "pf2e_notes": "The source ability 'resistance to electricity 10 and fire 10' is listed under Special Qualities for the Astral Deva in D&D 3.5e. While PF2e has a standard action called 'Resistance' that can be applied as a trait, the specific combination of resistances (electricity and fire) with magnitude 10 is not a single named ability or spell in the provided source text. The source text lists this as a static property ('Special Qualities') rather than an active effect to be reconstructed via a PF2e action like 'Resistance'. Furthermore, the prompt requires using only source info; the source does not provide a specific PF2e equivalent action name for this exact stat block entry, nor does it describe the mechanics of gaining these resistances as an action. Therefore, a conservative reconstruction proposing a specific PF2e action name is not possible without inventing content or assuming external knowledge not present in the provided text.",
+            "unsupported_or_missing": [
+              "The source text lists 'resistance to electricity 10 and fire 10' as a static Special Quality. There is no corresponding PF2e action named 'Resistance' that specifically grants both electricity and fire resistance simultaneously with magnitude 10 in the provided text. The standard PF2e 'Resistance' action typically applies to one element at a time or requires specific wording not found here. Reconstructing this as a single action would require inventing an action name or combining two separate actions, which violates the constraint to use only source info."
+            ]
+          },
+          "raw": "{\n  \"can_reconstruct\": false,\n  \"candidate_name\": \"Astral Deva\",\n  \"candidate_action\": \"resistance to electricity 10 and fire 10\",\n  \"candidate_effect\": \"You have resistance 10 to electricity and fire.\",\n  \"candidate_traits\": [\"Special Qualities\"],\n  \"pf2e_notes\": \"The source ability 'resistance to electricity 10 and fire 10' is listed under Special Qualities for the Astral Deva in D&D 3.5e. While PF2e has a standard action called 'Resistance' that can be applied as a trait, the specific combination of resistances (electricity and fire) with magnitude 10 is not a single named ability or spell in the provided source text. The source text lists this as a static property ('Special Qualities') rather than an active effect to be reconstructed via a PF2e action like 'Resistance'. Furthermore, the prompt requires using only source info; the source does not provide a specific PF2e equivalent action name for this exact stat block entry, nor does it describe the mechanics of gaining these resistances as an action. Therefore, a conservative reconstruction proposing a specific PF2e action name is not possible without inventing content or assuming external knowledge not present in the provided text.\",\n  \"unsupported_or_missing\": [\"The source text lists 'resistance to electricity 10 and fire 10' as a static Special Quality. There is no corresponding PF2e action named 'Resistance' that specifically grants both electricity and fire resistance simultaneously with magnitude 10 in the provided text. The standard PF2e 'Resistance' action typically applies to one element at a time or requires specific wording not found here. Reconstructing this as a single action would require inventing an action name or combining two separate actions, which violates the constraint to use only source info.\"]}",
+          "ok": true,
+          "error": null,
+          "model": "qwen3.5:9b"
+        }
+      },
+      "preliminary_assessment": {
+        "label": "requires_fundamental_redesign",
+        "label_reason": "independent model judged mappable but no safe candidate reconstruction produced",
+        "reconstruction_quality": {
+          "functional_preservation": "n/a",
+          "required_redesign": "n/a",
+          "unsupported_invention_risk": "n/a",
+          "apparent_pf2e_compatibility": "n/a",
+          "notes": "No candidate reconstruction produced."
+        },
+        "warning": "PRELIMINARY ONLY. No expert-confirmed reference. Model agreement is not ground truth."
+      }
+    },
+    {
+      "case_id": "angel_planetar__special_qualities__cold",
+      "source_creature_id": "angel_planetar",
+      "source_ability_id": "abl:78d793696303c20d",
+      "source_attribute": "Special Qualities",
+      "source_ability_name": "cold",
+      "pair_verification_status": "llm_identical_unreviewed",
+      "target_pf2e_name": "Planetar",
+      "original_source_text_excerpt": "Angel, Planetar A planetar is nearly 9 feet tall and weighs about 500 pounds. Combat Despite their vast array of magical powers, planetars are likely to wade into melee with their +3 greatswords. They particularly enjoy fighting fiends. A planetar’s natural weapons, as well as any weapons it wields, are treated as good-aligned for the purpose of overcoming damage reduction. Regeneration A planetar takes damage from evil-aligned weapons and from spells and effects with the evil descriptor. Spell-",
+      "evidence": {
+        "original_model_decision": {
+          "decision": "unmappable",
+          "explanation": "The input 'Attribute: Special Qualities Value: cold' refers to a creature trait (Immunity to Cold) rather than a specific ability name or spell-like effect. The provided description lists the Planetar's immunities as static traits, not an active ability with a distinct name, action type, or trigger that can be semantically reconstructed into a PF2e ability entry.",
+          "preserved_function": "",
+          "validator_status": "ok",
+          "model": "qwen3.5:9b",
+          "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+          "run_id": "20261215Tfull1"
+        },
+        "independent_model_decision": {
+          "parsed": {
+            "decision": "unmappable",
+            "confidence": "high",
+            "rationale": "The source text provided is a raw stat block for a D&D 3.5e Planetar, not a specific ability description. The 'cold' attribute listed under Special Qualities appears to be a parsing error or an incomplete entry (the actual text lists immunity to acid, cold, and petrification). Without the specific rules text describing how this 'cold' ability functions (e.g., is it a passive aura? A spell-like effect? Does it deal damage over time?), it is impossible to map it to Pathfinder 2e mechanics. Furthermore, the source explicitly states the creature has 'immunity to cold,' which contradicts the premise of having an active 'cold' ability unless that entry refers to a specific named power not present in the provided text. Due to insufficient source material and potential data corruption in the input, a conservative assessment deems this unmappable.",
+            "pf2e_mechanics_considered": [
+              "Monster Traits",
+              "Spell-Like Abilities",
+              "Aura Effects"
+            ],
+            "needs_redesign": true,
+            "insufficient_source": true
+          },
+          "raw": "{\n  \"decision\": \"unmappable\",\n  \"confidence\": \"high\",\n  \"rationale\": \"The source text provided is a raw stat block for a D&D 3.5e Planetar, not a specific ability description. The 'cold' attribute listed under Special Qualities appears to be a parsing error or an incomplete entry (the actual text lists immunity to acid, cold, and petrification). Without the specific rules text describing how this 'cold' ability functions (e.g., is it a passive aura? A spell-like effect? Does it deal damage over time?), it is impossible to map it to Pathfinder 2e mechanics. Furthermore, the source explicitly states the creature has 'immunity to cold,' which contradicts the premise of having an active 'cold' ability unless that entry refers to a specific named power not present in the provided text. Due to insufficient source material and potential data corruption in the input, a conservative assessment deems this unmappable.\",\n  \"pf2e_mechanics_considered\": [\n    \"Monster Traits\",\n    \"Spell-Like Abilities\",\n    \"Aura Effects\"\n  ],\n  \"needs_redesign\": true,\n  \"insufficient_source\": true\n}",
+          "ok": true,
+          "error": null,
+          "model": "qwen3.5:9b",
+          "done_reason": "stop",
+          "prompt_eval_count": 971,
+          "eval_count": 262
+        },
+        "deterministic_pf2e_evidence": {
+          "search_terms": [
+            "cold",
+            "special qualities",
+            "resistance",
+            "regeneration",
+            "damage reduction",
+            "poison",
+            "disease",
+            "aura"
+          ],
+          "hits": [
+            {
+              "kind": "rules_ontology",
+              "source": "cross-ontology-eval/config/ontology_v1.json",
+              "matched_terms": [
+                "cold",
+                "poison"
+              ],
+              "note": "term match in rules/ontology/spec (not semantic equivalence)"
+            },
+            {
+              "kind": "rules_ontology",
+              "source": "cross-ontology-eval/config/attribute_mapping_spec_v1.json",
+              "matched_terms": [
+                "special qualities",
+                "resistance",
+                "aura"
+              ],
+              "note": "term match in rules/ontology/spec (not semantic equivalence)"
+            },
+            {
+              "kind": "rules_ontology",
+              "source": "cross-ontology-eval/config/pf2e_rules_v1.json",
+              "matched_terms": [
+                "cold",
+                "resistance",
+                "poison"
+              ],
+              "note": "term match in rules/ontology/spec (not semantic equivalence)"
+            },
+            {
+              "kind": "target_pf2e_statblock",
+              "source": "cross-ontology-eval/monster_data/pf2e/pf2e_planetar_544.json",
+              "matched_terms": [
+                "regeneration",
+                "aura"
+              ],
+              "snippets": [
+                " status to all saves vs. magic\\n</row>\\n\\n<row gap=\\\"medium\\\">\\n**hp** 300\\n\\n, regeneration 15 (deactivated by evil)\\n\\n</row>\\n\\n**weaknesses**\\nevil 15\\n\\n**aura of righteousness** ([aura](/traits.aspx?id=206), [divine](/traits.aspx?id=48), [evocation](/tra",
+                "regeneration 15 (deactivated by evil)\\n\\n</row>\\n\\n**weaknesses**\\nevil 15\\n\\n**aura of righteousness** ([aura](/traits.aspx?id=206), [divine](/traits.aspx?id=48), [evocation](/traits.aspx?id=65)) 20 feet. allies in the planetar's aura gain a +2 status bonus t"
+              ],
+              "note": "term match in paired PF2e target statblock (not semantic equivalence)"
+            },
+            {
+              "kind": "pf2e_corpus_examples",
+              "matches": [
+                {
+                  "creature": "Stone-Breasted Owl",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_stone_breasted_owl_2464.json",
+                  "matched_terms": [
+                    "resistance",
+                    "poison",
+                    "disease"
+                  ]
+                },
+                {
+                  "creature": "Tar Zombie Mammoth",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_tar_zombie_mammoth_1819.json",
+                  "matched_terms": [
+                    "poison",
+                    "disease"
+                  ]
+                },
+                {
+                  "creature": "Karumzek Swarm",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_karumzek_swarm_1655.json",
+                  "matched_terms": [
+                    "resistance",
+                    "poison"
+                  ]
+                },
+                {
+                  "creature": "Nightgaunt",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_nightgaunt_4488.json",
+                  "matched_terms": [
+                    "cold",
+                    "resistance"
+                  ]
+                },
+                {
+                  "creature": "Narwhal",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_narwhal_1245.json",
+                  "matched_terms": [
+                    "cold",
+                    "resistance",
+                    "poison"
+                  ]
+                },
+                {
+                  "creature": "D'ziriak",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_d_ziriak_644.json",
+                  "matched_terms": [
+                    "resistance",
+                    "aura"
+                  ]
+                },
+                {
+                  "creature": "Living Lodestone",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_living_lodestone_2649.json",
+                  "matched_terms": [
+                    "resistance",
+                    "poison",
+                    "aura"
+                  ]
+                },
+                {
+                  "creature": "Sootsoldiers",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_sootsoldiers_2639.json",
+                  "matched_terms": [
+                    "cold",
+                    "poison"
+                  ]
+                }
+              ],
+              "note": "name/term matches in other PF2e statblocks; examples only, not equivalence proof"
+            }
+          ],
+          "target_statblock_match": {
+            "kind": "target_pf2e_statblock",
+            "source": "cross-ontology-eval/monster_data/pf2e/pf2e_planetar_544.json",
+            "matched_terms": [
+              "regeneration",
+              "aura"
+            ],
+            "snippets": [
+              " status to all saves vs. magic\\n</row>\\n\\n<row gap=\\\"medium\\\">\\n**hp** 300\\n\\n, regeneration 15 (deactivated by evil)\\n\\n</row>\\n\\n**weaknesses**\\nevil 15\\n\\n**aura of righteousness** ([aura](/traits.aspx?id=206), [divine](/traits.aspx?id=48), [evocation](/tra",
+              "regeneration 15 (deactivated by evil)\\n\\n</row>\\n\\n**weaknesses**\\nevil 15\\n\\n**aura of righteousness** ([aura](/traits.aspx?id=206), [divine](/traits.aspx?id=48), [evocation](/traits.aspx?id=65)) 20 feet. allies in the planetar's aura gain a +2 status bonus t"
+            ],
+            "note": "term match in paired PF2e target statblock (not semantic equivalence)"
+          }
+        },
+        "candidate_reconstruction": null
+      },
+      "preliminary_assessment": {
+        "label": "insufficient_source_information",
+        "label_reason": "independent model flagged insufficient source information",
+        "reconstruction_quality": {
+          "functional_preservation": "n/a",
+          "required_redesign": "n/a",
+          "unsupported_invention_risk": "n/a",
+          "apparent_pf2e_compatibility": "n/a",
+          "notes": "No candidate reconstruction produced."
+        },
+        "warning": "PRELIMINARY ONLY. No expert-confirmed reference. Model agreement is not ground truth."
+      }
+    },
+    {
+      "case_id": "angel_solar__special_qualities__cold",
+      "source_creature_id": "angel_solar",
+      "source_ability_id": "abl:682b62b828778bc5",
+      "source_attribute": "Special Qualities",
+      "source_ability_name": "cold",
+      "pair_verification_status": "llm_identical_unreviewed",
+      "target_pf2e_name": "Solar",
+      "original_source_text_excerpt": "Angel, Solar A solar has a deep and commanding voice, and stands about 9 feet tall. It weighs about 500 pounds. Combat Solars are puissant champions of good. Only the most powerful fiends approach their power. Even more fearsome than their +5 dancing greatswords are their +2 composite longbows that create any sort of slaying arrow when drawn. A solar’s natural weapons, as well as any weapons it wields, are treated as good-aligned and epic for the purpose of overcoming damage reduction. Change Sh",
+      "evidence": {
+        "original_model_decision": {
+          "decision": "unmappable",
+          "explanation": "The input 'Attribute: Special Qualities Value: cold' refers to a creature trait (Immunity to Cold) rather than a specific ability name or spell-like effect. The provided description lists immunities as part of the stat block but does not provide a separate rule text describing an active ability named 'cold'. Per Rule 1 and Rule 5, this cannot be mapped as a distinct ability because there is no functional ability text to reconstruct, only a passive trait listed in the stat block.",
+          "preserved_function": "",
+          "validator_status": "ok",
+          "model": "qwen3.5:9b",
+          "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+          "run_id": "20261215Tfull1"
+        },
+        "independent_model_decision": {
+          "parsed": {
+            "decision": "unmappable",
+            "confidence": "high",
+            "rationale": "The source ability 'cold' listed under Special Qualities in the provided D&D 3.5e stat block is a direct copy-paste error or placeholder text, as the context explicitly states the creature (a Solar) has 'immunity to acid, cold, and petrification'. In PF2e, immunity traits are represented by specific keywords (e.g., 'Immune: Cold') rather than a generic 'cold' string. Furthermore, the source data lacks the necessary mechanical details required for a direct mapping, such as the creature's Hit Dice, AC, saving throws, and specific spell slots or spell lists in a format compatible with PF2e statblock generation. The ability cannot be mapped without fundamental redesign to fit PF2e's trait system and missing critical numerical data from the provided text.",
+            "pf2e_mechanics_considered": [
+              "Immunity Traits",
+              "Spell-Like Abilities (SLAs)",
+              "Divine Spellcasting"
+            ],
+            "needs_redesign": true,
+            "insufficient_source": true
+          },
+          "raw": "{\n  \"decision\": \"unmappable\",\n  \"confidence\": \"high\",\n  \"rationale\": \"The source ability 'cold' listed under Special Qualities in the provided D&D 3.5e stat block is a direct copy-paste error or placeholder text, as the context explicitly states the creature (a Solar) has 'immunity to acid, cold, and petrification'. In PF2e, immunity traits are represented by specific keywords (e.g., 'Immune: Cold') rather than a generic 'cold' string. Furthermore, the source data lacks the necessary mechanical details required for a direct mapping, such as the creature's Hit Dice, AC, saving throws, and specific spell slots or spell lists in a format compatible with PF2e statblock generation. The ability cannot be mapped without fundamental redesign to fit PF2e's trait system and missing critical numerical data from the provided text.\",\n  \"pf2e_mechanics_considered\": [\n    \"Immunity Traits\",\n    \"Spell-Like Abilities (SLAs)\",\n    \"Divine Spellcasting\"\n  ],\n  \"needs_redesign\": true,\n  \"insufficient_source\": true\n}",
+          "ok": true,
+          "error": null,
+          "model": "qwen3.5:9b",
+          "done_reason": "stop",
+          "prompt_eval_count": 1117,
+          "eval_count": 255
+        },
+        "deterministic_pf2e_evidence": {
+          "search_terms": [
+            "cold",
+            "special qualities",
+            "resistance",
+            "regeneration",
+            "damage reduction",
+            "poison",
+            "disease",
+            "aura",
+            "ethereal"
+          ],
+          "hits": [
+            {
+              "kind": "rules_ontology",
+              "source": "cross-ontology-eval/config/ontology_v1.json",
+              "matched_terms": [
+                "cold",
+                "poison"
+              ],
+              "note": "term match in rules/ontology/spec (not semantic equivalence)"
+            },
+            {
+              "kind": "rules_ontology",
+              "source": "cross-ontology-eval/config/attribute_mapping_spec_v1.json",
+              "matched_terms": [
+                "special qualities",
+                "resistance",
+                "aura"
+              ],
+              "note": "term match in rules/ontology/spec (not semantic equivalence)"
+            },
+            {
+              "kind": "rules_ontology",
+              "source": "cross-ontology-eval/config/pf2e_rules_v1.json",
+              "matched_terms": [
+                "cold",
+                "resistance",
+                "poison"
+              ],
+              "note": "term match in rules/ontology/spec (not semantic equivalence)"
+            },
+            {
+              "kind": "target_pf2e_statblock",
+              "source": "cross-ontology-eval/monster_data/pf2e/pf2e_solar_545.json",
+              "matched_terms": [
+                "regeneration",
+                "disease",
+                "aura"
+              ],
+              "snippets": [
+                " status to all saves vs. magic\\n</row>\\n\\n<row gap=\\\"medium\\\">\\n**hp** 500\\n\\n, regeneration 20 (deactivated by evil)\\n\\n</row>\\n\\n**weaknesses**\\nevil 25\\n\\n**aura of protection** ([abjuration](/traits.aspx?id=2), [aura](/traits.aspx?id=206), [divine](/traits",
+                "r word stun](/spells.aspx?id=228), [remove curse](/spells.aspx?id=250), [remove disease](/spells.aspx?id=251), [revival](/spells.aspx?id=262)\\n- **constant (10th)**\\n[detect alignment](/spells.aspx?id=65) (evil only), [tongues](/spells.aspx?id=340), [true seei",
+                "regeneration 20 (deactivated by evil)\\n\\n</row>\\n\\n**weaknesses**\\nevil 25\\n\\n**aura of protection** ([abjuration](/traits.aspx?id=2), [aura](/traits.aspx?id=206), [divine](/traits.aspx?id=48)) 20 feet. allies in the solar's aura gain a +2 status bonus to ac a"
+              ],
+              "note": "term match in paired PF2e target statblock (not semantic equivalence)"
+            },
+            {
+              "kind": "pf2e_corpus_examples",
+              "matches": [
+                {
+                  "creature": "Stone-Breasted Owl",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_stone_breasted_owl_2464.json",
+                  "matched_terms": [
+                    "resistance",
+                    "poison",
+                    "disease"
+                  ]
+                },
+                {
+                  "creature": "Tar Zombie Mammoth",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_tar_zombie_mammoth_1819.json",
+                  "matched_terms": [
+                    "poison",
+                    "disease"
+                  ]
+                },
+                {
+                  "creature": "Karumzek Swarm",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_karumzek_swarm_1655.json",
+                  "matched_terms": [
+                    "resistance",
+                    "poison"
+                  ]
+                },
+                {
+                  "creature": "Nightgaunt",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_nightgaunt_4488.json",
+                  "matched_terms": [
+                    "cold",
+                    "resistance"
+                  ]
+                },
+                {
+                  "creature": "Narwhal",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_narwhal_1245.json",
+                  "matched_terms": [
+                    "cold",
+                    "resistance",
+                    "poison"
+                  ]
+                },
+                {
+                  "creature": "D'ziriak",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_d_ziriak_644.json",
+                  "matched_terms": [
+                    "resistance",
+                    "aura"
+                  ]
+                },
+                {
+                  "creature": "Living Lodestone",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_living_lodestone_2649.json",
+                  "matched_terms": [
+                    "resistance",
+                    "poison",
+                    "aura"
+                  ]
+                },
+                {
+                  "creature": "Sootsoldiers",
+                  "file": "cross-ontology-eval/monster_data/pf2e/pf2e_sootsoldiers_2639.json",
+                  "matched_terms": [
+                    "cold",
+                    "poison"
+                  ]
+                }
+              ],
+              "note": "name/term matches in other PF2e statblocks; examples only, not equivalence proof"
+            }
+          ],
+          "target_statblock_match": {
+            "kind": "target_pf2e_statblock",
+            "source": "cross-ontology-eval/monster_data/pf2e/pf2e_solar_545.json",
+            "matched_terms": [
+              "regeneration",
+              "disease",
+              "aura"
+            ],
+            "snippets": [
+              " status to all saves vs. magic\\n</row>\\n\\n<row gap=\\\"medium\\\">\\n**hp** 500\\n\\n, regeneration 20 (deactivated by evil)\\n\\n</row>\\n\\n**weaknesses**\\nevil 25\\n\\n**aura of protection** ([abjuration](/traits.aspx?id=2), [aura](/traits.aspx?id=206), [divine](/traits",
+              "r word stun](/spells.aspx?id=228), [remove curse](/spells.aspx?id=250), [remove disease](/spells.aspx?id=251), [revival](/spells.aspx?id=262)\\n- **constant (10th)**\\n[detect alignment](/spells.aspx?id=65) (evil only), [tongues](/spells.aspx?id=340), [true seei",
+              "regeneration 20 (deactivated by evil)\\n\\n</row>\\n\\n**weaknesses**\\nevil 25\\n\\n**aura of protection** ([abjuration](/traits.aspx?id=2), [aura](/traits.aspx?id=206), [divine](/traits.aspx?id=48)) 20 feet. allies in the solar's aura gain a +2 status bonus to ac a"
+            ],
+            "note": "term match in paired PF2e target statblock (not semantic equivalence)"
+          }
+        },
+        "candidate_reconstruction": null
+      },
+      "preliminary_assessment": {
+        "label": "insufficient_source_information",
+        "label_reason": "independent model flagged insufficient source information",
+        "reconstruction_quality": {
+          "functional_preservation": "n/a",
+          "required_redesign": "n/a",
+          "unsupported_invention_risk": "n/a",
+          "apparent_pf2e_compatibility": "n/a",
+          "notes": "No candidate reconstruction produced."
+        },
+        "warning": "PRELIMINARY ONLY. No expert-confirmed reference. Model agreement is not ground truth."
+      }
+    }
+  ]
+}

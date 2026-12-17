@@ -1,0 +1,105 @@
+{
+  "adapter_version": "1.0.0",
+  "aliases": "config/aliases_v1.json",
+  "annotation_store": "config/annotations_v1.json",
+  "attribute_mapping_spec": "config/attribute_mapping_spec_v1.json",
+  "category_map": {
+    "Ability": "ability_existence",
+    "Action": "action_cost",
+    "Attack": "attack",
+    "Condition": "condition",
+    "Creature": "other",
+    "Damage": "damage",
+    "Duration": "other",
+    "Effect": "effect_relation",
+    "Frequency": "other",
+    "Range": "other",
+    "Requirement": "other",
+    "StackingRule": "stacking_rule",
+    "Statistic": "numeric_statistic",
+    "Trait": "creature_trait",
+    "Trigger": "trigger",
+    "Unresolved": "descriptive_text"
+  },
+  "config_version": "1.0.0",
+  "converter_version": "1.0.0",
+  "graph_schema_version": "1.0.0",
+  "ir_schema_version": "1.0.0",
+  "matching": {
+    "alias": true,
+    "exact": true,
+    "fuzzy_final_scoring": false,
+    "typed_semantic": true,
+    "typed_semantic_min_margin": 0.1,
+    "typed_semantic_min_score": 0.6
+  },
+  "numeric_tolerances": {
+    "ac": 0,
+    "charisma": 0,
+    "condition_value": 0,
+    "constitution": 0,
+    "damage_formula": 0,
+    "dexterity": 0,
+    "fortitude": 0,
+    "hp": 0,
+    "intelligence": 0,
+    "level": 0,
+    "perception": 0,
+    "reflex": 0,
+    "strength": 0,
+    "will": 0,
+    "wisdom": 0
+  },
+  "ontology": "config/ontology_v1.json",
+  "pairing": {
+    "alternative_source": "monster_equivalences/best_guess.json",
+    "diagnostic_sources": [
+      "monster_equivalences_llm/llm_best_guess.json",
+      "monster_equivalences/reviewed.json",
+      "monster_equivalences_expanded/reviewed.json"
+    ],
+    "policy": "best_guess_only",
+    "source": "monster_equivalences_expanded/best_guess.json"
+  },
+  "parser_version": "1.0.0",
+  "paths": {
+    "artifacts": "artifacts",
+    "cache_dnd35": "monster_cache/dnd35",
+    "cache_pf2e": "monster_cache/pf2e",
+    "dnd35": "monster_data/dnd35",
+    "dnd35_expanded": "monster_data/dnd35_expanded",
+    "pf2e": "monster_data/pf2e"
+  },
+  "pf2e_rules": "config/pf2e_rules_v1.json",
+  "processing": {
+    "fail_fast": false,
+    "max_errors_logged": 10000
+  },
+  "statistic_category_overrides": {
+    "immunity": "creature_trait",
+    "item": "descriptive_text",
+    "language": "language",
+    "resistance": "creature_trait",
+    "sense": "descriptive_text",
+    "skill": "skill",
+    "speed": "descriptive_text",
+    "weakness": "creature_trait"
+  },
+  "weights": {
+    "ability_existence": 4.0,
+    "action_cost": 4.0,
+    "attack": 3.0,
+    "condition": 5.0,
+    "creature_trait": 2.0,
+    "damage": 5.0,
+    "descriptive_text": 0.2,
+    "effect_relation": 4.0,
+    "language": 0.5,
+    "numeric_statistic": 3.0,
+    "other": 1.0,
+    "skill": 1.0,
+    "stacking_rule": 4.0,
+    "trigger": 4.0
+  },
+  "semantic_references": "config/ability_semantic_references_v1.json"
+}

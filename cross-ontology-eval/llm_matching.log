@@ -1,0 +1,540 @@
+Building deterministic top-10 shortlists...
+Prepared 530 LLM tasks (stateless, one independent call each)
+LLM matching: 0 already done, 530 remaining
+[1/530] Aasimar -> Aasimar Redeemer
+[2/530] Aboleth -> Alghollthu Master
+[3/530] Aboleth Mage -> Alghollthu Master
+[4/530] Aboleth Mage, 10th-Level Wizard -> Veiled Master
+[5/530] Abyssal Greater Basilisk -> Eylthia's Basilisk
+[6/530] Achaierai -> Azmakian Effigy
+[7/530] Adult Arrowhawk -> Phantom Boar
+[8/530] Adult Tojanida -> Oceanid
+[9/530] Air Elemental, Elder -> Elemental Hurricane
+[10/530] Air Elemental, Greater -> Elemental Hurricane
+[11/530] Air Elemental, Huge -> Elemental Hurricane
+[12/530] Air Elemental, Large -> Elemental Hurricane
+[13/530] Air Elemental, Medium -> Living Whirlwind
+[14/530] Air Elemental, Small -> Air Scamp
+[15/530] Air Mephit -> Fear Eater
+[16/530] Allip -> Dalgyal Gwishin
+[17/530] Androsphinx -> Elder Sphinx
+[18/530] Angel -> Ghaele
+[19/530] Angel, Astral Deva -> Astral Deva
+[20/530] Angel, Planetar -> Planetar
+[21/530] Angel, Solar -> Solar
+[22/530] Animated Object, Gargantuan -> Animated Trebuchet
+[23/530] Animated Object, Huge -> Giant Animated Statue
+[24/530] Animated Object, Large -> Animated Wardrobe
+[25/530] Animated Object, Medium -> Animated Statue
+[26/530] Animated Object, Small -> Animated Broom
+[27/530] Animated Object, Tiny -> Animated Blades
+[28/530] Ankheg -> Ankhrav
+[29/530] Annis -> Annis Hag
+[30/530] Ape -> Ghost Ape
+[31/530] Aquatic Elf -> Azarketi Explorer
+[32/530] Aranea -> Kadlaka
+[33/530] Archon -> Shield Archon
+[34/530] Assassin Vine -> Assassin Vine
+[35/530] Athach -> Athach
+[36/530] Average Salamander -> Elananx
+[37/530] Average Xorn -> Venedaemon
+[38/530] Avoral -> Aesra
+[39/530] Azer -> Agadaz
+[40/530] Babau -> Babau
+[41/530] Baboon -> Kangaroo
+[42/530] Badger -> Badger
+[43/530] Baleen Whale -> Gbahali
+[44/530] Balor -> Balor
+[45/530] Barbed Devil (Hamatula) -> Hamatula
+[46/530] Barghest -> Greater Barghest
+[47/530] Basilisk -> Eylthia's Basilisk
+[48/530] Bat -> Stony Bat
+[49/530] Bat Swarm -> Bloodseeker Swarm
+[50/530] Bear, Black -> Black Bear
+[51/530] Bear, Brown -> Cave Bear
+[52/530] Bear, Polar -> Polar Bear
+[53/530] Bearded Devil (Barbazu) -> Barbazu
+[54/530] Bebilith -> Bebilith
+[55/530] Behir -> Behir
+[56/530] Belker -> Belker
+[57/530] Bison -> Bison
+[58/530] Black Dragon -> Adult Black Dragon
+[59/530] Black Pudding -> Black Pudding
+[60/530] Blink Dog -> Blink Dog
+[61/530] Blue Dragon -> Ancient Blue Dragon
+[62/530] Boar -> Boar
+[63/530] Bodak -> Bodak
+[64/530] Bone Devil (Osyluth) -> Osyluth
+[65/530] Bralani -> Bralani
+[66/530] Brass Dragon -> Ancient Brass Dragon
+[67/530] Bronze Dragon -> Ancient Bronze Dragon
+[68/530] Bugbear -> Bugbear Prowler
+[69/530] Bulette -> Bulette
+[70/530] Cachalot Whale -> Giant Snapping Turtle
+[71/530] Camel -> Camel
+[72/530] Cat -> Masu
+[73/530] Cauchemar -> Greater Nightmare
+[74/530] Celestial Badger -> Magnetic Gecko
+[75/530] Celestial Charger -> Young Empyreal Dragon
+[76/530] Celestial Charger, 7th-Level Cleric -> Quetz Coatl
+[77/530] Celestial Creature -> Astral Deva
+[78/530] Celestial Dog -> Blink Dog
+[79/530] Celestial Giant Fire Beetle -> Flash Beetle
+[80/530] Celestial Monkey -> Monkey
+[81/530] Celestial Owl -> Scalliwing
+[82/530] Celestial Porpoise -> Giant Porcupine
+[83/530] Centaur -> Centaur
+[84/530] Centipede Swarm -> Bloodseeker Swarm
+[85/530] Chain Devil (Kyton) -> Sandpoint Devil
+[86/530] Chaos Beast -> Soul Eater
+[87/530] Cheetah -> Hyena
+[88/530] Chimera -> Oversized Chimera
+[89/530] Choker -> Choker
+[90/530] Chromatic Dragons -> Zombie Dragon
+[91/530] Chuul -> Chuul
+[92/530] Clay Golem -> Clay Golem
+[93/530] Cloaker -> Cloaker
+[94/530] Cloud Giant -> Cloud Giant
+[95/530] Cockatrice -> Cockatrice
+[96/530] Constrictor Snake -> Giant Monitor Lizard
+[97/530] Constrictor Snake, Giant -> Giant Squid
+[98/530] Copper Dragon -> Ancient Copper Dragon
+[99/530] Couatl -> Osyluth
+[100/530] Criosphinx -> Hieracosphinx
+[101/530] Crocodile -> Crocodile
+[102/530] Crocodile, Giant -> Crocodile
+[103/530] Cryohydra -> Hydra
+[104/530] Dark Naga -> Dark Naga
+[105/530] Darkmantle -> Darkmantle
+[106/530] Deep Dwarf -> Deep Gnome Scout
+[107/530] Deep Halfling -> Deep One
+[108/530] Deinonychus -> Deinonychus
+[109/530] Delver -> Vemerak
+[110/530] Demon -> Venedaemon
+[111/530] Derro -> Dero Stalker
+[112/530] Destrachan -> Destrachan
+[113/530] Devil -> Sandpoint Devil
+[114/530] Devourer -> Devourer
+[115/530] Digester -> Mist Bear
+[116/530] Dinosaur -> Pinacosaurus
+[117/530] Dire Animal -> Dire Wolf
+[118/530] Dire Ape -> Ghost Ape
+[119/530] Dire Badger -> Bristle Boar
+[120/530] Dire Bat -> Albino Giant Bat
+[121/530] Dire Bear -> Cave Bear
+[122/530] Dire Boar -> Blood Boar
+[123/530] Dire Lion -> Lion Visitant
+[124/530] Dire Rat -> Vulture Rat
+[125/530] Dire Shark -> Drthak
+[126/530] Dire Tiger -> Old Thrasher
+[127/530] Dire Weasel -> Weasel
+[128/530] Dire Wolf -> Dire Wolf
+[129/530] Dire Wolverine -> Giant Wolverine
+[130/530] Djinni -> Tennin
+[131/530] Dog -> Guard Dog
+[132/530] Dog, Riding -> Riding Dog
+[133/530] Donkey -> Riding Pony
+[134/530] Doppelganger -> Doppelganger
+[135/530] Dragon, True -> Adult Adamantine Dragon
+[136/530] Dragon Turtle -> Dragon Turtle
+[137/530] Dragonne -> Young Red Dragon
+[138/530] Dread Wraith -> Dread Wraith
+[139/530] Dretch -> Dretch
+[140/530] Drider -> Drider
+[141/530] Drow -> Drow Fighter
+[142/530] Drow, 1st-Level Warrior -> Drow Fighter
+[143/530] Dryad -> Dryad
+[144/530] Duergar -> Duergar Taskmaster
+[145/530] Duergar, 1st-Level Warrior -> Duergar Sharpshooter
+[146/530] Dust Mephit -> Duende
+[147/530] Dwarf, 1st-Level Warrior -> Orc Warrior
+[148/530] Eagle -> Eagle
+[149/530] Eagle, Giant -> Giant Eagle
+[150/530] Earth Elemental, Elder -> Elemental Avalanche
+[151/530] Earth Elemental, Greater -> Elemental Avalanche
+[152/530] Earth Elemental, Huge -> Elemental Avalanche
+[153/530] Earth Elemental, Large -> Elemental Avalanche
+[154/530] Earth Elemental, Medium -> Elemental Avalanche
+[155/530] Earth Elemental, Small -> Earth Mephit
+[156/530] Earth Mephit -> Ether Sprite
+[157/530] Efreeti -> Fire Yai
+[158/530] Eight-Headed Hydra -> Hydra
+[159/530] Elasmosaurus -> River Elasmosaurus
+[160/530] Elder Arrowhawk -> Grave Karina
+[161/530] Elder Black Pudding -> Fen Pudding
+[162/530] Elder Tojanida -> Pelagiadaemon
+[163/530] Elder Xorn -> Aeolaeka (Stone Azata)
+[164/530] Elemental -> Elemental Hurricane
+[165/530] Elephant -> Elephant
+[166/530] Eleven-Headed Hydra -> Hydra
+[167/530] Elf, 1st-Level Warrior -> Orc Warrior
+[168/530] Erinyes -> Erinys
+[169/530] Ethereal Filcher -> Larval Ofalth
+[170/530] Ethereal Marauder -> Yeth Hound
+[171/530] Ettercap -> Web Lurker
+[172/530] Ettin -> Ettin
+[173/530] Fiendish Creature -> Fiendish Viro Ahala
+[174/530] Fiendish Dire Rat -> Vulture Rat
+[175/530] Fiendish Monstrous Centipede, Colossal -> Titan Centipede
+[176/530] Fiendish Monstrous Centipede, Gargantuan -> Titan Centipede
+[177/530] Fiendish Monstrous Centipede, Huge -> Giant Whiptail Centipede
+[178/530] Fiendish Monstrous Centipede, Large -> Giant Whiptail Centipede
+[179/530] Fiendish Monstrous Centipede, Medium -> Giant Whiptail Centipede
+[180/530] Fiendish Raven -> Raven
+[181/530] Fire Elemental, Elder -> Elemental Inferno
+[182/530] Fire Elemental, Greater -> Elemental Inferno
+[183/530] Fire Elemental, Huge -> Elemental Inferno
+[184/530] Fire Elemental, Large -> Elemental Inferno
+[185/530] Fire Elemental, Medium -> Elemental Inferno
+[186/530] Fire Elemental, Small -> Fire Scamp
+[187/530] Fire Giant -> Fire Giant
+[188/530] Fire Mephit -> Torcheater
+[189/530] Five-Headed Hydra -> Hydra
+[190/530] Flamebrother Salamander -> Torcheater
+[191/530] Flesh Golem -> Flesh Golem
+[192/530] Forest Gnome -> Deep Gnome Scout
+[193/530] Formian Myrmarch -> Azmakian Effigy
+[194/530] Formian Queen -> Formian Queen
+[195/530] Formian Taskmaster -> Phantom Beast
+[196/530] Formian Warrior -> Vlorian Cythnigot
+[197/530] Formian Worker -> Formian Worker
+[198/530] Frost Giant -> Frost Giant
+[199/530] Frost Giant Jarl -> Frost Giant
+[200/530] Frost Giant Jarl, 8th-Level Blackguard -> Kargstaad's Giant
+[201/530] Frost Worm -> Frost Worm
+[202/530] Fungus -> Violet Fungus
+[203/530] Gargoyle -> Gargoyle
+[204/530] Gelatinous Cube -> Gelatinous Cube
+[205/530] Genie -> Gerbie
+[206/530] Ghaele -> Ghaele
+[207/530] Ghast -> Ghast
+[208/530] Ghost -> Ghost Commoner
+[209/530] Ghoul -> Ghoul
+[210/530] Giant -> Hill Giant
+[211/530] Giant Ant, Queen -> Giant Ant
+[212/530] Giant Ant, Soldier -> Giant Ant
+[213/530] Giant Ant, Worker -> Giant Ant
+[214/530] Giant Bee -> Giant Worker Bee
+[215/530] Giant Bombardier Beetle -> Giant Solifugid
+[216/530] Giant Fire Beetle -> Flash Beetle
+[217/530] Giant Praying Mantis -> Giant Mantis
+[218/530] Giant Stag Beetle -> Giant Stag Beetle
+[219/530] Giant Wasp -> Giant Wasp
+[220/530] Gibbering Mouther -> Gibbering Mouther
+[221/530] Girallon -> Gorilla
+[222/530] Glabrezu -> Glabrezu
+[223/530] Gnoll -> Gnoll Sergeant
+[224/530] Gnome, 1st-Level Warrior -> Deep Gnome Warrior
+[225/530] Goblin -> Goblin Warrior
+[226/530] Gold Dragon -> Ancient Gold Dragon
+[227/530] Golden Protector -> Young Resurrection Dragon
+[228/530] Golden Protector (Celestial Half-Dragon Lammasu) -> Young Empyreal Dragon
+[229/530] Golem -> Golem
+[230/530] Gorgon -> Gorgon
+[231/530] Gray Elf -> Graul
+[232/530] Gray Ooze -> Gray Ooze
+[233/530] Gray Render -> Feathered Bear
+[234/530] Greater Barghest -> Greater Barghest
+[235/530] Greater Shadow -> Greater Shadow
+[236/530] Greater Stone Golem -> Adamantine Golem
+[237/530] Green Dragon -> Ancient Green Dragon
+[238/530] Green Hag -> Green Hag
+[239/530] Grick -> Grick
+[240/530] Griffon -> Griffon
+[241/530] Grig -> Grig
+[242/530] Grimlock -> Morlock
+[243/530] Guardian Naga -> Guardian Naga
+[244/530] Gynosphinx -> Sphinx
+[245/530] Hag -> Iron Hag
+[246/530] Half-Celestial -> Tallusian
+[247/530] Half-Dragon -> Faerie Dragon
+[248/530] Half-Elf -> Palace Skelm
+[249/530] Half-Fiend -> Nalfeshnee
+[250/530] Half-Orcs -> Allosaurus
+[251/530] Halfling -> Halfling Troublemaker
+[252/530] Harpy -> Harpy
+[253/530] Harpy Archer -> Harpy
+[254/530] Harpy Archer, 7th-Level Fighter -> Harpy Warbird
+[255/530] Hawk -> Zephyr Hawk
+[256/530] Hell Hound -> Hell Hound
+[257/530] Hellcat (Bezekira) -> Greater Hellcat
+[258/530] Hellwasp Swarm -> Bloodseeker Swarm
+[259/530] Hezrou -> Hezrou
+[260/530] Hieracosphinx -> Hieracosphinx
+[261/530] Hill Giant -> Hill Giant
+[262/530] Hill Giant Dire Wereboar Dire Boar Form -> Hill Giant Butcher
+[263/530] Hill Giant Dire Wereboar Giant Form -> Hill Giant
+[264/530] Hill Giant Dire Wereboar Hybrid Boar Form -> Hill Giant Butcher
+[265/530] Hippogriff -> Griffon
+[266/530] Hobgoblin -> Hobgoblin Soldier
+[267/530] Homunculus -> Homunculus
+[268/530] Horned Devil (Cornugon) -> Cornugon
+[269/530] Horse -> Riding Horse
+[270/530] Horse, Heavy -> War Horse
+[271/530] Horse, Light -> Riding Horse
+[272/530] Hound Archon -> Hound Archon
+[273/530] Hound Archon Hero -> Hound Archon
+[274/530] Hound Archon Hero, 11th-Level Paladin -> Trumpet Archon
+[275/530] Howler -> Eshmok
+[276/530] Hyena -> Hyena
+[277/530] Ice Devil (Gelugon) -> Gelugon
+[278/530] Ice Mephit -> Ice Yai
+[279/530] Imp -> Imp
+[280/530] Inevitable -> Intellect Assemblage
+[281/530] Invisible Stalker -> Invisible Stalker
+[282/530] Iron Golem -> Iron Golem
+[283/530] Janni -> Bralani
+[284/530] Juvenile Arrowhawk -> Lantern Archon
+[285/530] Juvenile Tojanida -> Gahlepod
+[286/530] Kapoacinth -> Kapoacinth
+[287/530] Kobold -> Kobold Warrior
+[288/530] Kolyarut -> Kolyarut
+[289/530] Kraken -> Kraken
+[290/530] Krenshar -> Hyena
+[291/530] Lacedon -> Lacedon
+[292/530] Lamia -> Lamia
+[293/530] Lammasu -> Lamia
+[294/530] Lantern Archon -> Lantern Archon
+[295/530] Lemure -> Lemure
+[296/530] Leonal -> Guloval
+[297/530] Leopard -> Leopard
+[298/530] Lich -> Lich
+[299/530] Lillend -> Lillend
+[300/530] Lion -> Lion
+[301/530] Lizard -> Young Monitor Lizard
+[302/530] Lizard, Monitor -> Giant Monitor Lizard
+[303/530] Lizardfolk -> Lizardfolk Defender
+[304/530] Locathah -> Locathah Hunter
+[305/530] Locust Swarm -> Bloodseeker Swarm
+[306/530] Lycanthrope -> Locathah Hunter
+[307/530] Magma Mephit -> Rigg Gargadilly
+[308/530] Magmin -> Cinder Rat
+[309/530] Malenti -> Maddenmist
+[310/530] Manta Ray -> Manta Ray
+[311/530] Manticore -> Manticore
+[312/530] Marilith -> Marilith
+[313/530] Marut -> Marut
+[314/530] Medusa -> Medusa
+[315/530] Megaraptor -> Glyptodon
+[316/530] Mephit -> Earth Mephit
+[317/530] Merfolk -> Merfolk Warrior
+[318/530] Merrow -> Berberoka
+[319/530] Metallic Dragons -> Ancient Coral Dragon
+[320/530] Mimic -> Mimic
+[321/530] Minor Xorn -> Korred
+[322/530] Minotaur -> Minotaur
+[323/530] Mohrg -> Mohrg
+[324/530] Monkey -> Monkey
+[325/530] Monstrous Centipede, Colossal -> Titan Centipede
+[326/530] Monstrous Centipede, Gargantuan -> Titan Centipede
+[327/530] Monstrous Centipede, Huge -> Giant Whiptail Centipede
+[328/530] Monstrous Centipede, Large -> Giant Whiptail Centipede
+[329/530] Monstrous Centipede, Medium -> Giant Whiptail Centipede
+[330/530] Monstrous Centipede, Small -> Giant Whiptail Centipede
+[331/530] Monstrous Centipede, Tiny -> Blue-Ringed Octopus
+[332/530] Monstrous Scorpion, Colossal -> Black Scorpion
+[333/530] Monstrous Scorpion, Gargantuan -> Black Scorpion
+[334/530] Monstrous Scorpion, Huge -> Black Scorpion
+[335/530] Monstrous Scorpion, Large -> Giant Scorpion
+[336/530] Monstrous Scorpion, Medium -> Cave Scorpion
+[337/530] Monstrous Scorpion, Small -> Cave Scorpion
+[338/530] Monstrous Scorpion, Tiny -> Trilobite
+[339/530] Monstrous Spider, Colossal -> Bristle Spider
+[340/530] Monstrous Spider, Gargantuan -> Bristle Spider
+[341/530] Monstrous Spider, Huge -> Trapdoor Ogre Spider
+[342/530] Monstrous Spider, Large -> Chew Spider
+[343/530] Monstrous Spider, Medium -> Hunting Spider
+[344/530] Monstrous Spider, Small -> Hunting Spider
+[345/530] Monstrous Spider, Tiny -> Hunting Spider
+[346/530] Mountain Dwarf -> Mountain Oni
+[347/530] Mule -> Camel
+[348/530] Mummy -> Bog Mummy
+[349/530] Mummy Lord -> Mummy Pharaoh
+[350/530] Mummy Lord, 10th-Level Cleric -> Mummy Prophet of Set
+[351/530] Myrmarch -> Myrucarx
+[352/530] Naga -> Guardian Naga
+[353/530] Nalfeshnee -> Nalfeshnee
+[354/530] Nessian Warhound -> Nessian Warhound
+[355/530] Night Hag -> Night Hag
+[356/530] Nightcrawler -> Nasurgeth
+[357/530] Nightmare -> Nightmare
+[358/530] Nightmare, Cauchemar -> Greater Nightmare
+[359/530] Nightshade -> Nightgaunt
+[360/530] Nightwalker -> Nightmarchers
+[361/530] Nightwing -> Gray Death
+[362/530] Nine-Headed Hydra -> Hydra
+[363/530] Nixie -> Nixie
+[364/530] Noble Djinn -> Djinni
+[365/530] Noble Salamander -> Bloody Hands
+[366/530] Nymph -> Summer Hora
+[367/530] Ochre Jelly -> Ochre Jelly
+[368/530] Octopus -> Reef Octopus
+[369/530] Octopus, Giant -> Giant Squid
+[370/530] Ogre -> Ogre Hurler
+[371/530] Ogre, 4th-Level Barbarian -> Ogre Boss
+[372/530] Ogre Barbarian -> Ogre Bully
+[373/530] Ogre Mage -> Xulgath Mage
+[374/530] Ooze -> Tar Ooze
+[375/530] Ooze Mephit -> Loblobi
+[376/530] Orc -> Orc Warrior
+[377/530] Orca -> Orca
+[378/530] Otyugh -> Otyugh
+[379/530] Owl -> Stone-Breasted Owl
+[380/530] Owl, Giant -> Giant Vulture
+[381/530] Owlbear -> Owlbear
+[382/530] Pegasus -> Pegasus
+[383/530] Phantom Fungus -> Hound Topiary
+[384/530] Phase Spider -> Ether Spider
+[385/530] Phasm -> Karumzek
+[386/530] Pit Fiend -> Pit Fiend
+[387/530] Pixie -> Pixie
+[388/530] Planetouched -> Planetar
+[389/530] Pony -> Riding Pony
+[390/530] Pony, War -> War Pony
+[391/530] Porpoise -> Harbor Seal
+[392/530] Pseudodragon -> Fey Dragonet
+[393/530] Purple Worm -> Purple Worm
+[394/530] Pyrohydra -> Hellfire Hydra
+[395/530] Quasit -> Quasit
+[396/530] Queen -> Formian Queen
+[397/530] Rakshasa -> Raja Rakshasa
+[398/530] Rast -> Ardande Ghost
+[399/530] Rat -> Vulture Rat
+[400/530] Rat Swarm -> Rat Snake Swarm
+[401/530] Raven -> Raven
+[402/530] Ravid -> Marraine
+[403/530] Razor Boar -> Blood Boar
+[404/530] Red Dragon -> Ancient Red Dragon
+[405/530] Remorhaz -> Remorhaz
+[406/530] Retriever -> Ravenous Crypt
+[407/530] Rhinoceros -> Rhinoceros
+[408/530] Roc -> Roc
+[409/530] Roper -> Roper
+[410/530] Rust Monster -> Rust Monster
+[411/530] Sahuagin -> Sea Hag
+[412/530] Sahuagin Mutants -> Adhukait
+[413/530] Salt Mephit -> Gahlepod
+[414/530] Satyr -> Satyr
+[415/530] Scorpionfolk -> Gorgon
+[416/530] Scrag -> Scrapborn
+[417/530] Sea Cat -> Sea Drake
+[418/530] Sea Hag -> Sea Hag
+[419/530] Seven-Headed Hydra -> Hydra
+[420/530] Shadow -> Shadow
+[421/530] Shadow Mastiff -> Shadow Collector
+[422/530] Shambling Mound -> Shambler
+[423/530] Shark, Huge -> Goblin Shark
+[424/530] Shark, Large -> Goblin Shark
+[425/530] Shark, Medium -> Jigsaw Shark
+[426/530] Shield Guardian -> Guardian Aluum
+[427/530] Shocker Lizard -> Shocker Lizard
+[428/530] Shrieker -> Yellow Musk Creeper
+[429/530] Silver Dragon -> Adult Silver Dragon
+[430/530] Six-Headed Hydra -> Hydra
+[431/530] Skeleton -> Skeleton Guard
+[432/530] Skum -> Skum
+[433/530] Snake -> Storm Snake
+[434/530] Snake, Huge Viper -> Viper Swarm
+[435/530] Snake, Large Viper -> Viper Swarm
+[436/530] Snake, Medium Viper -> Giant Viper
+[437/530] Snake, Small Viper -> Sea Snake
+[438/530] Snake, Tiny Viper -> Viper
+[439/530] Spectre -> Specter
+[440/530] Sphinx -> Elder Sphinx
+[441/530] Spider Eater -> Trapdoor Ogre Spider
+[442/530] Spider Swarm -> Bloodseeker Swarm
+[443/530] Spirit Naga -> Spirit Naga
+[444/530] Sprite -> Ether Sprite
+[445/530] Squid -> Vampire Squid
+[446/530] Squid, Giant -> Giant Squid
+[447/530] Steam Mephit -> Ostovite
+[448/530] Stirge -> Sigbin
+[449/530] Stone Giant -> Stone Giant
+[450/530] Stone Giant Elders -> Stone Giant
+[451/530] Stone Golem -> Stone Golem
+[452/530] Storm Giant -> Storm Giant
+[453/530] Succubus -> Succubus
+[454/530] Svirfneblin -> Spriggan Stooge
+[455/530] Svirfneblin, 1st-Level Warrior -> Kobold Warrior
+[456/530] Swarm -> Trilobite Swarm
+[457/530] Tallfellow Halfling -> Halfling Street Watcher
+[458/530] Tarrasque -> Tarrasque
+[459/530] Taskmaster -> Duergar Taskmaster
+[460/530] Ten-Headed Hydra -> Hydra
+[461/530] Tendriculos -> Tendriculos
+[462/530] Thoqqua -> Thoqqua
+[463/530] Tiefling -> Tiefling Adept
+[464/530] Tiger -> Tiger
+[465/530] Titan -> Hekatonkheires Titan
+[466/530] Toad -> Trilobite
+[467/530] Treant -> Awakened Tree
+[468/530] Triceratops -> Triceratops
+[469/530] Triton -> Triton
+[470/530] Troglodyte -> Boggard Hunter
+[471/530] Troll -> Troll
+[472/530] Troll Hunter -> Troll
+[473/530] Troll Hunter, 6th-Level Ranger -> Troll
+[474/530] Trumpet Archon -> Trumpet Archon
+[475/530] Twelve-Headed Hydra -> Hooktongue Hydra
+[476/530] Tyrannosaurus -> Tyrannosaurus
+[477/530] Unicorn -> Unicorn
+[478/530] Vampire -> Vampire Spawn
+[479/530] Vampire Spawn -> Vampire Spawn
+[480/530] Vargouille -> Vargouille
+[481/530] Violet Fungus -> Violet Fungus
+[482/530] Vrock -> Vrock
+[483/530] Warhorse, Heavy -> War Horse
+[484/530] Warhorse, Light -> War Horse
+[485/530] Warrior -> Bone Warrior
+[486/530] Water Elemental, Elder -> Elder Elemental Tsunami
+[487/530] Water Elemental, Greater -> Elemental Tsunami
+[488/530] Water Elemental, Huge -> Elemental Tsunami
+[489/530] Water Elemental, Large -> Living Waterfall
+[490/530] Water Elemental, Medium -> Elemental Tsunami
+[491/530] Water Elemental, Small -> Elemental Tsunami
+[492/530] Water Mephit -> Ether Sprite
+[493/530] Water Naga -> Lunar Naga
+[494/530] Weasel -> Weasel
+[495/530] Werebear, Bear Form -> Werebear
+[496/530] Werebear, Human Form -> Werebear
+[497/530] Werebear, Hybrid Form -> Werebear
+[498/530] Wereboar, Boar Form -> Wereboar
+[499/530] Wereboar, Human Form -> Wereboar
+[500/530] Wereboar, Hybrid Form -> Wereboar
+[501/530] Wererat, Dire Rat Form -> Wererat
+[502/530] Wererat, Human Form -> Wererat
+[503/530] Wererat, Hybrid Form -> Wererat
+[504/530] Weretiger, Human Form -> Stormblood Tiger
+[505/530] Weretiger, Hybrid Form -> Weretiger
+[506/530] Weretiger, Tiger Form -> Tiger
+[507/530] Werewolf, Human Form -> Wereboar
+[508/530] Werewolf, Hybrid Form -> Werewolf
+[509/530] Werewolf Lord, Dire Wolf Form -> Wereant Disciple
+[510/530] Werewolf Lord, Human Form -> Dazerien Arudora
+[511/530] Werewolf Lord, Hybrid Form -> Hungersome Wolf
+[512/530] Werewolf, Wolf Form -> Werewolf
+[513/530] Whale -> Clockwork Whale
+[514/530] White Dragon -> Adult White Dragon
+[515/530] Wight -> Cairn Wight
+[516/530] Wild Elf -> Wild Hunt Hound
+[517/530] Will-O’-Wisp -> Will-O'-Wisp
+[518/530] Winter Wolf -> Winter Wolf
+[519/530] Wolf -> Sarkorian Wolf
+[520/530] Wolverine -> Wolverine
+[521/530] Wood Elf -> Wood Scamp
+[522/530] Worg -> Wolverine
+[523/530] Worker -> Formian Worker
+[524/530] Wraith -> War Wraith
+[525/530] Wyvern -> Wyvern
+[526/530] Xill -> Xill
+[527/530] Yeth Hound -> Yeth Hound
+[528/530] Yrthak -> Soniphak
+[529/530] Zelekhut -> Zelekhut
+[530/530] Zombie -> Zombie Hound
+
+--- LLM run stats ---
+  processed: 530
+  successful: 530
+  errors: 0
+  elapsed_seconds: 11921.9
+  output: /home/sven-gahlinger/git-repos/population-test/monster_equivalences_llm/llm_best_guess.json

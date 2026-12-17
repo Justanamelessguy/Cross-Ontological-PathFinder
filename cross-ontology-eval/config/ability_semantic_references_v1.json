@@ -1,0 +1,85 @@
+{
+  "semantic_references_version": "1.0.0",
+  "notes": "Expert-reviewed semantic component correspondences for ability evaluation/calibration. Empty annotations mean no reviewed semantic reference is available; automatic semantic metrics remain diagnostic/unresolved where noted.",
+  "annotations": [
+    {
+      "case_id": "troll-01",
+      "source_creature_id": "troll",
+      "source_ability_id": "troll-rend",
+      "mapping_category": 3,
+      "source_ability_name": "Rend",
+      "target_reference_id": null,
+      "expected_decision": "reconstructed",
+      "component_correspondences": [
+        {"component": "trigger", "source_evidence": "If a troll hits with both claw attacks", "target_expectation": "trigger requiring two claw hits on the same target/same turn context", "relation": "preserved", "ambiguous": false},
+        {"component": "action_cost", "source_evidence": "automatic extra damage on condition (D&D special attack rider)", "target_expectation": "PF2e action/ability representation consistent with Rend (single action) or explicitly equivalent", "relation": "preserved", "ambiguous": false},
+        {"component": "damage", "source_evidence": "deals an additional 2d6+9 points of damage", "target_expectation": "extra damage effect present; numeric value may be pending balancing placeholder", "relation": "preserved", "ambiguous": false},
+        {"component": "target", "source_evidence": "the opponent", "target_expectation": "same target hit by both claws", "relation": "preserved", "ambiguous": false},
+        {"component": "requirements", "source_evidence": "hits with both claw attacks", "target_expectation": "both claw strikes hit condition", "relation": "preserved", "ambiguous": false},
+        {"component": "frequency", "source_evidence": "none stated beyond trigger condition", "target_expectation": "no extra frequency limit invented", "relation": "preserved", "ambiguous": false}
+      ],
+      "review_status": "expert_draft"
+    },
+    {
+      "case_id": "troll-02",
+      "source_creature_id": "troll",
+      "source_ability_id": "troll-regeneration",
+      "mapping_category": 3,
+      "source_ability_name": "Regeneration",
+      "target_reference_id": null,
+      "expected_decision": "reconstructed",
+      "component_correspondences": [
+        {"component": "effects", "source_evidence": "Fire and acid deal normal damage to a troll; lost portion regrows in 3d6 minutes; can reattach severed member instantly", "target_expectation": "regeneration/fast-healing-like function plus deactivation by fire/acid and reattachment/regrowth", "relation": "preserved", "ambiguous": false},
+        {"component": "exceptions", "source_evidence": "Fire and acid deal normal damage to a troll", "target_expectation": "fire and acid deactivate/bypass regeneration", "relation": "preserved", "ambiguous": false},
+        {"component": "duration", "source_evidence": "regrows in 3d6 minutes", "target_expectation": "regrowth timing represented; numeric value may be pending balancing placeholder", "relation": "preserved", "ambiguous": false},
+        {"component": "immunities", "source_evidence": "implied by regeneration in D&D context", "target_expectation": "only if supported by explicit PF2e mapping reference; otherwise unresolved", "relation": "ambiguous", "ambiguous": true}
+      ],
+      "review_status": "expert_draft"
+    },
+    {
+      "case_id": "zelekhut-01",
+      "source_creature_id": "zelekhut",
+      "source_ability_id": "zelekhut-spell-like",
+      "mapping_category": 3,
+      "source_ability_name": "Spell-Like Abilities",
+      "target_reference_id": null,
+      "expected_decision": "reconstructed",
+      "component_correspondences": [
+        {"component": "effects", "source_evidence": "At will/3/day/1/week spell-like abilities listed", "target_expectation": "innate spell set preserving listed spells and availability tiers", "relation": "preserved", "ambiguous": false},
+        {"component": "frequency", "source_evidence": "At will; 3/day; 1/week", "target_expectation": "frequency/usage tiers preserved", "relation": "preserved", "ambiguous": false},
+        {"component": "save", "source_evidence": "save DCs are Charisma-based (DC 16/15/17/16)", "target_expectation": "save/DC handling preserved; numeric DCs may be pending balancing placeholders or referenced as class DC", "relation": "preserved", "ambiguous": false},
+        {"component": "action_cost", "source_evidence": "spell-like abilities generally standard actions unless noted", "target_expectation": "action costs represented per innate spell use; may be unresolved without explicit per-spell encoding", "relation": "ambiguous", "ambiguous": true}
+      ],
+      "review_status": "expert_draft"
+    },
+    {
+      "case_id": "zelekhut-02",
+      "source_creature_id": "zelekhut",
+      "source_ability_id": "zelekhut-dr",
+      "mapping_category": 3,
+      "source_ability_name": "Damage Reduction",
+      "target_reference_id": null,
+      "expected_decision": "reconstructed",
+      "component_correspondences": [
+        {"component": "effects", "source_evidence": "damage reduction 10/chaotic", "target_expectation": "resistance/DR-equivalent effect with chaotic bypass represented", "relation": "preserved", "ambiguous": false},
+        {"component": "exceptions", "source_evidence": "overcome by chaotic", "target_expectation": "chaotic exception/bypass preserved", "relation": "preserved", "ambiguous": false},
+        {"component": "damage", "source_evidence": "amount 10", "target_expectation": "numeric amount may be pending balancing placeholder; type/meaning preserved", "relation": "preserved", "ambiguous": false}
+      ],
+      "review_status": "expert_draft"
+    },
+    {
+      "case_id": "zombie-01",
+      "source_creature_id": "zombie",
+      "source_ability_id": "zombie-single-actions",
+      "mapping_category": 3,
+      "source_ability_name": "Single Actions Only",
+      "target_reference_id": null,
+      "expected_decision": "reconstructed",
+      "component_correspondences": [
+        {"component": "restrictions", "source_evidence": "Single Actions Only", "target_expectation": "action restriction/slowed-like limitation preserving single-action constraint", "relation": "preserved", "ambiguous": false},
+        {"component": "action_cost", "source_evidence": "can take only single actions", "target_expectation": "cannot take multi-action activities as constrained by source", "relation": "preserved", "ambiguous": false}
+      ],
+      "review_status": "expert_draft"
+    }
+  ]
+}

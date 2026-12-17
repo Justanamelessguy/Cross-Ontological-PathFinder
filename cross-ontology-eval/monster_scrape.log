@@ -1,0 +1,40 @@
+/home/sven-gahlinger/git-repos/population-test/.venv/lib/python3.12/site-packages/urllib3/contrib/socks.py:50: DependencyWarning: SOCKS support in urllib3 requires the installation of optional dependencies: specifically, PySocks.  For more information, see https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies
+  warnings.warn(
+2026-12-10 16:37:25 [INFO] monster_scaper: [dnd35] Loaded index from cache
+2026-12-10 16:37:25 [INFO] monster_scaper: [dnd35] Discovered 419 monster links across 248 unique pages
+2026-12-10 16:37:25 [INFO] monster_scaper: [dnd35] Fetching 248 unique pages (5 already cached)
+2026-12-10 16:37:40 [INFO] monster_scaper: [dnd35] Fetched 243 new pages, 5 failures
+2026-12-10 16:38:03 [INFO] monster_scaper: [dnd35] Parsed 419 monster records from cache
+2026-12-10 16:38:03 [INFO] monster_scaper: Wrote 419 JSON files to monster_data/dnd35
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Loaded search page from cache (offset=0)
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Search reports 5087 creatures
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Loaded search page from cache (offset=500)
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Loaded search page from cache (offset=1000)
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Loaded search page from cache (offset=1500)
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Loaded search page from cache (offset=2000)
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Loaded search page from cache (offset=2500)
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Loaded search page from cache (offset=3000)
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Loaded search page from cache (offset=3500)
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Loaded search page from cache (offset=4000)
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Loaded search page from cache (offset=4500)
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Loaded search page from cache (offset=5000)
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Filtered out 959 NPC entries
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Discovered 4128 monster links
+2026-12-10 16:38:03 [INFO] monster_scaper: [pf2e] Fetching 4128 unique pages (4 already cached)
+2026-12-10 16:44:33 [INFO] monster_scaper: [pf2e] Fetched 4124 new pages, 4 failures
+2026-12-10 16:46:35 [INFO] monster_scaper: [pf2e] Parsed 4128 monster records
+2026-12-10 16:46:36 [INFO] monster_scaper: Wrote 4128 JSON files to monster_data/pf2e
+
+================================================================
+SOURCE: dnd35
+================================================================
+[dnd35] fetch stats: {'total': 248, 'fetched': 243, 'failed': 5, 'cached': 5}
+[dnd35] wrote 419 JSON records to /home/sven-gahlinger/git-repos/population-test/monster_data/dnd35
+
+================================================================
+SOURCE: pf2e
+================================================================
+[pf2e] fetch stats: {'total': 4128, 'fetched': 4124, 'failed': 4, 'cached': 4}
+[pf2e] wrote 4128 JSON records to /home/sven-gahlinger/git-repos/population-test/monster_data/pf2e
+
+TOTAL: 4547 monster records

@@ -1,0 +1,12 @@
+{
+  "dnd_monsters": 530,
+  "pf2e_monsters_scraped": 4128,
+  "pf2e_unique_names": 3329,
+  "matched": 514,
+  "unmatched": 16,
+  "low_confidence": 122,
+  "pf2e_rejected_for_every_dnd_monster": 0,
+  "pf2e_in_no_shortlist": 2455,
+  "pf2e_surviving_filter": 874,
+  "average_best_score": 0.7503
+}

@@ -1,0 +1,707 @@
+{
+  "manifest": {
+    "adapter_version": "1.0.0",
+    "run_id": "20261215T213739Z",
+    "n_selected_records": 5,
+    "n_exported_cases": 5,
+    "n_skipped": 0,
+    "skipped": [],
+    "source_run_log": "llm_transform/logs/runs.jsonl",
+    "source_cases": "llm_transform/data/cases_extracted.jsonl",
+    "annotations": "cross-ontology-eval/config/ability_semantic_references_v1.json",
+    "reviews": []
+  },
+  "cases": [
+    {
+      "case_id": "troll-01",
+      "source_creature_id": "troll",
+      "target_pf2e_reference_id": null,
+      "source_ability": {
+        "source_ability_id": "troll-rend",
+        "name": "Rend 2d6+9",
+        "original_text": "Source attribute: Special Attacks\nSource value: Rend 2d6+9\n\nTroll Trolls walk upright but hunched forward with sagging shoulders. Their gait is uneven, and when they run, their arms dangle and drag along the ground. For all this seeming awkwardness, trolls are very agile. A typical adult troll stands 9 feet tall and weighs 500 pounds. Females are slightly larger than males. A troll’s rubbery hide is moss green, mottled green and gray, or putrid gray. The hair is usually greenish black or iron gray. Trolls speak Giant. Combat Trolls have no fear of death: They launch themselves into combat without hesitation, flailing wildly at the closest opponent. Even when confronted with fire, they try to get around the flames and attack. Rend (Ex) If a troll hits with both claw attacks, it latches onto the opponent’s body and tears the flesh. This attack automatically deals an additional 2d6+9 points of damage. Regeneration (Ex) Fire and acid deal normal damage to a troll. If a troll loses a limb or body part, the lost portion regrows in 3d6 minutes. The creature can reattach the severed member instantly by holding it to the stump.",
+        "extracted_context": {
+          "source_attribute": "Special Attacks",
+          "source_value": "Rend 2d6+9",
+          "mapping_category": "3",
+          "stat_block_fields": {}
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Rend",
+        "target_text": "If the creature hits with both claw attacks in the same round, it latches onto the opponent and tears their flesh. This attack automatically deals an additional [[DAMAGE_1]] points of damage.",
+        "structured": {
+          "action_cost": "one-action",
+          "target": "one creature hit by both claw attacks",
+          "damage": [
+            {
+              "placeholder": "[[DAMAGE_1]]",
+              "damage_type": "bludgeoning",
+              "when": "on hit"
+            }
+          ],
+          "mechanics_raw": {
+            "targets": "one creature hit by both claw attacks",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [
+              {
+                "placeholder": "[[DAMAGE_1]]",
+                "damage_type": "bludgeoning",
+                "when": "on hit"
+              }
+            ],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {
+          "DAMAGE_1": "pending_balancing"
+        },
+        "rationale": "The ability preserves the function of dealing extra damage when a creature successfully hits an opponent with multiple natural attacks (specifically claws) in the same round."
+      },
+      "reviewed_reference": {
+        "expected_decision": "reconstructed",
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": [
+          {
+            "component": "trigger",
+            "source_evidence": "If a troll hits with both claw attacks",
+            "target_expectation": "trigger requiring two claw hits on the same target/same turn context",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "action_cost",
+            "source_evidence": "automatic extra damage on condition (D&D special attack rider)",
+            "target_expectation": "PF2e action/ability representation consistent with Rend (single action) or explicitly equivalent",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "damage",
+            "source_evidence": "deals an additional 2d6+9 points of damage",
+            "target_expectation": "extra damage effect present; numeric value may be pending balancing placeholder",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "target",
+            "source_evidence": "the opponent",
+            "target_expectation": "same target hit by both claws",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "requirements",
+            "source_evidence": "hits with both claw attacks",
+            "target_expectation": "both claw strikes hit condition",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "frequency",
+            "source_evidence": "none stated beyond trigger condition",
+            "target_expectation": "no extra frequency limit invented",
+            "relation": "preserved",
+            "ambiguous": false
+          }
+        ]
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T213739Z",
+        "variant": "baseline",
+        "label": "silver_qwen35_9b",
+        "mapping_category": "3",
+        "split": "dev",
+        "validator_status": "ok",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "7a7d9fcb6126",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 10,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "reconstructed_from_review_preview"
+        ],
+        "attempts_count": 1,
+        "errors_last": [],
+        "warnings_last": [],
+        "preserved_function": "The ability preserves the function of dealing extra damage when a creature successfully hits an opponent with multiple natural attacks (specifically claws) in the same round.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "troll",
+          "source_ability_id": "troll-rend",
+          "target_reference_id": null,
+          "graph_ability_node_id_hint": "abl:c615c5639fd3c982",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T213739Z"
+    },
+    {
+      "case_id": "troll-02",
+      "source_creature_id": "troll",
+      "target_pf2e_reference_id": null,
+      "source_ability": {
+        "source_ability_id": "troll-regeneration",
+        "name": "regeneration 5",
+        "original_text": "Source attribute: Special Qualities\nSource value: regeneration 5\n\nTroll Trolls walk upright but hunched forward with sagging shoulders. Their gait is uneven, and when they run, their arms dangle and drag along the ground. For all this seeming awkwardness, trolls are very agile. A typical adult troll stands 9 feet tall and weighs 500 pounds. Females are slightly larger than males. A troll’s rubbery hide is moss green, mottled green and gray, or putrid gray. The hair is usually greenish black or iron gray. Trolls speak Giant. Combat Trolls have no fear of death: They launch themselves into combat without hesitation, flailing wildly at the closest opponent. Even when confronted with fire, they try to get around the flames and attack. Rend (Ex) If a troll hits with both claw attacks, it latches onto the opponent’s body and tears the flesh. This attack automatically deals an additional 2d6+9 points of damage. Regeneration (Ex) Fire and acid deal normal damage to a troll. If a troll loses a limb or body part, the lost portion regrows in 3d6 minutes. The creature can reattach the severed member instantly by holding it to the stump.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "regeneration 5",
+          "mapping_category": "3",
+          "stat_block_fields": {}
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Regeneration",
+        "target_text": "The creature regrows lost limbs or body parts instantly if held to the stump. Otherwise, a severed member regrows in [[DURATION_1]]. Fire and acid deal normal damage (ignoring the regeneration effect).",
+        "structured": {
+          "immunities_exceptions": "Fire and acid deal normal damage.",
+          "mechanics_raw": {
+            "targets": "",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "Fire and acid deal normal damage.",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {
+          "DURATION_1": "pending_balancing"
+        },
+        "rationale": "The ability allows the creature to instantly reattach severed limbs when held to the stump and regrows lost body parts over time, while remaining vulnerable to fire and acid damage."
+      },
+      "reviewed_reference": {
+        "expected_decision": "reconstructed",
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": [
+          {
+            "component": "effects",
+            "source_evidence": "Fire and acid deal normal damage to a troll; lost portion regrows in 3d6 minutes; can reattach severed member instantly",
+            "target_expectation": "regeneration/fast-healing-like function plus deactivation by fire/acid and reattachment/regrowth",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "exceptions",
+            "source_evidence": "Fire and acid deal normal damage to a troll",
+            "target_expectation": "fire and acid deactivate/bypass regeneration",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "duration",
+            "source_evidence": "regrows in 3d6 minutes",
+            "target_expectation": "regrowth timing represented; numeric value may be pending balancing placeholder",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "immunities",
+            "source_evidence": "implied by regeneration in D&D context",
+            "target_expectation": "only if supported by explicit PF2e mapping reference; otherwise unresolved",
+            "relation": "ambiguous",
+            "ambiguous": true
+          }
+        ]
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T213739Z",
+        "variant": "baseline",
+        "label": "silver_qwen35_9b",
+        "mapping_category": "3",
+        "split": "dev",
+        "validator_status": "validation_failed",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "ea88b2f61150",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 10,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "reconstructed_from_review_preview"
+        ],
+        "attempts_count": 3,
+        "errors_last": [
+          "mapped_but_empty:action_type"
+        ],
+        "warnings_last": [],
+        "preserved_function": "The ability allows the creature to instantly reattach severed limbs when held to the stump and regrows lost body parts over time, while remaining vulnerable to fire and acid damage.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "troll",
+          "source_ability_id": "troll-regeneration",
+          "target_reference_id": null,
+          "graph_ability_node_id_hint": "abl:5fe637f9400ed906",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T213739Z"
+    },
+    {
+      "case_id": "zelekhut-01",
+      "source_creature_id": "zelekhut",
+      "target_pf2e_reference_id": null,
+      "source_ability": {
+        "source_ability_id": "zelekhut-spell-like",
+        "name": "Spell-like abilities",
+        "original_text": "Source attribute: Special Attacks\nSource value: Spell-like abilities\n\nZelekhut Zelekhuts are charged with hunting down those who would deny justice—especially those who flee to escape punishment. Expert trackers, they use a combination of natural skill and magic to find fugitives wherever they may hide. A zelekhut may initially appear rather non-threatening—but when it is about to enter combat, it can cause two spiked chains to spring forth from its forearms as a free action. In similar fashion, it can cause a pair of golden metallic wings to emerge from its back. Retracting the chains or the wings is also a free action. Combat Once it has found its fugitive, a zelekhut uses its speed and its spell-like abilities to cover the most likely escape routes. Then it immobilizes any defenders while attempting to protect any innocent bystanders. Finally, it apprehends the fugitive with its spiked chains, tripping or disarming the foe as needed. A zelekhut’s natural weapons, as well as any weapons it wields, are treated as lawful-aligned for the purpose of overcoming damage reduction. Spell-Like Abilities At will— clairaudience/clairvoyance, dimensional anchor, dispel magic, fear (DC 16), hold person (DC 15), locate creature, true seeing; 3/day— hold monster (DC 17), mark of justice; 1/week— lesser geas (DC 16). Caster level 8th. The save DCs are Charisma-based. Skills A zelekhut has a +4 racial bonus on Search and Sense Motive checks. Feats Due to its centaur-like construction, a zelekhut qualifies for feats as if it had the Mounted Combat feat.",
+        "extracted_context": {
+          "source_attribute": "Special Attacks",
+          "source_value": "Spell-like abilities",
+          "mapping_category": "3",
+          "stat_block_fields": {}
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Spell-like abilities",
+        "target_text": "[[MONSTER]] can use the following spell-like abilities: clairaudience/clairvoyance, dimensional anchor, dispel magic, fear, hold person, locate creature, true seeing, hold monster, mark of justice, and lesser geas.",
+        "structured": {
+          "frequency": "At will; 3/day; 1/week",
+          "mechanics_raw": {
+            "targets": "",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {},
+        "rationale": "The ability grants the creature access to a specific list of spell-like powers with their respective usage frequencies and Charisma-based save DCs."
+      },
+      "reviewed_reference": {
+        "expected_decision": "reconstructed",
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": [
+          {
+            "component": "effects",
+            "source_evidence": "At will/3/day/1/week spell-like abilities listed",
+            "target_expectation": "innate spell set preserving listed spells and availability tiers",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "frequency",
+            "source_evidence": "At will; 3/day; 1/week",
+            "target_expectation": "frequency/usage tiers preserved",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "save",
+            "source_evidence": "save DCs are Charisma-based (DC 16/15/17/16)",
+            "target_expectation": "save/DC handling preserved; numeric DCs may be pending balancing placeholders or referenced as class DC",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "action_cost",
+            "source_evidence": "spell-like abilities generally standard actions unless noted",
+            "target_expectation": "action costs represented per innate spell use; may be unresolved without explicit per-spell encoding",
+            "relation": "ambiguous",
+            "ambiguous": true
+          }
+        ]
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T213739Z",
+        "variant": "baseline",
+        "label": "silver_qwen35_9b",
+        "mapping_category": "3",
+        "split": "dev",
+        "validator_status": "validation_failed",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "b53c68c57bea",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 7,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "reconstructed_from_review_preview"
+        ],
+        "attempts_count": 3,
+        "errors_last": [
+          "mapped_but_empty:action_type"
+        ],
+        "warnings_last": [],
+        "preserved_function": "The ability grants the creature access to a specific list of spell-like powers with their respective usage frequencies and Charisma-based save DCs.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "zelekhut",
+          "source_ability_id": "zelekhut-spell-like",
+          "target_reference_id": null,
+          "graph_ability_node_id_hint": "abl:35beded856cd78df",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T213739Z"
+    },
+    {
+      "case_id": "zelekhut-02",
+      "source_creature_id": "zelekhut",
+      "target_pf2e_reference_id": null,
+      "source_ability": {
+        "source_ability_id": "zelekhut-dr",
+        "name": "damage reduction 10/chaotic",
+        "original_text": "Source attribute: Special Qualities\nSource value: damage reduction 10/chaotic\n\nZelekhut Zelekhuts are charged with hunting down those who would deny justice—especially those who flee to escape punishment. Expert trackers, they use a combination of natural skill and magic to find fugitives wherever they may hide. A zelekhut may initially appear rather non-threatening—but when it is about to enter combat, it can cause two spiked chains to spring forth from its forearms as a free action. In similar fashion, it can cause a pair of golden metallic wings to emerge from its back. Retracting the chains or the wings is also a free action. Combat Once it has found its fugitive, a zelekhut uses its speed and its spell-like abilities to cover the most likely escape routes. Then it immobilizes any defenders while attempting to protect any innocent bystanders. Finally, it apprehends the fugitive with its spiked chains, tripping or disarming the foe as needed. A zelekhut’s natural weapons, as well as any weapons it wields, are treated as lawful-aligned for the purpose of overcoming damage reduction. Spell-Like Abilities At will— clairaudience/clairvoyance, dimensional anchor, dispel magic, fear (DC 16), hold person (DC 15), locate creature, true seeing; 3/day— hold monster (DC 17), mark of justice; 1/week— lesser geas (DC 16). Caster level 8th. The save DCs are Charisma-based. Skills A zelekhut has a +4 racial bonus on Search and Sense Motive checks. Feats Due to its centaur-like construction, a zelekhut qualifies for feats as if it had the Mounted Combat feat.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "damage reduction 10/chaotic",
+          "mapping_category": "3",
+          "stat_block_fields": {}
+        }
+      },
+      "llm_output": {
+        "decision": "reconstructed",
+        "mapped": true,
+        "unmappable": false,
+        "target_name": "Lawful Damage Reduction",
+        "target_text": "The creature's natural weapons and any wielded weapons are treated as lawful-aligned for the purpose of overcoming damage reduction.",
+        "structured": {
+          "target": "the creature's attacks",
+          "mechanics_raw": {
+            "targets": "the creature's attacks",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {},
+        "rationale": "The ability ensures that the creature's attacks count as lawful-aligned to bypass damage reduction based on alignment."
+      },
+      "reviewed_reference": {
+        "expected_decision": "reconstructed",
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": [
+          {
+            "component": "effects",
+            "source_evidence": "damage reduction 10/chaotic",
+            "target_expectation": "resistance/DR-equivalent effect with chaotic bypass represented",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "exceptions",
+            "source_evidence": "overcome by chaotic",
+            "target_expectation": "chaotic exception/bypass preserved",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "damage",
+            "source_evidence": "amount 10",
+            "target_expectation": "numeric amount may be pending balancing placeholder; type/meaning preserved",
+            "relation": "preserved",
+            "ambiguous": false
+          }
+        ]
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T213739Z",
+        "variant": "baseline",
+        "label": "silver_qwen35_9b",
+        "mapping_category": "3",
+        "split": "dev",
+        "validator_status": "validation_failed",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "cabd10ee64ac",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 7,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "reconstructed_from_review_preview"
+        ],
+        "attempts_count": 3,
+        "errors_last": [
+          "mapped_but_empty:action_type"
+        ],
+        "warnings_last": [],
+        "preserved_function": "The ability ensures that the creature's attacks count as lawful-aligned to bypass damage reduction based on alignment.",
+        "unmappable_reason": "",
+        "graph_links": {
+          "source_creature_id": "zelekhut",
+          "source_ability_id": "zelekhut-dr",
+          "target_reference_id": null,
+          "graph_ability_node_id_hint": "abl:8c5e173da92b1e46",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T213739Z"
+    },
+    {
+      "case_id": "zombie-01",
+      "source_creature_id": "zombie",
+      "target_pf2e_reference_id": null,
+      "source_ability": {
+        "source_ability_id": "zombie-single-actions",
+        "name": "Single actions only",
+        "original_text": "Source attribute: Special Qualities\nSource value: Single actions only\n\nZombie Zombies are corpses reanimated through dark and sinister magic. Because of their utter lack of intelligence, the instructions given to a newly created zombie must be very simple.",
+        "extracted_context": {
+          "source_attribute": "Special Qualities",
+          "source_value": "Single actions only",
+          "mapping_category": "3",
+          "stat_block_fields": {}
+        }
+      },
+      "llm_output": {
+        "decision": "unmappable",
+        "mapped": false,
+        "unmappable": true,
+        "target_name": "",
+        "target_text": "",
+        "structured": {
+          "mechanics_raw": {
+            "targets": "",
+            "range": "",
+            "area": "",
+            "save_outcomes": {
+              "critical_success": "",
+              "success": "",
+              "failure": "",
+              "critical_failure": ""
+            },
+            "conditions": [],
+            "damage_effects": [],
+            "immunities_exceptions": "",
+            "restrictions": ""
+          }
+        },
+        "placeholders": {},
+        "rationale": ""
+      },
+      "reviewed_reference": {
+        "expected_decision": "reconstructed",
+        "source": "annotation",
+        "review_outcomes": null,
+        "component_correspondences": [
+          {
+            "component": "restrictions",
+            "source_evidence": "Single Actions Only",
+            "target_expectation": "action restriction/slowed-like limitation preserving single-action constraint",
+            "relation": "preserved",
+            "ambiguous": false
+          },
+          {
+            "component": "action_cost",
+            "source_evidence": "can take only single actions",
+            "target_expectation": "cannot take multi-action activities as constrained by source",
+            "relation": "preserved",
+            "ambiguous": false
+          }
+        ]
+      },
+      "metadata": {
+        "adapter_version": "1.0.0",
+        "run_id": "20261215T213739Z",
+        "variant": "baseline",
+        "label": "silver_qwen35_9b",
+        "mapping_category": "3",
+        "split": "dev",
+        "validator_status": "ok",
+        "model": "qwen3.5:9b",
+        "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+        "ollama_version": "0.40.21",
+        "prompt_hash": "4be757e4acd6",
+        "schema_hash": "349b49f07293",
+        "eval_hash": "e68c1a7035e4",
+        "config": {
+          "strategy": "zero_shot",
+          "max_tries": 2,
+          "anonymize": true,
+          "use_candidates": false,
+          "options": {
+            "temperature": 0,
+            "seed": 42,
+            "num_ctx": 8192,
+            "num_predict": 1400
+          },
+          "think": false,
+          "host": "http://172.17.0.1:11434"
+        },
+        "library": {
+          "hash": "b004417a2ecb",
+          "examples": [],
+          "rules": false,
+          "candidates": false,
+          "demo_entries": 0
+        },
+        "context_meta": {
+          "anonymized": true,
+          "name_replacements": 3,
+          "name_leaked": false
+        },
+        "extract_flags": [
+          "reconstructed_from_review_preview"
+        ],
+        "attempts_count": 1,
+        "errors_last": [],
+        "warnings_last": [],
+        "preserved_function": "",
+        "unmappable_reason": "The input 'Single actions only' is a restriction on the creature's general behavior (it can only act once per round) rather than a specific named ability with defined mechanics, effects, or targets. It describes the creature's limitation due to its lack of intelligence and simple instructions, not a spell-like or supernatural effect that can be converted into a PF2e ability entry.",
+        "graph_links": {
+          "source_creature_id": "zombie",
+          "source_ability_id": "zombie-single-actions",
+          "target_reference_id": null,
+          "graph_ability_node_id_hint": "abl:a77bb57f4d11bca4",
+          "link_mode": "id_level"
+        }
+      },
+      "transformation_run_id": "20261215T213739Z"
+    }
+  ]
+}

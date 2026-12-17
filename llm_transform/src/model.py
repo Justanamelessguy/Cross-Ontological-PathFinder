@@ -71,6 +71,14 @@ def call_model(messages, schema, cfg, model=None):
             "format": schema,
             "options": options,
         }
+        # qwen3.5+ thinking mode can leak into content / truncate JSON; allow disabling via config.
+        think = cfg.get("model", {}).get("think")
+        if think is None:
+            think = options.pop("think", None)
+        else:
+            options.pop("think", None)
+        if think is not None:
+            payload["think"] = think
         start = time.time()
         resp = requests.post(f"{host}/api/chat", json=payload, timeout=600)
         resp.raise_for_status()

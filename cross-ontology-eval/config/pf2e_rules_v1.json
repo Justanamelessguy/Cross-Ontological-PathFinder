@@ -1,0 +1,91 @@
+{
+  "rules_version": "1.0.0",
+  "pf2e_version": "remaster-compatible-core-subset",
+  "scope": "Scoped deterministic checks for dataset-relevant PF2e creature/ability mechanics. This is not complete PF2e rules coverage.",
+  "rules": [
+    {
+      "rule_id": "PF2E-STRUCT-001",
+      "description": "Creature level must be within PF2e creature bounds (-1 to 30).",
+      "pf2e_version": "remaster-compatible-core-subset",
+      "applies_to": ["Creature"],
+      "class": "hard",
+      "preconditions": {"field": "level", "present": true},
+      "expected": "level is integer between -1 and 30",
+      "source": "PF2e creature stat block conventions / existing ontology range baseline",
+      "test": "tests/test_rules.py::test_level_out_of_range_detected"
+    },
+    {
+      "rule_id": "PF2E-STRUCT-002",
+      "description": "AC, HP, Perception, saves, and ability modifiers must be integers within plausible bounds when present.",
+      "pf2e_version": "remaster-compatible-core-subset",
+      "applies_to": ["Statistic"],
+      "class": "hard",
+      "preconditions": {"numeric_statistic": true},
+      "expected": "numeric values are integers in configured bounds",
+      "source": "PF2e stat block numeric conventions",
+      "test": "tests/test_rules.py::test_invalid_numeric_stat_detected"
+    },
+    {
+      "rule_id": "PF2E-NAME-001",
+      "description": "Condition names must use known PF2e condition terminology when deterministically classifiable.",
+      "pf2e_version": "remaster-compatible-core-subset",
+      "applies_to": ["Condition"],
+      "class": "hard",
+      "preconditions": {"name_present": true},
+      "expected": "condition name is in known PF2e condition set or marked unresolved/unknown by source",
+      "source": "PF2e condition terminology",
+      "test": "tests/test_rules.py::test_unknown_condition_detected"
+    },
+    {
+      "rule_id": "PF2E-NAME-002",
+      "description": "Damage/weakness/resistance/immunity types must use known PF2e damage or material/category terms when deterministically classifiable.",
+      "pf2e_version": "remaster-compatible-core-subset",
+      "applies_to": ["Damage", "Statistic"],
+      "class": "soft",
+      "preconditions": {"type_present": true},
+      "expected": "type is known or explicitly unresolved",
+      "source": "PF2e damage type terminology (subset)",
+      "test": "tests/test_rules.py::test_unknown_damage_type_detected"
+    },
+    {
+      "rule_id": "PF2E-ACT-001",
+      "description": "Action costs must use canonical PF2e action-cost values.",
+      "pf2e_version": "remaster-compatible-core-subset",
+      "applies_to": ["Action", "Ability", "Attack"],
+      "class": "hard",
+      "preconditions": {"action_cost_present": true},
+      "expected": "one of one-action,two-actions,three-actions,free-action,reaction,passive",
+      "source": "PF2e action economy notation",
+      "test": "tests/test_rules.py::test_invalid_action_cost_detected"
+    },
+    {
+      "rule_id": "PF2E-SAVE-001",
+      "description": "Saving throw references should use Fortitude/Reflex/Will and DC notation when present.",
+      "pf2e_version": "remaster-compatible-core-subset",
+      "applies_to": ["Ability", "Effect"],
+      "class": "soft",
+      "preconditions": {"save_text_present": true},
+      "expected": "save names and DC are PF2e-formatted",
+      "source": "PF2e save notation",
+      "test": "tests/test_rules.py::test_invalid_save_notation_detected"
+    },
+    {
+      "rule_id": "PF2E-SEM-001",
+      "description": "Functional equivalence of reconstructed D&D abilities requires explicit reviewed semantic reference when deterministic mapping is insufficient.",
+      "pf2e_version": "remaster-compatible-core-subset",
+      "applies_to": ["Ability"],
+      "class": "semantic_reference_required",
+      "preconditions": {"category": 3},
+      "expected": "mark unresolved unless reviewed annotation covers the case",
+      "source": "Project evaluation protocol",
+      "test": "tests/test_rules.py::test_semantic_case_marked_unresolved_without_annotation"
+    }
+  ],
+  "known_conditions": [
+    "blinded","broken","clumsy","concealed","confused","controlled","dazzled","deafened","doomed","drained","dying","encumbered","enfeebled","fascinated","fatigued","flat-footed","off-guard","fleeing","friendly","frightened","grabbed","helpful","hidden","hostile","immobilized","indifferent","invisible","observed","paralyzed","persistent damage","petrified","prone","quickened","restrained","sickened","slowed","stunned","stupefied","unconscious","undetected","unfriendly","unnoticed","wounded"
+  ],
+  "known_damage_types": [
+    "acid","bleed","bludgeoning","cold","electricity","fire","force","mental","piercing","poison","precision","slashing","sonic","spirit","vitality","void","untyped"
+  ],
+  "known_action_costs": ["one-action","two-actions","three-actions","free-action","reaction","passive"]
+}

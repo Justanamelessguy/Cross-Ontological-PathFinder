@@ -1,0 +1,2823 @@
+{
+  "Aasimar": {
+    "dnd_name": "Aasimar",
+    "pf2e_name": "Aasimar Redeemer",
+    "pf2e_id": "creature-333",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=333",
+    "score": 0.7089
+  },
+  "Aboleth": {
+    "dnd_name": "Aboleth",
+    "pf2e_name": "Alghollthu Master",
+    "pf2e_id": "creature-2",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2",
+    "score": 0.5501
+  },
+  "Aboleth Mage": {
+    "dnd_name": "Aboleth Mage",
+    "pf2e_name": "Alghollthu Master",
+    "pf2e_id": "creature-2",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2",
+    "score": 0.5673
+  },
+  "Abyssal Greater Basilisk": {
+    "dnd_name": "Abyssal Greater Basilisk",
+    "pf2e_name": "Basilisk",
+    "pf2e_id": "creature-2847",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2847",
+    "score": 0.8659
+  },
+  "Achaierai": {
+    "dnd_name": "Achaierai",
+    "pf2e_name": "Remacera",
+    "pf2e_id": "creature-5050",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=5050",
+    "score": 0.5505
+  },
+  "Air Elemental": {
+    "dnd_name": "Air Elemental",
+    "pf2e_name": "Air Scamp",
+    "pf2e_id": "creature-2985",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2985",
+    "score": 0.6571
+  },
+  "Air Mephit": {
+    "dnd_name": "Air Mephit",
+    "pf2e_name": "Mirmicette",
+    "pf2e_id": "creature-3825",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3825",
+    "score": 0.5351
+  },
+  "Allip": {
+    "dnd_name": "Allip",
+    "pf2e_name": "Carexilia",
+    "pf2e_id": "creature-4762",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4762",
+    "score": 0.5238
+  },
+  "Androsphinx": {
+    "dnd_name": "Androsphinx",
+    "pf2e_name": "Sphinx",
+    "pf2e_id": "creature-3205",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3205",
+    "score": 0.5744
+  },
+  "Angel": {
+    "dnd_name": "Angel",
+    "pf2e_name": "Carrion Angel",
+    "pf2e_id": "creature-4886",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4886",
+    "score": 0.6747
+  },
+  "Angel, Astral Deva": {
+    "dnd_name": "Angel, Astral Deva",
+    "pf2e_name": "Astral Deva",
+    "pf2e_id": "creature-16",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=16",
+    "score": 0.934
+  },
+  "Angel, Planetar": {
+    "dnd_name": "Angel, Planetar",
+    "pf2e_name": "Planetar",
+    "pf2e_id": "creature-544",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=544",
+    "score": 0.9134
+  },
+  "Angel, Solar": {
+    "dnd_name": "Angel, Solar",
+    "pf2e_name": "Solar",
+    "pf2e_id": "creature-545",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=545",
+    "score": 0.9116
+  },
+  "Animated Object": {
+    "dnd_name": "Animated Object",
+    "pf2e_name": "Animated Axe",
+    "pf2e_id": "creature-4684",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4684",
+    "score": 0.6576
+  },
+  "Ankheg": {
+    "dnd_name": "Ankheg",
+    "pf2e_name": "Ankhrav",
+    "pf2e_id": "creature-2822",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2822",
+    "score": 0.5619
+  },
+  "Annis": {
+    "dnd_name": "Annis",
+    "pf2e_name": "Annis Hag",
+    "pf2e_id": "creature-256",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=256",
+    "score": 0.903
+  },
+  "Ape": {
+    "dnd_name": "Ape",
+    "pf2e_name": "Ghost Ape",
+    "pf2e_id": "creature-3272",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3272",
+    "score": 0.899
+  },
+  "Aranea": {
+    "dnd_name": "Aranea",
+    "pf2e_name": "Trained Bat",
+    "pf2e_id": "creature-3676",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3676",
+    "score": 0.5483
+  },
+  "Archon": {
+    "dnd_name": "Archon",
+    "pf2e_name": "Shield Archon",
+    "pf2e_id": "creature-33",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=33",
+    "score": 0.681
+  },
+  "Arrowhawk": {
+    "dnd_name": "Arrowhawk",
+    "pf2e_name": "Azhana",
+    "pf2e_id": "creature-3693",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3693",
+    "score": 0.5183
+  },
+  "Assassin Vine": {
+    "dnd_name": "Assassin Vine",
+    "pf2e_name": "Assassin Vine",
+    "pf2e_id": "creature-555",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=555",
+    "score": 0.9286
+  },
+  "Athach": {
+    "dnd_name": "Athach",
+    "pf2e_name": "Athach",
+    "pf2e_id": "creature-556",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=556",
+    "score": 0.7352
+  },
+  "Avoral": {
+    "dnd_name": "Avoral",
+    "pf2e_name": "Azarpal",
+    "pf2e_id": "creature-3738",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3738",
+    "score": 0.5521
+  },
+  "Azer": {
+    "dnd_name": "Azer",
+    "pf2e_name": "Aesra",
+    "pf2e_id": "creature-2834",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2834",
+    "score": 0.559
+  },
+  "Babau": {
+    "dnd_name": "Babau",
+    "pf2e_name": "Babau",
+    "pf2e_id": "creature-598",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=598",
+    "score": 0.9344
+  },
+  "Baboon": {
+    "dnd_name": "Baboon",
+    "pf2e_name": "Ball Python",
+    "pf2e_id": "creature-380",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=380",
+    "score": 0.5285
+  },
+  "Badger": {
+    "dnd_name": "Badger",
+    "pf2e_name": "Badger",
+    "pf2e_id": "creature-4276",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4276",
+    "score": 0.9235
+  },
+  "Baleen Whale": {
+    "dnd_name": "Baleen Whale",
+    "pf2e_name": "Gale Frenzy",
+    "pf2e_id": "creature-3969",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3969",
+    "score": 0.5209
+  },
+  "Balor": {
+    "dnd_name": "Balor",
+    "pf2e_name": "Balor",
+    "pf2e_id": "creature-104",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=104",
+    "score": 0.9348
+  },
+  "Barbed Devil (Hamatula)": {
+    "dnd_name": "Barbed Devil (Hamatula)",
+    "pf2e_name": "Hamatula",
+    "pf2e_id": "creature-609",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=609",
+    "score": 0.8663
+  },
+  "Barghest": {
+    "dnd_name": "Barghest",
+    "pf2e_name": "Greater Barghest",
+    "pf2e_id": "creature-43",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=43",
+    "score": 0.8841
+  },
+  "Basilisk": {
+    "dnd_name": "Basilisk",
+    "pf2e_name": "Basilisk",
+    "pf2e_id": "creature-2847",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2847",
+    "score": 0.9257
+  },
+  "Bat": {
+    "dnd_name": "Bat",
+    "pf2e_name": "Stony Bat",
+    "pf2e_id": "creature-3285",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3285",
+    "score": 0.84
+  },
+  "Bat Swarm": {
+    "dnd_name": "Bat Swarm",
+    "pf2e_name": "Stony Bat",
+    "pf2e_id": "creature-3285",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3285",
+    "score": 0.6079
+  },
+  "Bear, Black": {
+    "dnd_name": "Bear, Black",
+    "pf2e_name": "Black Bear",
+    "pf2e_id": "creature-566",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=566",
+    "score": 0.9029
+  },
+  "Bear, Brown": {
+    "dnd_name": "Bear, Brown",
+    "pf2e_name": "Grizzly Bear",
+    "pf2e_id": "creature-2850",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2850",
+    "score": 0.6656
+  },
+  "Bear, Polar": {
+    "dnd_name": "Bear, Polar",
+    "pf2e_name": "Polar Bear",
+    "pf2e_id": "creature-567",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=567",
+    "score": 0.9263
+  },
+  "Bearded Devil (Barbazu)": {
+    "dnd_name": "Bearded Devil (Barbazu)",
+    "pf2e_name": "Barbazu",
+    "pf2e_id": "creature-110",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=110",
+    "score": 0.8843
+  },
+  "Bebilith": {
+    "dnd_name": "Bebilith",
+    "pf2e_name": "Bebilith",
+    "pf2e_id": "creature-568",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=568",
+    "score": 0.93
+  },
+  "Behir": {
+    "dnd_name": "Behir",
+    "pf2e_name": "Behir",
+    "pf2e_id": "creature-569",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=569",
+    "score": 0.9339
+  },
+  "Belker": {
+    "dnd_name": "Belker",
+    "pf2e_name": "Belker",
+    "pf2e_id": "creature-648",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=648",
+    "score": 0.9365
+  },
+  "Bison": {
+    "dnd_name": "Bison",
+    "pf2e_name": "Bison",
+    "pf2e_id": "creature-4283",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4283",
+    "score": 0.9236
+  },
+  "Black Dragon": {
+    "dnd_name": "Black Dragon",
+    "pf2e_name": "Adult Black Dragon",
+    "pf2e_id": "creature-128",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=128",
+    "score": 0.7487
+  },
+  "Black Pudding": {
+    "dnd_name": "Black Pudding",
+    "pf2e_name": "Black Pudding",
+    "pf2e_id": "creature-323",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=323",
+    "score": 0.9463
+  },
+  "Blink Dog": {
+    "dnd_name": "Blink Dog",
+    "pf2e_name": "Blink Dog",
+    "pf2e_id": "creature-571",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=571",
+    "score": 0.9232
+  },
+  "Blue Dragon": {
+    "dnd_name": "Blue Dragon",
+    "pf2e_name": "Ancient Blue Dragon",
+    "pf2e_id": "creature-132",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=132",
+    "score": 0.7529
+  },
+  "Boar": {
+    "dnd_name": "Boar",
+    "pf2e_name": "Boar",
+    "pf2e_id": "creature-2854",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2854",
+    "score": 0.9184
+  },
+  "Bodak": {
+    "dnd_name": "Bodak",
+    "pf2e_name": "Bodak",
+    "pf2e_id": "creature-573",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=573",
+    "score": 0.929
+  },
+  "Bone Devil (Osyluth)": {
+    "dnd_name": "Bone Devil (Osyluth)",
+    "pf2e_name": "Osyluth",
+    "pf2e_id": "creature-608",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=608",
+    "score": 0.8692
+  },
+  "Bralani": {
+    "dnd_name": "Bralani",
+    "pf2e_name": "Bralani",
+    "pf2e_id": "creature-559",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=559",
+    "score": 0.93
+  },
+  "Brass Dragon": {
+    "dnd_name": "Brass Dragon",
+    "pf2e_name": "Ancient Brass Dragon",
+    "pf2e_id": "creature-144",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=144",
+    "score": 0.7461
+  },
+  "Bronze Dragon": {
+    "dnd_name": "Bronze Dragon",
+    "pf2e_name": "Ancient Bronze Dragon",
+    "pf2e_id": "creature-147",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=147",
+    "score": 0.7505
+  },
+  "Bugbear": {
+    "dnd_name": "Bugbear",
+    "pf2e_name": "Bugbear Thug",
+    "pf2e_id": "creature-58",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=58",
+    "score": 0.8979
+  },
+  "Bulette": {
+    "dnd_name": "Bulette",
+    "pf2e_name": "Bulette",
+    "pf2e_id": "creature-61",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=61",
+    "score": 0.9234
+  },
+  "Cachalot Whale": {
+    "dnd_name": "Cachalot Whale",
+    "pf2e_name": "Aurochs Herd",
+    "pf2e_id": "creature-3761",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3761",
+    "score": 0.5248
+  },
+  "Camel": {
+    "dnd_name": "Camel",
+    "pf2e_name": "Camel",
+    "pf2e_id": "creature-4291",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4291",
+    "score": 0.9223
+  },
+  "Cat": {
+    "dnd_name": "Cat",
+    "pf2e_name": "Cat Sith",
+    "pf2e_id": "creature-5002",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=5002",
+    "score": 0.6993
+  },
+  "Cauchemar": {
+    "dnd_name": "Cauchemar",
+    "pf2e_name": "Augnagar",
+    "pf2e_id": "creature-3156",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3156",
+    "score": 0.5283
+  },
+  "Celestial Charger": {
+    "dnd_name": "Celestial Charger",
+    "pf2e_name": "Adult Barrage Dragon",
+    "pf2e_id": "creature-4112",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4112",
+    "score": 0.5244
+  },
+  "Centaur": {
+    "dnd_name": "Centaur",
+    "pf2e_name": "Centaur",
+    "pf2e_id": "creature-76",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=76",
+    "score": 0.9262
+  },
+  "Centipede Swarm": {
+    "dnd_name": "Centipede Swarm",
+    "pf2e_name": "Bloodseeker Swarm",
+    "pf2e_id": "creature-2695",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2695",
+    "score": 0.5817
+  },
+  "Chain Devil (Kyton)": {
+    "dnd_name": "Chain Devil (Kyton)",
+    "pf2e_name": "Sandpoint Devil",
+    "pf2e_id": "creature-791",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=791",
+    "score": 0.6177
+  },
+  "Chaos Beast": {
+    "dnd_name": "Chaos Beast",
+    "pf2e_name": "Phantom Beast",
+    "pf2e_id": "creature-3136",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3136",
+    "score": 0.6549
+  },
+  "Cheetah": {
+    "dnd_name": "Cheetah",
+    "pf2e_name": "Chetamog",
+    "pf2e_id": "creature-3695",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3695",
+    "score": 0.5335
+  },
+  "Chimera": {
+    "dnd_name": "Chimera",
+    "pf2e_name": "Chimera",
+    "pf2e_id": "creature-2879",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2879",
+    "score": 0.9274
+  },
+  "Choker": {
+    "dnd_name": "Choker",
+    "pf2e_name": "Choker",
+    "pf2e_id": "creature-583",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=583",
+    "score": 0.9288
+  },
+  "Chromatic Dragons": {
+    "dnd_name": "Chromatic Dragons",
+    "pf2e_name": "Chromatic Ooze",
+    "pf2e_id": "creature-4909",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4909",
+    "score": 0.4371
+  },
+  "Chuul": {
+    "dnd_name": "Chuul",
+    "pf2e_name": "Chuul",
+    "pf2e_id": "creature-81",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=81",
+    "score": 0.9325
+  },
+  "Clay Golem": {
+    "dnd_name": "Clay Golem",
+    "pf2e_name": "Clay Golem",
+    "pf2e_id": "creature-240",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=240",
+    "score": 0.9377
+  },
+  "Cloaker": {
+    "dnd_name": "Cloaker",
+    "pf2e_name": "Cloaker",
+    "pf2e_id": "creature-82",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=82",
+    "score": 0.931
+  },
+  "Cloud Giant": {
+    "dnd_name": "Cloud Giant",
+    "pf2e_name": "Cloud Giant",
+    "pf2e_id": "creature-3015",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3015",
+    "score": 0.919
+  },
+  "Cockatrice": {
+    "dnd_name": "Cockatrice",
+    "pf2e_name": "Cockatrice",
+    "pf2e_id": "creature-2883",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2883",
+    "score": 0.9319
+  },
+  "Constrictor Snake": {
+    "dnd_name": "Constrictor Snake",
+    "pf2e_name": "Sea Snake",
+    "pf2e_id": "creature-4553",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4553",
+    "score": 0.6403
+  },
+  "Copper Dragon": {
+    "dnd_name": "Copper Dragon",
+    "pf2e_name": "Ancient Copper Dragon",
+    "pf2e_id": "creature-150",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=150",
+    "score": 0.7513
+  },
+  "Couatl": {
+    "dnd_name": "Couatl",
+    "pf2e_name": "Coarti",
+    "pf2e_id": "creature-2907",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2907",
+    "score": 0.5366
+  },
+  "Criosphinx": {
+    "dnd_name": "Criosphinx",
+    "pf2e_name": "Sphinx",
+    "pf2e_id": "creature-3205",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3205",
+    "score": 0.5797
+  },
+  "Crocodile": {
+    "dnd_name": "Crocodile",
+    "pf2e_name": "Crocodile",
+    "pf2e_id": "creature-2887",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2887",
+    "score": 0.8984
+  },
+  "Crocodile, Giant": {
+    "dnd_name": "Crocodile, Giant",
+    "pf2e_name": "Crocodile",
+    "pf2e_id": "creature-2887",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2887",
+    "score": 0.8702
+  },
+  "Cryohydra": {
+    "dnd_name": "Cryohydra",
+    "pf2e_name": "Hydra",
+    "pf2e_id": "creature-3064",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3064",
+    "score": 0.3635
+  },
+  "Dark Naga": {
+    "dnd_name": "Dark Naga",
+    "pf2e_name": "Dark Naga",
+    "pf2e_id": "creature-306",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=306",
+    "score": 0.9341
+  },
+  "Darkmantle": {
+    "dnd_name": "Darkmantle",
+    "pf2e_name": "Darkmantle",
+    "pf2e_id": "creature-2180",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2180",
+    "score": 0.9199
+  },
+  "Deep Dwarf": {
+    "dnd_name": "Deep Dwarf",
+    "pf2e_name": "Deep One",
+    "pf2e_id": "creature-4314",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4314",
+    "score": 0.5944
+  },
+  "Deep Halfling": {
+    "dnd_name": "Deep Halfling",
+    "pf2e_name": "Deep One",
+    "pf2e_id": "creature-4314",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4314",
+    "score": 0.5946
+  },
+  "Deinonychus": {
+    "dnd_name": "Deinonychus",
+    "pf2e_name": "Deinonychus",
+    "pf2e_id": "creature-2916",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2916",
+    "score": 0.9266
+  },
+  "Delver": {
+    "dnd_name": "Delver",
+    "pf2e_name": "Vemerak",
+    "pf2e_id": "creature-5131",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=5131",
+    "score": 0.5326
+  },
+  "Demon": {
+    "dnd_name": "Demon",
+    "pf2e_name": "Xulgath Demon-Caller",
+    "pf2e_id": "creature-2018",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2018",
+    "score": 0.6289
+  },
+  "Derro": {
+    "dnd_name": "Derro",
+    "pf2e_name": "Dero Punk",
+    "pf2e_id": "creature-3859",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3859",
+    "score": 0.5481
+  },
+  "Destrachan": {
+    "dnd_name": "Destrachan",
+    "pf2e_name": "Destrachan",
+    "pf2e_id": "creature-605",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=605",
+    "score": 0.9385
+  },
+  "Devil": {
+    "dnd_name": "Devil",
+    "pf2e_name": "Sandpoint Devil",
+    "pf2e_id": "creature-791",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=791",
+    "score": 0.6639
+  },
+  "Devourer": {
+    "dnd_name": "Devourer",
+    "pf2e_name": "Devourer",
+    "pf2e_id": "creature-612",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=612",
+    "score": 0.9352
+  },
+  "Digester": {
+    "dnd_name": "Digester",
+    "pf2e_name": "Barghest",
+    "pf2e_id": "creature-2846",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2846",
+    "score": 0.536
+  },
+  "Dinosaur": {
+    "dnd_name": "Dinosaur",
+    "pf2e_name": "Xulgath Dinosaur Cavalry",
+    "pf2e_id": "creature-3945",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3945",
+    "score": 0.6373
+  },
+  "Dire Animal": {
+    "dnd_name": "Dire Animal",
+    "pf2e_name": "Dire Wolf",
+    "pf2e_id": "creature-3242",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3242",
+    "score": 0.4431
+  },
+  "Dire Ape": {
+    "dnd_name": "Dire Ape",
+    "pf2e_name": "Ghost Ape",
+    "pf2e_id": "creature-3272",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3272",
+    "score": 0.6702
+  },
+  "Dire Badger": {
+    "dnd_name": "Dire Badger",
+    "pf2e_name": "Badger",
+    "pf2e_id": "creature-4276",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4276",
+    "score": 0.8722
+  },
+  "Dire Bat": {
+    "dnd_name": "Dire Bat",
+    "pf2e_name": "Giant Bat",
+    "pf2e_id": "creature-2849",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2849",
+    "score": 0.666
+  },
+  "Dire Bear": {
+    "dnd_name": "Dire Bear",
+    "pf2e_name": "Mist Bear",
+    "pf2e_id": "creature-3273",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3273",
+    "score": 0.6587
+  },
+  "Dire Boar": {
+    "dnd_name": "Dire Boar",
+    "pf2e_name": "Boar",
+    "pf2e_id": "creature-2854",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2854",
+    "score": 0.8784
+  },
+  "Dire Lion": {
+    "dnd_name": "Dire Lion",
+    "pf2e_name": "Lion",
+    "pf2e_id": "creature-2866",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2866",
+    "score": 0.9039
+  },
+  "Dire Rat": {
+    "dnd_name": "Dire Rat",
+    "pf2e_name": "Vulture Rat",
+    "pf2e_id": "creature-2076",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2076",
+    "score": 0.6557
+  },
+  "Dire Shark": {
+    "dnd_name": "Dire Shark",
+    "pf2e_name": "Goblin Shark",
+    "pf2e_id": "creature-3307",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3307",
+    "score": 0.6382
+  },
+  "Dire Tiger": {
+    "dnd_name": "Dire Tiger",
+    "pf2e_name": "Tiger",
+    "pf2e_id": "creature-2867",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2867",
+    "score": 0.894
+  },
+  "Dire Weasel": {
+    "dnd_name": "Dire Weasel",
+    "pf2e_name": "Weasel",
+    "pf2e_id": "creature-1364",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1364",
+    "score": 0.842
+  },
+  "Dire Wolf": {
+    "dnd_name": "Dire Wolf",
+    "pf2e_name": "Dire Wolf",
+    "pf2e_id": "creature-3242",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3242",
+    "score": 0.9303
+  },
+  "Dire Wolverine": {
+    "dnd_name": "Dire Wolverine",
+    "pf2e_name": "Wolverine",
+    "pf2e_id": "creature-862",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=862",
+    "score": 0.8858
+  },
+  "Djinni": {
+    "dnd_name": "Djinni",
+    "pf2e_name": "Fionn",
+    "pf2e_id": "creature-2376",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2376",
+    "score": 0.5305
+  },
+  "Dog": {
+    "dnd_name": "Dog",
+    "pf2e_name": "Guard Dog",
+    "pf2e_id": "creature-2924",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2924",
+    "score": 0.8976
+  },
+  "Dog, Riding": {
+    "dnd_name": "Dog, Riding",
+    "pf2e_name": "Riding Dog",
+    "pf2e_id": "creature-2925",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2925",
+    "score": 0.9317
+  },
+  "Donkey": {
+    "dnd_name": "Donkey",
+    "pf2e_name": "Gokeki",
+    "pf2e_id": "creature-4227",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4227",
+    "score": 0.5324
+  },
+  "Doppelganger": {
+    "dnd_name": "Doppelganger",
+    "pf2e_name": "Doppelganger",
+    "pf2e_id": "creature-126",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=126",
+    "score": 0.9312
+  },
+  "Dragon, True": {
+    "dnd_name": "Dragon, True",
+    "pf2e_name": "Faerie Dragon",
+    "pf2e_id": "creature-205",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=205",
+    "score": 0.4399
+  },
+  "Dragon Turtle": {
+    "dnd_name": "Dragon Turtle",
+    "pf2e_name": "Dragon Turtle",
+    "pf2e_id": "creature-2956",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2956",
+    "score": 0.9265
+  },
+  "Dragonne": {
+    "dnd_name": "Dragonne",
+    "pf2e_name": "Gorgon",
+    "pf2e_id": "creature-686",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=686",
+    "score": 0.5468
+  },
+  "Dread Wraith": {
+    "dnd_name": "Dread Wraith",
+    "pf2e_name": "Dread Wraith",
+    "pf2e_id": "creature-865",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=865",
+    "score": 0.9082
+  },
+  "Dretch": {
+    "dnd_name": "Dretch",
+    "pf2e_name": "Dretch",
+    "pf2e_id": "creature-1109",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1109",
+    "score": 0.9314
+  },
+  "Drider": {
+    "dnd_name": "Drider",
+    "pf2e_name": "Drider",
+    "pf2e_id": "creature-207",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=207",
+    "score": 0.9317
+  },
+  "Drow": {
+    "dnd_name": "Drow",
+    "pf2e_name": "Drow Fighter",
+    "pf2e_id": "creature-165",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=165",
+    "score": 0.9048
+  },
+  "Dryad": {
+    "dnd_name": "Dryad",
+    "pf2e_name": "Dryad",
+    "pf2e_id": "creature-3112",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3112",
+    "score": 0.932
+  },
+  "Duergar": {
+    "dnd_name": "Duergar",
+    "pf2e_name": "Duergar Taskmaster",
+    "pf2e_id": "creature-170",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=170",
+    "score": 0.8991
+  },
+  "Dust Mephit": {
+    "dnd_name": "Dust Mephit",
+    "pf2e_name": "Durtik",
+    "pf2e_id": "creature-4771",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4771",
+    "score": 0.5286
+  },
+  "Dwarf": {
+    "dnd_name": "Dwarf",
+    "pf2e_name": "Dwarf Longshot Squad",
+    "pf2e_id": "creature-3914",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3914",
+    "score": 0.7589
+  },
+  "Eagle": {
+    "dnd_name": "Eagle",
+    "pf2e_name": "Eagle",
+    "pf2e_id": "creature-2968",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2968",
+    "score": 0.9164
+  },
+  "Eagle, Giant": {
+    "dnd_name": "Eagle, Giant",
+    "pf2e_name": "Giant Eagle",
+    "pf2e_id": "creature-2969",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2969",
+    "score": 0.9295
+  },
+  "Earth Elemental": {
+    "dnd_name": "Earth Elemental",
+    "pf2e_name": "Earth Mephit",
+    "pf2e_id": "creature-193",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=193",
+    "score": 0.6629
+  },
+  "Earth Mephit": {
+    "dnd_name": "Earth Mephit",
+    "pf2e_name": "Arth Wiltur",
+    "pf2e_id": "creature-4867",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4867",
+    "score": 0.549
+  },
+  "Efreeti": {
+    "dnd_name": "Efreeti",
+    "pf2e_name": "Fire Yai",
+    "pf2e_id": "creature-748",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=748",
+    "score": 0.5464
+  },
+  "Elasmosaurus": {
+    "dnd_name": "Elasmosaurus",
+    "pf2e_name": "Elasmosaurus",
+    "pf2e_id": "creature-4377",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4377",
+    "score": 0.9274
+  },
+  "Elder Black Pudding": {
+    "dnd_name": "Elder Black Pudding",
+    "pf2e_name": "Black Pudding",
+    "pf2e_id": "creature-323",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=323",
+    "score": 0.9329
+  },
+  "Elemental": {
+    "dnd_name": "Elemental",
+    "pf2e_name": "Elemental Inferno",
+    "pf2e_id": "creature-2984",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2984",
+    "score": 0.7794
+  },
+  "Elephant": {
+    "dnd_name": "Elephant",
+    "pf2e_name": "Elephant",
+    "pf2e_id": "creature-2993",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2993",
+    "score": 0.9224
+  },
+  "Elf": {
+    "dnd_name": "Elf",
+    "pf2e_name": "Werewolf",
+    "pf2e_id": "creature-3236",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3236",
+    "score": 0.5447
+  },
+  "Erinyes": {
+    "dnd_name": "Erinyes",
+    "pf2e_name": "Erinys",
+    "pf2e_id": "creature-4971",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4971",
+    "score": 0.6118
+  },
+  "Ethereal Filcher": {
+    "dnd_name": "Ethereal Filcher",
+    "pf2e_name": "Elder Thing Researcher",
+    "pf2e_id": "creature-4225",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4225",
+    "score": 0.5302
+  },
+  "Ethereal Marauder": {
+    "dnd_name": "Ethereal Marauder",
+    "pf2e_name": "Ether Spider",
+    "pf2e_id": "creature-4398",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4398",
+    "score": 0.538
+  },
+  "Ettercap": {
+    "dnd_name": "Ettercap",
+    "pf2e_name": "Web Lurker",
+    "pf2e_id": "creature-407",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=407",
+    "score": 0.5248
+  },
+  "Ettin": {
+    "dnd_name": "Ettin",
+    "pf2e_name": "Ettin",
+    "pf2e_id": "creature-204",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=204",
+    "score": 0.9341
+  },
+  "Fiendish Creature": {
+    "dnd_name": "Fiendish Creature",
+    "pf2e_name": "Fiendish Flock",
+    "pf2e_id": "creature-3361",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3361",
+    "score": 0.4349
+  },
+  "Fire Elemental": {
+    "dnd_name": "Fire Elemental",
+    "pf2e_name": "Fire Mephit",
+    "pf2e_id": "creature-194",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=194",
+    "score": 0.6611
+  },
+  "Fire Giant": {
+    "dnd_name": "Fire Giant",
+    "pf2e_name": "Fire Giant",
+    "pf2e_id": "creature-3014",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3014",
+    "score": 0.9241
+  },
+  "Fire Mephit": {
+    "dnd_name": "Fire Mephit",
+    "pf2e_name": "Mirmicette",
+    "pf2e_id": "creature-3825",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3825",
+    "score": 0.5142
+  },
+  "Flesh Golem": {
+    "dnd_name": "Flesh Golem",
+    "pf2e_name": "Flesh Golem",
+    "pf2e_id": "creature-238",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=238",
+    "score": 0.9271
+  },
+  "Forest Gnome": {
+    "dnd_name": "Forest Gnome",
+    "pf2e_name": "Forest Archdragon",
+    "pf2e_id": "creature-4145",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4145",
+    "score": 0.4297
+  },
+  "Formian": {
+    "dnd_name": "Formian",
+    "pf2e_name": "Formian Worker",
+    "pf2e_id": "creature-1670",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1670",
+    "score": 0.7087
+  },
+  "Frost Giant": {
+    "dnd_name": "Frost Giant",
+    "pf2e_name": "Frost Giant",
+    "pf2e_id": "creature-3013",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3013",
+    "score": 0.9195
+  },
+  "Frost Giant Jarl": {
+    "dnd_name": "Frost Giant Jarl",
+    "pf2e_name": "Frost Giant",
+    "pf2e_id": "creature-3013",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3013",
+    "score": 0.6878
+  },
+  "Frost Worm": {
+    "dnd_name": "Frost Worm",
+    "pf2e_name": "Frost Worm",
+    "pf2e_id": "creature-677",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=677",
+    "score": 0.9331
+  },
+  "Fungus": {
+    "dnd_name": "Fungus",
+    "pf2e_name": "Violet Fungus",
+    "pf2e_id": "creature-853",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=853",
+    "score": 0.7239
+  },
+  "Gargoyle": {
+    "dnd_name": "Gargoyle",
+    "pf2e_name": "Gargoyle",
+    "pf2e_id": "creature-3001",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3001",
+    "score": 0.9294
+  },
+  "Gelatinous Cube": {
+    "dnd_name": "Gelatinous Cube",
+    "pf2e_name": "Gelatinous Cube",
+    "pf2e_id": "creature-321",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=321",
+    "score": 0.9487
+  },
+  "Ghaele": {
+    "dnd_name": "Ghaele",
+    "pf2e_name": "Ghaele",
+    "pf2e_id": "creature-37",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=37",
+    "score": 0.9335
+  },
+  "Ghast": {
+    "dnd_name": "Ghast",
+    "pf2e_name": "Ghast",
+    "pf2e_id": "creature-219",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=219",
+    "score": 0.9312
+  },
+  "Ghost": {
+    "dnd_name": "Ghost",
+    "pf2e_name": "Hungry Ghost",
+    "pf2e_id": "creature-4406",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4406",
+    "score": 0.6658
+  },
+  "Ghoul": {
+    "dnd_name": "Ghoul",
+    "pf2e_name": "Ghoul",
+    "pf2e_id": "creature-218",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=218",
+    "score": 0.9375
+  },
+  "Giant": {
+    "dnd_name": "Giant",
+    "pf2e_name": "Wood Giant",
+    "pf2e_id": "creature-678",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=678",
+    "score": 0.6726
+  },
+  "Giant Ant": {
+    "dnd_name": "Giant Ant",
+    "pf2e_name": "Giant Ant",
+    "pf2e_id": "creature-2824",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2824",
+    "score": 0.9268
+  },
+  "Giant Bee": {
+    "dnd_name": "Giant Bee",
+    "pf2e_name": "Giant Worker Bee",
+    "pf2e_id": "creature-1609",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1609",
+    "score": 0.8709
+  },
+  "Giant Bombardier Beetle": {
+    "dnd_name": "Giant Bombardier Beetle",
+    "pf2e_name": "Giant Stag Beetle",
+    "pf2e_id": "creature-2853",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2853",
+    "score": 0.7167
+  },
+  "Giant Fire Beetle": {
+    "dnd_name": "Giant Fire Beetle",
+    "pf2e_name": "Giant Stag Beetle",
+    "pf2e_id": "creature-2853",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2853",
+    "score": 0.6902
+  },
+  "Giant Praying Mantis": {
+    "dnd_name": "Giant Praying Mantis",
+    "pf2e_name": "Giant Mantis",
+    "pf2e_id": "creature-3094",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3094",
+    "score": 0.8683
+  },
+  "Giant Stag Beetle": {
+    "dnd_name": "Giant Stag Beetle",
+    "pf2e_name": "Giant Stag Beetle",
+    "pf2e_id": "creature-2853",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2853",
+    "score": 0.9248
+  },
+  "Giant Wasp": {
+    "dnd_name": "Giant Wasp",
+    "pf2e_name": "Giant Wasp",
+    "pf2e_id": "creature-3233",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3233",
+    "score": 0.9191
+  },
+  "Gibbering Mouther": {
+    "dnd_name": "Gibbering Mouther",
+    "pf2e_name": "Gibbering Mouther",
+    "pf2e_id": "creature-227",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=227",
+    "score": 0.9388
+  },
+  "Girallon": {
+    "dnd_name": "Girallon",
+    "pf2e_name": "Grauladon",
+    "pf2e_id": "creature-435",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=435",
+    "score": 0.5599
+  },
+  "Glabrezu": {
+    "dnd_name": "Glabrezu",
+    "pf2e_name": "Glabrezu",
+    "pf2e_id": "creature-101",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=101",
+    "score": 0.9291
+  },
+  "Gnoll": {
+    "dnd_name": "Gnoll",
+    "pf2e_name": "Gnoll Sergeant",
+    "pf2e_id": "creature-231",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=231",
+    "score": 0.9023
+  },
+  "Gnome": {
+    "dnd_name": "Gnome",
+    "pf2e_name": "Deep Gnome Warrior",
+    "pf2e_id": "creature-94",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=94",
+    "score": 0.8669
+  },
+  "Goblin": {
+    "dnd_name": "Goblin",
+    "pf2e_name": "Goblin Pyro",
+    "pf2e_id": "creature-234",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=234",
+    "score": 0.8917
+  },
+  "Gold Dragon": {
+    "dnd_name": "Gold Dragon",
+    "pf2e_name": "Ancient Gold Dragon",
+    "pf2e_id": "creature-153",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=153",
+    "score": 0.7472
+  },
+  "Golden Protector": {
+    "dnd_name": "Golden Protector",
+    "pf2e_name": "Leucrotta",
+    "pf2e_id": "creature-718",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=718",
+    "score": 0.53
+  },
+  "Golem": {
+    "dnd_name": "Golem",
+    "pf2e_name": "Golem",
+    "pf2e_id": "creature-4417",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4417",
+    "score": 0.6965
+  },
+  "Gorgon": {
+    "dnd_name": "Gorgon",
+    "pf2e_name": "Gorgon",
+    "pf2e_id": "creature-686",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=686",
+    "score": 0.9244
+  },
+  "Gray Elf": {
+    "dnd_name": "Gray Elf",
+    "pf2e_name": "Gray Ooze",
+    "pf2e_id": "creature-753",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=753",
+    "score": 0.4297
+  },
+  "Gray Ooze": {
+    "dnd_name": "Gray Ooze",
+    "pf2e_name": "Gray Ooze",
+    "pf2e_id": "creature-753",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=753",
+    "score": 0.9249
+  },
+  "Gray Render": {
+    "dnd_name": "Gray Render",
+    "pf2e_name": "Gray Worm",
+    "pf2e_id": "creature-2704",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2704",
+    "score": 0.6076
+  },
+  "Greater Barghest": {
+    "dnd_name": "Greater Barghest",
+    "pf2e_name": "Greater Barghest",
+    "pf2e_id": "creature-43",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=43",
+    "score": 0.9051
+  },
+  "Greater Shadow": {
+    "dnd_name": "Greater Shadow",
+    "pf2e_name": "Greater Shadow",
+    "pf2e_id": "creature-3187",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3187",
+    "score": 0.9179
+  },
+  "Greater Stone Golem": {
+    "dnd_name": "Greater Stone Golem",
+    "pf2e_name": "Stone Golem",
+    "pf2e_id": "creature-241",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=241",
+    "score": 0.6905
+  },
+  "Green Dragon": {
+    "dnd_name": "Green Dragon",
+    "pf2e_name": "Ancient Green Dragon",
+    "pf2e_id": "creature-135",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=135",
+    "score": 0.745
+  },
+  "Green Hag": {
+    "dnd_name": "Green Hag",
+    "pf2e_name": "Green Hag",
+    "pf2e_id": "creature-255",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=255",
+    "score": 0.9304
+  },
+  "Grick": {
+    "dnd_name": "Grick",
+    "pf2e_name": "Grick",
+    "pf2e_id": "creature-2478",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2478",
+    "score": 0.9242
+  },
+  "Griffon": {
+    "dnd_name": "Griffon",
+    "pf2e_name": "Griffon",
+    "pf2e_id": "creature-3034",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3034",
+    "score": 0.9252
+  },
+  "Grig": {
+    "dnd_name": "Grig",
+    "pf2e_name": "Grig",
+    "pf2e_id": "creature-390",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=390",
+    "score": 0.9313
+  },
+  "Grimlock": {
+    "dnd_name": "Grimlock",
+    "pf2e_name": "Morlock",
+    "pf2e_id": "creature-731",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=731",
+    "score": 0.5599
+  },
+  "Guardian Naga": {
+    "dnd_name": "Guardian Naga",
+    "pf2e_name": "Guardian Naga",
+    "pf2e_id": "creature-307",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=307",
+    "score": 0.932
+  },
+  "Gynosphinx": {
+    "dnd_name": "Gynosphinx",
+    "pf2e_name": "Sphinx",
+    "pf2e_id": "creature-3205",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3205",
+    "score": 0.5849
+  },
+  "Hag": {
+    "dnd_name": "Hag",
+    "pf2e_name": "Annis Hag",
+    "pf2e_id": "creature-256",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=256",
+    "score": 0.6726
+  },
+  "Half-Dragon": {
+    "dnd_name": "Half-Dragon",
+    "pf2e_name": "Faerie Dragon",
+    "pf2e_id": "creature-205",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=205",
+    "score": 0.4321
+  },
+  "Half-Fiend": {
+    "dnd_name": "Half-Fiend",
+    "pf2e_name": "Pit Fiend",
+    "pf2e_id": "creature-114",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=114",
+    "score": 0.4274
+  },
+  "Halfling": {
+    "dnd_name": "Halfling",
+    "pf2e_name": "Halfling Troublemaker",
+    "pf2e_id": "creature-3045",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3045",
+    "score": 0.8928
+  },
+  "Harpy": {
+    "dnd_name": "Harpy",
+    "pf2e_name": "Harpy",
+    "pf2e_id": "creature-3046",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3046",
+    "score": 0.9224
+  },
+  "Harpy Archer": {
+    "dnd_name": "Harpy Archer",
+    "pf2e_name": "Harpy",
+    "pf2e_id": "creature-3046",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3046",
+    "score": 0.8888
+  },
+  "Hawk": {
+    "dnd_name": "Hawk",
+    "pf2e_name": "Zephyr Hawk",
+    "pf2e_id": "creature-2973",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2973",
+    "score": 0.6825
+  },
+  "Hell Hound": {
+    "dnd_name": "Hell Hound",
+    "pf2e_name": "Hell Hound",
+    "pf2e_id": "creature-3047",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3047",
+    "score": 0.935
+  },
+  "Hellcat (Bezekira)": {
+    "dnd_name": "Hellcat (Bezekira)",
+    "pf2e_name": "Hellcat",
+    "pf2e_id": "creature-4437",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4437",
+    "score": 0.9054
+  },
+  "Hellwasp Swarm": {
+    "dnd_name": "Hellwasp Swarm",
+    "pf2e_name": "Bloodseeker Swarm",
+    "pf2e_id": "creature-2695",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2695",
+    "score": 0.5657
+  },
+  "Hezrou": {
+    "dnd_name": "Hezrou",
+    "pf2e_name": "Hezrou",
+    "pf2e_id": "creature-601",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=601",
+    "score": 0.9288
+  },
+  "Hieracosphinx": {
+    "dnd_name": "Hieracosphinx",
+    "pf2e_name": "Hieracosphinx",
+    "pf2e_id": "creature-1317",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1317",
+    "score": 0.92
+  },
+  "Hill Giant Dire Wereboar": {
+    "dnd_name": "Hill Giant Dire Wereboar",
+    "pf2e_name": "Hill Giant",
+    "pf2e_id": "creature-220",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=220",
+    "score": 0.8824
+  },
+  "Hill Giant": {
+    "dnd_name": "Hill Giant",
+    "pf2e_name": "Hill Giant",
+    "pf2e_id": "creature-220",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=220",
+    "score": 0.9209
+  },
+  "Hippogriff": {
+    "dnd_name": "Hippogriff",
+    "pf2e_name": "Hippogriff",
+    "pf2e_id": "creature-3052",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3052",
+    "score": 0.9284
+  },
+  "Hobgoblin": {
+    "dnd_name": "Hobgoblin",
+    "pf2e_name": "Hobgoblin General",
+    "pf2e_id": "creature-3055",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3055",
+    "score": 0.8916
+  },
+  "Homunculus": {
+    "dnd_name": "Homunculus",
+    "pf2e_name": "Homunculus",
+    "pf2e_id": "creature-3056",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3056",
+    "score": 0.933
+  },
+  "Horned Devil (Cornugon)": {
+    "dnd_name": "Horned Devil (Cornugon)",
+    "pf2e_name": "Cornugon",
+    "pf2e_id": "creature-611",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=611",
+    "score": 0.877
+  },
+  "Horse": {
+    "dnd_name": "Horse",
+    "pf2e_name": "Riding Horse",
+    "pf2e_id": "creature-3058",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3058",
+    "score": 0.6868
+  },
+  "Horse, Heavy": {
+    "dnd_name": "Horse, Heavy",
+    "pf2e_name": "War Horse",
+    "pf2e_id": "creature-3060",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3060",
+    "score": 0.666
+  },
+  "Horse, Light": {
+    "dnd_name": "Horse, Light",
+    "pf2e_name": "War Horse",
+    "pf2e_id": "creature-3060",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3060",
+    "score": 0.6626
+  },
+  "Hound Archon Hero": {
+    "dnd_name": "Hound Archon Hero",
+    "pf2e_name": "Hound Archon",
+    "pf2e_id": "creature-551",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=551",
+    "score": 0.7064
+  },
+  "Hound Archon": {
+    "dnd_name": "Hound Archon",
+    "pf2e_name": "Hound Archon",
+    "pf2e_id": "creature-551",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=551",
+    "score": 0.9362
+  },
+  "Howler": {
+    "dnd_name": "Howler",
+    "pf2e_name": "Stelemora",
+    "pf2e_id": "creature-3829",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3829",
+    "score": 0.5189
+  },
+  "Hydra": {
+    "dnd_name": "Hydra",
+    "pf2e_name": "Hydra",
+    "pf2e_id": "creature-3064",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3064",
+    "score": 0.9437
+  },
+  "Hyena": {
+    "dnd_name": "Hyena",
+    "pf2e_name": "Hyena",
+    "pf2e_id": "creature-3065",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3065",
+    "score": 0.9352
+  },
+  "Ice Devil (Gelugon)": {
+    "dnd_name": "Ice Devil (Gelugon)",
+    "pf2e_name": "Gelugon",
+    "pf2e_id": "creature-113",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=113",
+    "score": 0.8711
+  },
+  "Ice Mephit": {
+    "dnd_name": "Ice Mephit",
+    "pf2e_name": "Ice Yai",
+    "pf2e_id": "creature-747",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=747",
+    "score": 0.5813
+  },
+  "Imp": {
+    "dnd_name": "Imp",
+    "pf2e_name": "Imp",
+    "pf2e_id": "creature-3067",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3067",
+    "score": 0.9253
+  },
+  "Invisible Stalker": {
+    "dnd_name": "Invisible Stalker",
+    "pf2e_name": "Invisible Stalker",
+    "pf2e_id": "creature-179",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=179",
+    "score": 0.9071
+  },
+  "Iron Golem": {
+    "dnd_name": "Iron Golem",
+    "pf2e_name": "Iron Golem",
+    "pf2e_id": "creature-242",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=242",
+    "score": 0.9292
+  },
+  "Janni": {
+    "dnd_name": "Janni",
+    "pf2e_name": "Bannik",
+    "pf2e_id": "creature-5026",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=5026",
+    "score": 0.545
+  },
+  "Kapoacinth": {
+    "dnd_name": "Kapoacinth",
+    "pf2e_name": "Kapoacinth",
+    "pf2e_id": "creature-2060",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2060",
+    "score": 0.705
+  },
+  "Kobold": {
+    "dnd_name": "Kobold",
+    "pf2e_name": "Kobold Tunnelrunner",
+    "pf2e_id": "creature-1032",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1032",
+    "score": 0.8998
+  },
+  "Kolyarut": {
+    "dnd_name": "Kolyarut",
+    "pf2e_name": "Kolyarut",
+    "pf2e_id": "creature-10",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=10",
+    "score": 0.7526
+  },
+  "Kraken": {
+    "dnd_name": "Kraken",
+    "pf2e_name": "Kraken",
+    "pf2e_id": "creature-3075",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3075",
+    "score": 0.9381
+  },
+  "Krenshar": {
+    "dnd_name": "Krenshar",
+    "pf2e_name": "Wereshark",
+    "pf2e_id": "creature-3324",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3324",
+    "score": 0.5404
+  },
+  "Lacedon": {
+    "dnd_name": "Lacedon",
+    "pf2e_name": "Lacedon",
+    "pf2e_id": "creature-1865",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1865",
+    "score": 0.6981
+  },
+  "Lamia": {
+    "dnd_name": "Lamia",
+    "pf2e_name": "Lamia",
+    "pf2e_id": "creature-3077",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3077",
+    "score": 0.922
+  },
+  "Lammasu": {
+    "dnd_name": "Lammasu",
+    "pf2e_name": "Lamia",
+    "pf2e_id": "creature-3077",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3077",
+    "score": 0.5605
+  },
+  "Lantern Archon": {
+    "dnd_name": "Lantern Archon",
+    "pf2e_name": "Lantern Archon",
+    "pf2e_id": "creature-30",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=30",
+    "score": 0.9308
+  },
+  "Lemure": {
+    "dnd_name": "Lemure",
+    "pf2e_name": "Lemure",
+    "pf2e_id": "creature-108",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=108",
+    "score": 0.934
+  },
+  "Leonal": {
+    "dnd_name": "Leonal",
+    "pf2e_name": "Llorona",
+    "pf2e_id": "creature-1879",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1879",
+    "score": 0.556
+  },
+  "Leopard": {
+    "dnd_name": "Leopard",
+    "pf2e_name": "Leopard",
+    "pf2e_id": "creature-2865",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2865",
+    "score": 0.9348
+  },
+  "Lich": {
+    "dnd_name": "Lich",
+    "pf2e_name": "Lich",
+    "pf2e_id": "creature-3082",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3082",
+    "score": 0.6956
+  },
+  "Lillend": {
+    "dnd_name": "Lillend",
+    "pf2e_name": "Lillend",
+    "pf2e_id": "creature-36",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=36",
+    "score": 0.9298
+  },
+  "Lion": {
+    "dnd_name": "Lion",
+    "pf2e_name": "Lion",
+    "pf2e_id": "creature-2866",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2866",
+    "score": 0.9244
+  },
+  "Lizard": {
+    "dnd_name": "Lizard",
+    "pf2e_name": "Shocker Lizard",
+    "pf2e_id": "creature-802",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=802",
+    "score": 0.8689
+  },
+  "Lizard, Monitor": {
+    "dnd_name": "Lizard, Monitor",
+    "pf2e_name": "Giant Monitor Lizard",
+    "pf2e_id": "creature-3088",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3088",
+    "score": 0.8662
+  },
+  "Lizardfolk": {
+    "dnd_name": "Lizardfolk",
+    "pf2e_name": "Lizardfolk Warrior",
+    "pf2e_id": "creature-2271",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2271",
+    "score": 0.9067
+  },
+  "Locathah": {
+    "dnd_name": "Locathah",
+    "pf2e_name": "Locathah Hunter",
+    "pf2e_id": "creature-1223",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1223",
+    "score": 0.9003
+  },
+  "Locust Swarm": {
+    "dnd_name": "Locust Swarm",
+    "pf2e_name": "Bloodseeker Swarm",
+    "pf2e_id": "creature-2695",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2695",
+    "score": 0.5819
+  },
+  "Lycanthrope": {
+    "dnd_name": "Lycanthrope",
+    "pf2e_name": "Xulgath Roughrider",
+    "pf2e_id": "creature-2114",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2114",
+    "score": 0.5332
+  },
+  "Magma Mephit": {
+    "dnd_name": "Magma Mephit",
+    "pf2e_name": "Waldgeist",
+    "pf2e_id": "creature-1913",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1913",
+    "score": 0.5337
+  },
+  "Magmin": {
+    "dnd_name": "Magmin",
+    "pf2e_name": "Metal Scamp",
+    "pf2e_id": "creature-2644",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2644",
+    "score": 0.5119
+  },
+  "Manta Ray": {
+    "dnd_name": "Manta Ray",
+    "pf2e_name": "Manta Ray",
+    "pf2e_id": "creature-786",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=786",
+    "score": 0.9301
+  },
+  "Manticore": {
+    "dnd_name": "Manticore",
+    "pf2e_name": "Manticore",
+    "pf2e_id": "creature-3093",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3093",
+    "score": 0.9281
+  },
+  "Marilith": {
+    "dnd_name": "Marilith",
+    "pf2e_name": "Marilith",
+    "pf2e_id": "creature-103",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=103",
+    "score": 0.9357
+  },
+  "Marut": {
+    "dnd_name": "Marut",
+    "pf2e_name": "Marut",
+    "pf2e_id": "creature-538",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=538",
+    "score": 0.7607
+  },
+  "Medusa": {
+    "dnd_name": "Medusa",
+    "pf2e_name": "Medusa",
+    "pf2e_id": "creature-3096",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3096",
+    "score": 0.925
+  },
+  "Megaraptor": {
+    "dnd_name": "Megaraptor",
+    "pf2e_name": "Megaloceros",
+    "pf2e_id": "creature-2202",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2202",
+    "score": 0.5439
+  },
+  "Mephit": {
+    "dnd_name": "Mephit",
+    "pf2e_name": "Earth Mephit",
+    "pf2e_id": "creature-193",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=193",
+    "score": 0.6824
+  },
+  "Merfolk": {
+    "dnd_name": "Merfolk",
+    "pf2e_name": "Merfolk Warrior",
+    "pf2e_id": "creature-3097",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3097",
+    "score": 0.9084
+  },
+  "Mimic": {
+    "dnd_name": "Mimic",
+    "pf2e_name": "Mimic",
+    "pf2e_id": "creature-4475",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4475",
+    "score": 0.8945
+  },
+  "Minotaur": {
+    "dnd_name": "Minotaur",
+    "pf2e_name": "Minotaur",
+    "pf2e_id": "creature-301",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=301",
+    "score": 0.9367
+  },
+  "Mohrg": {
+    "dnd_name": "Mohrg",
+    "pf2e_name": "Mohrg",
+    "pf2e_id": "creature-729",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=729",
+    "score": 0.9347
+  },
+  "Monkey": {
+    "dnd_name": "Monkey",
+    "pf2e_name": "Monkey",
+    "pf2e_id": "creature-1231",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1231",
+    "score": 0.9109
+  },
+  "Monstrous Centipede": {
+    "dnd_name": "Monstrous Centipede",
+    "pf2e_name": "Giant Centipede",
+    "pf2e_id": "creature-2875",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2875",
+    "score": 0.6084
+  },
+  "Monstrous Scorpion": {
+    "dnd_name": "Monstrous Scorpion",
+    "pf2e_name": "Cave Scorpion",
+    "pf2e_id": "creature-795",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=795",
+    "score": 0.6138
+  },
+  "Monstrous Spider": {
+    "dnd_name": "Monstrous Spider",
+    "pf2e_name": "Dream Spider",
+    "pf2e_id": "creature-4981",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4981",
+    "score": 0.6392
+  },
+  "Mountain Dwarf": {
+    "dnd_name": "Mountain Dwarf",
+    "pf2e_name": "Mountain Oni",
+    "pf2e_id": "creature-3121",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3121",
+    "score": 0.4288
+  },
+  "Mule": {
+    "dnd_name": "Mule",
+    "pf2e_name": "Amelekana",
+    "pf2e_id": "creature-4214",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4214",
+    "score": 0.5269
+  },
+  "Mummy": {
+    "dnd_name": "Mummy",
+    "pf2e_name": "Ice Mummy",
+    "pf2e_id": "creature-1885",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1885",
+    "score": 0.9086
+  },
+  "Mummy Lord": {
+    "dnd_name": "Mummy Lord",
+    "pf2e_name": "Decrepit Mummy",
+    "pf2e_id": "creature-1884",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1884",
+    "score": 0.6672
+  },
+  "Naga": {
+    "dnd_name": "Naga",
+    "pf2e_name": "Lunar Naga",
+    "pf2e_id": "creature-736",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=736",
+    "score": 0.6742
+  },
+  "Nalfeshnee": {
+    "dnd_name": "Nalfeshnee",
+    "pf2e_name": "Nalfeshnee",
+    "pf2e_id": "creature-602",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=602",
+    "score": 0.9274
+  },
+  "Nessian Warhound": {
+    "dnd_name": "Nessian Warhound",
+    "pf2e_name": "Nessian Warhound",
+    "pf2e_id": "creature-260",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=260",
+    "score": 0.9421
+  },
+  "Night Hag": {
+    "dnd_name": "Night Hag",
+    "pf2e_name": "Night Hag",
+    "pf2e_id": "creature-257",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=257",
+    "score": 0.9395
+  },
+  "Nightcrawler": {
+    "dnd_name": "Nightcrawler",
+    "pf2e_name": "Nightmarchers",
+    "pf2e_id": "creature-1248",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1248",
+    "score": 0.5497
+  },
+  "Nightmare": {
+    "dnd_name": "Nightmare",
+    "pf2e_name": "Nightmare",
+    "pf2e_id": "creature-3105",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3105",
+    "score": 0.9269
+  },
+  "Nightwalker": {
+    "dnd_name": "Nightwalker",
+    "pf2e_name": "Nightmarchers",
+    "pf2e_id": "creature-1248",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1248",
+    "score": 0.5377
+  },
+  "Nightwing": {
+    "dnd_name": "Nightwing",
+    "pf2e_name": "Ancient Skaveling",
+    "pf2e_id": "creature-2151",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2151",
+    "score": 0.5049
+  },
+  "Nixie": {
+    "dnd_name": "Nixie",
+    "pf2e_name": "Nixie",
+    "pf2e_id": "creature-4489",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4489",
+    "score": 0.9347
+  },
+  "Nymph": {
+    "dnd_name": "Nymph",
+    "pf2e_name": "Giant Dragonfly Nymph",
+    "pf2e_id": "creature-4371",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4371",
+    "score": 0.6429
+  },
+  "Ochre Jelly": {
+    "dnd_name": "Ochre Jelly",
+    "pf2e_name": "Ochre Jelly",
+    "pf2e_id": "creature-322",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=322",
+    "score": 0.9419
+  },
+  "Octopus": {
+    "dnd_name": "Octopus",
+    "pf2e_name": "Reef Octopus",
+    "pf2e_id": "creature-745",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=745",
+    "score": 0.9088
+  },
+  "Octopus, Giant": {
+    "dnd_name": "Octopus, Giant",
+    "pf2e_name": "Giant Octopus",
+    "pf2e_id": "creature-3115",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3115",
+    "score": 0.9079
+  },
+  "Ogre": {
+    "dnd_name": "Ogre",
+    "pf2e_name": "Ogre Warrior",
+    "pf2e_id": "creature-3118",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3118",
+    "score": 0.8967
+  },
+  "Ogre Barbarian": {
+    "dnd_name": "Ogre Barbarian",
+    "pf2e_name": "Ogre Hurler",
+    "pf2e_id": "creature-1031",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1031",
+    "score": 0.6655
+  },
+  "Ogre Mage": {
+    "dnd_name": "Ogre Mage",
+    "pf2e_name": "Ogre Bully",
+    "pf2e_id": "creature-3702",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3702",
+    "score": 0.6668
+  },
+  "Ooze": {
+    "dnd_name": "Ooze",
+    "pf2e_name": "Tar Ooze",
+    "pf2e_id": "creature-1815",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1815",
+    "score": 0.8919
+  },
+  "Ooze Mephit": {
+    "dnd_name": "Ooze Mephit",
+    "pf2e_name": "Ostovite",
+    "pf2e_id": "creature-4502",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4502",
+    "score": 0.5219
+  },
+  "Orc": {
+    "dnd_name": "Orc",
+    "pf2e_name": "Orc Warrior",
+    "pf2e_id": "creature-325",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=325",
+    "score": 0.8945
+  },
+  "Orca": {
+    "dnd_name": "Orca",
+    "pf2e_name": "Orca",
+    "pf2e_id": "creature-2927",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2927",
+    "score": 0.9193
+  },
+  "Otyugh": {
+    "dnd_name": "Otyugh",
+    "pf2e_name": "Otyugh",
+    "pf2e_id": "creature-327",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=327",
+    "score": 0.9285
+  },
+  "Owl": {
+    "dnd_name": "Owl",
+    "pf2e_name": "Stone-Breasted Owl",
+    "pf2e_id": "creature-4238",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4238",
+    "score": 0.8365
+  },
+  "Owl, Giant": {
+    "dnd_name": "Owl, Giant",
+    "pf2e_name": "Giant Bat",
+    "pf2e_id": "creature-2849",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2849",
+    "score": 0.6584
+  },
+  "Owlbear": {
+    "dnd_name": "Owlbear",
+    "pf2e_name": "Owlbear",
+    "pf2e_id": "creature-328",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=328",
+    "score": 0.9226
+  },
+  "Pegasus": {
+    "dnd_name": "Pegasus",
+    "pf2e_name": "Pegasus",
+    "pf2e_id": "creature-3134",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3134",
+    "score": 0.9413
+  },
+  "Phantom Fungus": {
+    "dnd_name": "Phantom Fungus",
+    "pf2e_name": "Pine Pangolin",
+    "pf2e_id": "creature-2676",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2676",
+    "score": 0.5135
+  },
+  "Phase Spider": {
+    "dnd_name": "Phase Spider",
+    "pf2e_name": "Ether Spider",
+    "pf2e_id": "creature-4398",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4398",
+    "score": 0.6698
+  },
+  "Phasm": {
+    "dnd_name": "Phasm",
+    "pf2e_name": "Umasi",
+    "pf2e_id": "creature-1354",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1354",
+    "score": 0.52
+  },
+  "Pit Fiend": {
+    "dnd_name": "Pit Fiend",
+    "pf2e_name": "Pit Fiend",
+    "pf2e_id": "creature-114",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=114",
+    "score": 0.9267
+  },
+  "Pixie": {
+    "dnd_name": "Pixie",
+    "pf2e_name": "Pixie",
+    "pf2e_id": "creature-3212",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3212",
+    "score": 0.9299
+  },
+  "Pony": {
+    "dnd_name": "Pony",
+    "pf2e_name": "War Pony",
+    "pf2e_id": "creature-3059",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3059",
+    "score": 0.9068
+  },
+  "Pony, War": {
+    "dnd_name": "Pony, War",
+    "pf2e_name": "War Pony",
+    "pf2e_id": "creature-3059",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3059",
+    "score": 0.9158
+  },
+  "Porpoise": {
+    "dnd_name": "Porpoise",
+    "pf2e_name": "Ore Louse",
+    "pf2e_id": "creature-2665",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2665",
+    "score": 0.5489
+  },
+  "Pseudodragon": {
+    "dnd_name": "Pseudodragon",
+    "pf2e_name": "Pearl Dragonet",
+    "pf2e_id": "creature-4135",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4135",
+    "score": 0.5525
+  },
+  "Purple Worm": {
+    "dnd_name": "Purple Worm",
+    "pf2e_name": "Purple Worm",
+    "pf2e_id": "creature-73",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=73",
+    "score": 0.9276
+  },
+  "Pyrohydra": {
+    "dnd_name": "Pyrohydra",
+    "pf2e_name": "Phytohydra",
+    "pf2e_id": "creature-3734",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3734",
+    "score": 0.3769
+  },
+  "Quasit": {
+    "dnd_name": "Quasit",
+    "pf2e_name": "Quasit",
+    "pf2e_id": "creature-97",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=97",
+    "score": 0.9359
+  },
+  "Queen": {
+    "dnd_name": "Queen",
+    "pf2e_name": "Formian Queen",
+    "pf2e_id": "creature-1672",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1672",
+    "score": 0.68
+  },
+  "Rakshasa": {
+    "dnd_name": "Rakshasa",
+    "pf2e_name": "Raja Rakshasa",
+    "pf2e_id": "creature-345",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=345",
+    "score": 0.9055
+  },
+  "Rast": {
+    "dnd_name": "Rast",
+    "pf2e_name": "Akashti",
+    "pf2e_id": "creature-4633",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4633",
+    "score": 0.5431
+  },
+  "Rat": {
+    "dnd_name": "Rat",
+    "pf2e_name": "Giant Rat",
+    "pf2e_id": "creature-3162",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3162",
+    "score": 0.8638
+  },
+  "Rat Swarm": {
+    "dnd_name": "Rat Swarm",
+    "pf2e_name": "Rat Swarm",
+    "pf2e_id": "creature-3163",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3163",
+    "score": 0.8442
+  },
+  "Raven": {
+    "dnd_name": "Raven",
+    "pf2e_name": "Raven",
+    "pf2e_id": "creature-781",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=781",
+    "score": 0.9046
+  },
+  "Ravid": {
+    "dnd_name": "Ravid",
+    "pf2e_name": "Zridi",
+    "pf2e_id": "creature-2542",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2542",
+    "score": 0.5508
+  },
+  "Razor Boar": {
+    "dnd_name": "Razor Boar",
+    "pf2e_name": "Blood Boar",
+    "pf2e_id": "creature-454",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=454",
+    "score": 0.6301
+  },
+  "Red Dragon": {
+    "dnd_name": "Red Dragon",
+    "pf2e_name": "Ancient Red Dragon",
+    "pf2e_id": "creature-138",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=138",
+    "score": 0.7399
+  },
+  "Remorhaz": {
+    "dnd_name": "Remorhaz",
+    "pf2e_name": "Remorhaz",
+    "pf2e_id": "creature-351",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=351",
+    "score": 0.9327
+  },
+  "Retriever": {
+    "dnd_name": "Retriever",
+    "pf2e_name": "Grand Defender",
+    "pf2e_id": "creature-2599",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2599",
+    "score": 0.525
+  },
+  "Rhinoceros": {
+    "dnd_name": "Rhinoceros",
+    "pf2e_name": "Rhinoceros",
+    "pf2e_id": "creature-3168",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3168",
+    "score": 0.9247
+  },
+  "Roc": {
+    "dnd_name": "Roc",
+    "pf2e_name": "Roc",
+    "pf2e_id": "creature-3170",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3170",
+    "score": 0.9267
+  },
+  "Roper": {
+    "dnd_name": "Roper",
+    "pf2e_name": "Roper",
+    "pf2e_id": "creature-353",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=353",
+    "score": 0.7524
+  },
+  "Rust Monster": {
+    "dnd_name": "Rust Monster",
+    "pf2e_name": "Rust Monster",
+    "pf2e_id": "creature-354",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=354",
+    "score": 0.9254
+  },
+  "Sahuagin": {
+    "dnd_name": "Sahuagin",
+    "pf2e_name": "Sea Hag",
+    "pf2e_id": "creature-3040",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3040",
+    "score": 0.5634
+  },
+  "Salamander": {
+    "dnd_name": "Salamander",
+    "pf2e_name": "Gathlain Wanderer",
+    "pf2e_id": "creature-5014",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=5014",
+    "score": 0.547
+  },
+  "Salt Mephit": {
+    "dnd_name": "Salt Mephit",
+    "pf2e_name": "Gahlepod",
+    "pf2e_id": "creature-527",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=527",
+    "score": 0.5229
+  },
+  "Satyr": {
+    "dnd_name": "Satyr",
+    "pf2e_name": "Satyr",
+    "pf2e_id": "creature-3173",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3173",
+    "score": 0.9318
+  },
+  "Scorpionfolk": {
+    "dnd_name": "Scorpionfolk",
+    "pf2e_name": "Gorgon",
+    "pf2e_id": "creature-686",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=686",
+    "score": 0.5263
+  },
+  "Sea Cat": {
+    "dnd_name": "Sea Cat",
+    "pf2e_name": "Sea Drake",
+    "pf2e_id": "creature-641",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=641",
+    "score": 0.6576
+  },
+  "Sea Hag": {
+    "dnd_name": "Sea Hag",
+    "pf2e_name": "Sea Hag",
+    "pf2e_id": "creature-3040",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3040",
+    "score": 0.9272
+  },
+  "Shadow": {
+    "dnd_name": "Shadow",
+    "pf2e_name": "Shadow",
+    "pf2e_id": "creature-3186",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3186",
+    "score": 0.929
+  },
+  "Shadow Mastiff": {
+    "dnd_name": "Shadow Mastiff",
+    "pf2e_name": "Shadow Collector",
+    "pf2e_id": "creature-5055",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=5055",
+    "score": 0.6332
+  },
+  "Shambling Mound": {
+    "dnd_name": "Shambling Mound",
+    "pf2e_name": "Shambler",
+    "pf2e_id": "creature-364",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=364",
+    "score": 0.5622
+  },
+  "Shark": {
+    "dnd_name": "Shark",
+    "pf2e_name": "Jigsaw Shark",
+    "pf2e_id": "creature-4987",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4987",
+    "score": 0.8986
+  },
+  "Shield Guardian": {
+    "dnd_name": "Shield Guardian",
+    "pf2e_name": "Guardian Aluum",
+    "pf2e_id": "creature-2576",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2576",
+    "score": 0.6571
+  },
+  "Shocker Lizard": {
+    "dnd_name": "Shocker Lizard",
+    "pf2e_name": "Shocker Lizard",
+    "pf2e_id": "creature-802",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=802",
+    "score": 0.9387
+  },
+  "Shrieker": {
+    "dnd_name": "Shrieker",
+    "pf2e_name": "Charau-Ka Shrieker Crew",
+    "pf2e_id": "creature-3906",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3906",
+    "score": 0.5787
+  },
+  "Silver Dragon": {
+    "dnd_name": "Silver Dragon",
+    "pf2e_name": "Young Silver Dragon",
+    "pf2e_id": "creature-154",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=154",
+    "score": 0.7461
+  },
+  "Skeleton": {
+    "dnd_name": "Skeleton",
+    "pf2e_name": "Wolf Skeleton",
+    "pf2e_id": "creature-4546",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4546",
+    "score": 0.8946
+  },
+  "Skum": {
+    "dnd_name": "Skum",
+    "pf2e_name": "Skum",
+    "pf2e_id": "creature-3",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3",
+    "score": 0.7287
+  },
+  "Snake": {
+    "dnd_name": "Snake",
+    "pf2e_name": "Sea Snake",
+    "pf2e_id": "creature-4553",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4553",
+    "score": 0.8756
+  },
+  "Spectre": {
+    "dnd_name": "Spectre",
+    "pf2e_name": "Specter",
+    "pf2e_id": "creature-812",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=812",
+    "score": 0.5987
+  },
+  "Sphinx": {
+    "dnd_name": "Sphinx",
+    "pf2e_name": "Sphinx",
+    "pf2e_id": "creature-3205",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3205",
+    "score": 0.7032
+  },
+  "Spider Eater": {
+    "dnd_name": "Spider Eater",
+    "pf2e_name": "Chew Spider",
+    "pf2e_id": "creature-2227",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2227",
+    "score": 0.6586
+  },
+  "Spider Swarm": {
+    "dnd_name": "Spider Swarm",
+    "pf2e_name": "Dream Spider",
+    "pf2e_id": "creature-4981",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4981",
+    "score": 0.6049
+  },
+  "Spirit Naga": {
+    "dnd_name": "Spirit Naga",
+    "pf2e_name": "Spirit Naga",
+    "pf2e_id": "creature-737",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=737",
+    "score": 0.9225
+  },
+  "Sprite": {
+    "dnd_name": "Sprite",
+    "pf2e_name": "Sprite",
+    "pf2e_id": "creature-3210",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3210",
+    "score": 0.7002
+  },
+  "Squid": {
+    "dnd_name": "Squid",
+    "pf2e_name": "Vampire Squid",
+    "pf2e_id": "creature-819",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=819",
+    "score": 0.8733
+  },
+  "Squid, Giant": {
+    "dnd_name": "Squid, Giant",
+    "pf2e_name": "Giant Squid",
+    "pf2e_id": "creature-820",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=820",
+    "score": 0.9287
+  },
+  "Steam Mephit": {
+    "dnd_name": "Steam Mephit",
+    "pf2e_name": "Ostovite",
+    "pf2e_id": "creature-4502",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4502",
+    "score": 0.5184
+  },
+  "Stirge": {
+    "dnd_name": "Stirge",
+    "pf2e_name": "Tidepool Dragonet",
+    "pf2e_id": "creature-4136",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4136",
+    "score": 0.5228
+  },
+  "Stone Giant Elders": {
+    "dnd_name": "Stone Giant Elders",
+    "pf2e_name": "Stone Giant",
+    "pf2e_id": "creature-3012",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3012",
+    "score": 0.6962
+  },
+  "Stone Giant": {
+    "dnd_name": "Stone Giant",
+    "pf2e_name": "Stone Giant",
+    "pf2e_id": "creature-3012",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3012",
+    "score": 0.9209
+  },
+  "Stone Golem": {
+    "dnd_name": "Stone Golem",
+    "pf2e_name": "Stone Golem",
+    "pf2e_id": "creature-241",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=241",
+    "score": 0.9253
+  },
+  "Storm Giant": {
+    "dnd_name": "Storm Giant",
+    "pf2e_name": "Storm Giant",
+    "pf2e_id": "creature-225",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=225",
+    "score": 0.9262
+  },
+  "Succubus": {
+    "dnd_name": "Succubus",
+    "pf2e_name": "Succubus",
+    "pf2e_id": "creature-2897",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2897",
+    "score": 0.9334
+  },
+  "Svirfneblin": {
+    "dnd_name": "Svirfneblin",
+    "pf2e_name": "Asmerelli",
+    "pf2e_id": "creature-3340",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3340",
+    "score": 0.5336
+  },
+  "Swarm": {
+    "dnd_name": "Swarm",
+    "pf2e_name": "Amoeba Swarm",
+    "pf2e_id": "creature-4495",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4495",
+    "score": 0.6723
+  },
+  "Tallfellow Halfling": {
+    "dnd_name": "Tallfellow Halfling",
+    "pf2e_name": "Halfling Troublemaker",
+    "pf2e_id": "creature-3045",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3045",
+    "score": 0.4321
+  },
+  "Tarrasque": {
+    "dnd_name": "Tarrasque",
+    "pf2e_name": "Tarrasque",
+    "pf2e_id": "creature-490",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=490",
+    "score": 0.904
+  },
+  "Taskmaster": {
+    "dnd_name": "Taskmaster",
+    "pf2e_name": "Duergar Taskmaster",
+    "pf2e_id": "creature-170",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=170",
+    "score": 0.6977
+  },
+  "Tendriculos": {
+    "dnd_name": "Tendriculos",
+    "pf2e_name": "Tendriculos",
+    "pf2e_id": "creature-823",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=823",
+    "score": 0.926
+  },
+  "Thoqqua": {
+    "dnd_name": "Thoqqua",
+    "pf2e_name": "Thoqqua",
+    "pf2e_id": "creature-2185",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2185",
+    "score": 0.9227
+  },
+  "Tiefling": {
+    "dnd_name": "Tiefling",
+    "pf2e_name": "Tiefling Adept",
+    "pf2e_id": "creature-331",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=331",
+    "score": 0.7142
+  },
+  "Tiger": {
+    "dnd_name": "Tiger",
+    "pf2e_name": "Tiger",
+    "pf2e_id": "creature-2867",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2867",
+    "score": 0.924
+  },
+  "Titan": {
+    "dnd_name": "Titan",
+    "pf2e_name": "Thanatotic Titan",
+    "pf2e_id": "creature-4582",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4582",
+    "score": 0.6864
+  },
+  "Toad": {
+    "dnd_name": "Toad",
+    "pf2e_name": "Stonefish",
+    "pf2e_id": "creature-3274",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3274",
+    "score": 0.4768
+  },
+  "Tojanida": {
+    "dnd_name": "Tojanida",
+    "pf2e_name": "Oceanid",
+    "pf2e_id": "creature-5040",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=5040",
+    "score": 0.5377
+  },
+  "Treant": {
+    "dnd_name": "Treant",
+    "pf2e_name": "Arboreal Regent",
+    "pf2e_id": "creature-2831",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2831",
+    "score": 0.5427
+  },
+  "Triceratops": {
+    "dnd_name": "Triceratops",
+    "pf2e_name": "Triceratops",
+    "pf2e_id": "creature-2921",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2921",
+    "score": 0.9332
+  },
+  "Triton": {
+    "dnd_name": "Triton",
+    "pf2e_name": "Triton",
+    "pf2e_id": "creature-830",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=830",
+    "score": 0.744
+  },
+  "Troglodyte": {
+    "dnd_name": "Troglodyte",
+    "pf2e_name": "Stormblood Tiger",
+    "pf2e_id": "creature-3760",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3760",
+    "score": 0.5416
+  },
+  "Troll": {
+    "dnd_name": "Troll",
+    "pf2e_name": "Troll",
+    "pf2e_id": "creature-395",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=395",
+    "score": 0.9231
+  },
+  "Troll Hunter": {
+    "dnd_name": "Troll Hunter",
+    "pf2e_name": "Troll",
+    "pf2e_id": "creature-395",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=395",
+    "score": 0.8968
+  },
+  "Trumpet Archon": {
+    "dnd_name": "Trumpet Archon",
+    "pf2e_name": "Trumpet Archon",
+    "pf2e_id": "creature-552",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=552",
+    "score": 0.9294
+  },
+  "Tyrannosaurus": {
+    "dnd_name": "Tyrannosaurus",
+    "pf2e_name": "Tyrannosaurus",
+    "pf2e_id": "creature-2923",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2923",
+    "score": 0.9046
+  },
+  "Unicorn": {
+    "dnd_name": "Unicorn",
+    "pf2e_name": "Unicorn",
+    "pf2e_id": "creature-3223",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3223",
+    "score": 0.9284
+  },
+  "Vampire": {
+    "dnd_name": "Vampire",
+    "pf2e_name": "Vampire Servitor",
+    "pf2e_id": "creature-3224",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3224",
+    "score": 0.6649
+  },
+  "Vampire Spawn": {
+    "dnd_name": "Vampire Spawn",
+    "pf2e_name": "Vampire Spawn",
+    "pf2e_id": "creature-399",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=399",
+    "score": 0.9322
+  },
+  "Vargouille": {
+    "dnd_name": "Vargouille",
+    "pf2e_name": "Vargouille",
+    "pf2e_id": "creature-2477",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2477",
+    "score": 0.9474
+  },
+  "Violet Fungus": {
+    "dnd_name": "Violet Fungus",
+    "pf2e_name": "Violet Fungus",
+    "pf2e_id": "creature-853",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=853",
+    "score": 0.7496
+  },
+  "Viper Snake": {
+    "dnd_name": "Viper Snake",
+    "pf2e_name": "Viper",
+    "pf2e_id": "creature-3200",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3200",
+    "score": 0.8898
+  },
+  "Vrock": {
+    "dnd_name": "Vrock",
+    "pf2e_name": "Vrock",
+    "pf2e_id": "creature-100",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=100",
+    "score": 0.9398
+  },
+  "Warhorse, Heavy": {
+    "dnd_name": "Warhorse, Heavy",
+    "pf2e_name": "War Horse",
+    "pf2e_id": "creature-3060",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3060",
+    "score": 0.5613
+  },
+  "Warhorse, Light": {
+    "dnd_name": "Warhorse, Light",
+    "pf2e_name": "War Horse",
+    "pf2e_id": "creature-3060",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3060",
+    "score": 0.5622
+  },
+  "Warrior": {
+    "dnd_name": "Warrior",
+    "pf2e_name": "Biloko Warrior",
+    "pf2e_id": "creature-1427",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1427",
+    "score": 0.8615
+  },
+  "Water Elemental": {
+    "dnd_name": "Water Elemental",
+    "pf2e_name": "Water Mephit",
+    "pf2e_id": "creature-195",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=195",
+    "score": 0.6582
+  },
+  "Water Mephit": {
+    "dnd_name": "Water Mephit",
+    "pf2e_name": "Lantern Archon",
+    "pf2e_id": "creature-30",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=30",
+    "score": 0.5283
+  },
+  "Water Naga": {
+    "dnd_name": "Water Naga",
+    "pf2e_name": "Dark Naga",
+    "pf2e_id": "creature-306",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=306",
+    "score": 0.6656
+  },
+  "Weasel": {
+    "dnd_name": "Weasel",
+    "pf2e_name": "Weasel",
+    "pf2e_id": "creature-1364",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1364",
+    "score": 0.914
+  },
+  "Werebear": {
+    "dnd_name": "Werebear",
+    "pf2e_name": "Werebear",
+    "pf2e_id": "creature-3237",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3237",
+    "score": 0.9094
+  },
+  "Wereboar": {
+    "dnd_name": "Wereboar",
+    "pf2e_name": "Wereboar",
+    "pf2e_id": "creature-857",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=857",
+    "score": 0.9368
+  },
+  "Wererat": {
+    "dnd_name": "Wererat",
+    "pf2e_name": "Wererat",
+    "pf2e_id": "creature-3235",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3235",
+    "score": 0.9343
+  },
+  "Weretiger": {
+    "dnd_name": "Weretiger",
+    "pf2e_name": "Weretiger",
+    "pf2e_id": "creature-3238",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3238",
+    "score": 0.9366
+  },
+  "Werewolf Lord": {
+    "dnd_name": "Werewolf Lord",
+    "pf2e_name": "Tiger Lord",
+    "pf2e_id": "creature-2317",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2317",
+    "score": 0.6326
+  },
+  "Werewolf": {
+    "dnd_name": "Werewolf",
+    "pf2e_name": "Werewolf",
+    "pf2e_id": "creature-3236",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3236",
+    "score": 0.9349
+  },
+  "Whale": {
+    "dnd_name": "Whale",
+    "pf2e_name": "Clockwork Whale",
+    "pf2e_id": "creature-4913",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=4913",
+    "score": 0.6733
+  },
+  "White Dragon": {
+    "dnd_name": "White Dragon",
+    "pf2e_name": "Adult White Dragon",
+    "pf2e_id": "creature-140",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=140",
+    "score": 0.7498
+  },
+  "Wight": {
+    "dnd_name": "Wight",
+    "pf2e_name": "Wight",
+    "pf2e_id": "creature-3239",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3239",
+    "score": 0.9289
+  },
+  "Wild Elf": {
+    "dnd_name": "Wild Elf",
+    "pf2e_name": "Wild Hunt Scout",
+    "pf2e_id": "creature-5081",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=5081",
+    "score": 0.4127
+  },
+  "Will-O’-Wisp": {
+    "dnd_name": "Will-O’-Wisp",
+    "pf2e_name": "Will-O'-Wisp",
+    "pf2e_id": "creature-3240",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3240",
+    "score": 0.9295
+  },
+  "Winter Wolf": {
+    "dnd_name": "Winter Wolf",
+    "pf2e_name": "Winter Wolf",
+    "pf2e_id": "creature-403",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=403",
+    "score": 0.937
+  },
+  "Wolf": {
+    "dnd_name": "Wolf",
+    "pf2e_name": "Wolf",
+    "pf2e_id": "creature-3241",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3241",
+    "score": 0.9184
+  },
+  "Wolverine": {
+    "dnd_name": "Wolverine",
+    "pf2e_name": "Wolverine",
+    "pf2e_id": "creature-862",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=862",
+    "score": 0.9265
+  },
+  "Wood Elf": {
+    "dnd_name": "Wood Elf",
+    "pf2e_name": "Wood Scamp",
+    "pf2e_id": "creature-2670",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2670",
+    "score": 0.4289
+  },
+  "Worg": {
+    "dnd_name": "Worg",
+    "pf2e_name": "Warg",
+    "pf2e_id": "creature-3230",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3230",
+    "score": 0.5773
+  },
+  "Worker": {
+    "dnd_name": "Worker",
+    "pf2e_name": "Formian Worker",
+    "pf2e_id": "creature-1670",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=1670",
+    "score": 0.7156
+  },
+  "Wraith": {
+    "dnd_name": "Wraith",
+    "pf2e_name": "Wraith",
+    "pf2e_id": "creature-3243",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3243",
+    "score": 0.9241
+  },
+  "Wyvern": {
+    "dnd_name": "Wyvern",
+    "pf2e_name": "Wyvern",
+    "pf2e_id": "creature-2961",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2961",
+    "score": 0.9257
+  },
+  "Xill": {
+    "dnd_name": "Xill",
+    "pf2e_name": "Xill",
+    "pf2e_id": "creature-866",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=866",
+    "score": 0.7437
+  },
+  "Xorn": {
+    "dnd_name": "Xorn",
+    "pf2e_name": "Rin",
+    "pf2e_id": "creature-2786",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2786",
+    "score": 0.5438
+  },
+  "Yeth Hound": {
+    "dnd_name": "Yeth Hound",
+    "pf2e_name": "Yeth Hound",
+    "pf2e_id": "creature-870",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=870",
+    "score": 0.9345
+  },
+  "Yrthak": {
+    "dnd_name": "Yrthak",
+    "pf2e_name": "Drthak",
+    "pf2e_id": "creature-3268",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=3268",
+    "score": 0.5669
+  },
+  "Zelekhut": {
+    "dnd_name": "Zelekhut",
+    "pf2e_name": "Zelekhut",
+    "pf2e_id": "creature-537",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=537",
+    "score": 0.7557
+  },
+  "Zombie": {
+    "dnd_name": "Zombie",
+    "pf2e_name": "Zombie Hound",
+    "pf2e_id": "creature-2041",
+    "pf2e_url": "https://2e.aonprd.com/Monsters.aspx?ID=2041",
+    "score": 0.8885
+  }
+}

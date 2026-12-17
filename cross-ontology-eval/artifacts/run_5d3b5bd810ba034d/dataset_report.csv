@@ -1,0 +1,443 @@
+pair_id,dnd_name,reference_id,reference_name,node_f1,relationship_f1,attribute_exact_match_rate,attribute_agreement_rate,attribute_unresolved_rate,structural_f1,weighted_semantic_agreement,diagnostic_categories
+00bdcb4f93dd6416,"Squid, Giant",creature-820,Giant Squid,1.0,1.0,0.977199,1.0,0.022801,1.0,1.0,parsing_or_extraction_limit
+012726c4093a9425,Barghest,creature-43,Greater Barghest,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+013be598c0229ba3,Queen,creature-1672,Formian Queen,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+01495f16753852a6,Wolf,creature-3241,Wolf,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+0274ff032ceb1db8,Aboleth Mage,creature-2,Alghollthu Master,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+03afa229f95a3f4c,"Weretiger, Human Form",creature-3238,Weretiger,1.0,1.0,0.980282,1.0,0.019718,1.0,1.0,parsing_or_extraction_limit
+03b90b1b03b40449,"Duergar, 1st-Level Warrior",creature-2857,Boggard Warrior,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+041243373dbed693,Celestial Owl,creature-4238,Stone-Breasted Owl,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+04cc9c68f45075fa,Frost Worm,creature-677,Frost Worm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+0540e20439119bc9,Average Xorn,creature-2892,Venedaemon,1.0,1.0,0.980226,1.0,0.019774,1.0,1.0,parsing_or_extraction_limit
+0559f8a4b0a17402,Celestial Charger,creature-4112,Adult Barrage Dragon,1.0,1.0,0.969957,1.0,0.030043,1.0,1.0,parsing_or_extraction_limit
+05c5d7fe68462932,Ethereal Filcher,creature-4225,Elder Thing Researcher,1.0,1.0,0.978261,1.0,0.021739,1.0,1.0,parsing_or_extraction_limit
+061bc4a2c6c1869b,"Shark, Medium",creature-4987,Jigsaw Shark,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+06bd08495bec2a3f,"Mummy Lord, 10th-Level Cleric",creature-2420,Drowned Mummy,1.0,1.0,0.972441,1.0,0.027559,1.0,1.0,parsing_or_extraction_limit
+0758c28ddb14157e,Gorgon,creature-686,Gorgon,1.0,1.0,0.977273,1.0,0.022727,1.0,1.0,parsing_or_extraction_limit
+076ed9a0573dd108,Ice Devil (Gelugon),creature-113,Gelugon,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+0803e57204b7fdf3,Couatl,creature-2907,Coarti,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+082be42b59cd16d7,Gray Elf,creature-2704,Gray Worm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+088b111677c05d9e,"Air Elemental, Small",creature-2985,Air Scamp,1.0,1.0,0.970588,1.0,0.029412,1.0,1.0,parsing_or_extraction_limit
+08d013440416e8d3,Delver,creature-5131,Vemerak,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+0934ec284a6aebbf,Dog,creature-2924,Guard Dog,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+0988db1d27b7f72e,Bison,creature-4283,Bison,1.0,1.0,0.97318,1.0,0.02682,1.0,1.0,parsing_or_extraction_limit
+0a5a4d3953b64bc4,Tarrasque,creature-490,Tarrasque,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+0aed36996a3e7328,Shambling Mound,creature-364,Shambler,1.0,1.0,0.967742,1.0,0.032258,1.0,1.0,parsing_or_extraction_limit
+0c10aaa56f14c82b,Horned Devil (Cornugon),creature-611,Cornugon,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+0da988497d93b13b,Celestial Monkey,creature-1231,Monkey,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+0dab9b38ebb6631f,"Hound Archon Hero, 11th-Level Paladin",creature-553,Star Archon,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+0e9fdf9c6e70993e,Cloaker,creature-82,Cloaker,1.0,1.0,0.979532,1.0,0.020468,1.0,1.0,parsing_or_extraction_limit
+0ea0bbf550546207,Behir,creature-569,Behir,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+0ea6307495fd0528,"Water Elemental, Huge",creature-1009,"Elemental Vessel, Water",1.0,1.0,0.979228,1.0,0.020772,1.0,1.0,parsing_or_extraction_limit
+0ee9f988ec8b50bf,"Monstrous Spider, Tiny",creature-4981,Dream Spider,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+0fa1d09752666702,"Fire Elemental, Elder",creature-2344,Elder Elemental Tsunami,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+113aa55ce4348761,"Warhorse, Light",creature-3060,War Horse,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+114e8ea1964c0ff3,Steam Mephit,creature-4502,Ostovite,1.0,1.0,0.969432,1.0,0.030568,1.0,1.0,parsing_or_extraction_limit
+116a33c5dcb9b393,Troglodyte,creature-3760,Stormblood Tiger,1.0,1.0,0.980337,1.0,0.019663,1.0,1.0,parsing_or_extraction_limit
+1199dd548bc94c28,"Air Elemental, Large",creature-2976,Elemental Hurricane,1.0,1.0,0.97971,1.0,0.02029,1.0,1.0,parsing_or_extraction_limit
+128c8aa0006c6838,Shadow,creature-3186,Shadow,1.0,1.0,0.951724,1.0,0.048276,1.0,1.0,parsing_or_extraction_limit
+12af91af0a2ee970,Yeth Hound,creature-870,Yeth Hound,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+12ecd07f148e17d9,"Fiendish Monstrous Centipede, Gargantuan",creature-582,Titan Centipede,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+132ccab6dd1268fa,Quasit,creature-97,Quasit,1.0,1.0,0.985477,1.0,0.014523,1.0,1.0,parsing_or_extraction_limit
+13a90b4c48cba0d6,Sprite,creature-3210,Sprite,1.0,1.0,0.970954,1.0,0.029046,1.0,1.0,parsing_or_extraction_limit
+15a5c7a129d5443b,Noble Salamander,creature-3393,Bloody Hands,1.0,1.0,0.984547,1.0,0.015453,1.0,1.0,parsing_or_extraction_limit
+15f10a4be8d550c6,"Monstrous Spider, Medium",creature-4007,Hunting Spider,1.0,1.0,0.970213,1.0,0.029787,1.0,1.0,parsing_or_extraction_limit
+178a163db87526ca,Golden Protector (Celestial Half-Dragon Lammasu),creature-2956,Dragon Turtle,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+18bfdb806df66d57,Nymph,creature-4371,Giant Dragonfly Nymph,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+19ed40fdcfb9274a,Dire Weasel,creature-1364,Weasel,1.0,1.0,0.965686,1.0,0.034314,1.0,1.0,parsing_or_extraction_limit
+1aa2b2ae2e83636f,"Animated Object, Huge",creature-4059,Animated Furnace,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+1b4797bf20bd67e4,Stirge,creature-4136,Tidepool Dragonet,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+1bf8ddf68c866165,Sphinx,creature-3205,Sphinx,1.0,1.0,0.97619,1.0,0.02381,1.0,1.0,parsing_or_extraction_limit
+1cfef00c8a13656f,"Werebear, Hybrid Form",creature-3237,Werebear,1.0,1.0,0.967742,1.0,0.032258,1.0,1.0,parsing_or_extraction_limit
+1d64d6322bf74dfe,Nalfeshnee,creature-602,Nalfeshnee,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+1d76ca4df8fab2da,"Animated Object, Tiny",creature-4684,Animated Axe,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+1dcdf1eb0ac6295d,Harpy,creature-3046,Harpy,1.0,1.0,0.9825,1.0,0.0175,1.0,1.0,parsing_or_extraction_limit
+1e12d33e6c49ad8b,Celestial Giant Fire Beetle,creature-2853,Giant Stag Beetle,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+1e7f5a69d0441e6c,Storm Giant,creature-225,Storm Giant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+1ea420b458e3241c,"Snake, Huge Viper",creature-3875,Viper Bat,1.0,1.0,0.980282,1.0,0.019718,1.0,1.0,parsing_or_extraction_limit
+1f00d8441c6cc3af,Magma Mephit,creature-1913,Waldgeist,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+203f7c852576a30e,"Animated Object, Gargantuan",creature-3899,Animated Army,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+204e0839f28aacac,Androsphinx,creature-3205,Sphinx,1.0,1.0,0.97619,1.0,0.02381,1.0,1.0,parsing_or_extraction_limit
+207299092c96e750,Otyugh,creature-327,Otyugh,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+20fe7df643caaf08,Six-Headed Hydra,creature-3064,Hydra,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+210f52d090ebb416,"Weretiger, Hybrid Form",creature-3238,Weretiger,1.0,1.0,0.980282,1.0,0.019718,1.0,1.0,parsing_or_extraction_limit
+2139bfed5b99581c,"Fiendish Monstrous Centipede, Huge",creature-582,Titan Centipede,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+21a6c1f05c0cbf1c,Demon,creature-2018,Xulgath Demon-Caller,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+21c07e21c9a1dc4e,Crocodile,creature-2887,Crocodile,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+21cf04ea7f3b46cc,"Fiendish Monstrous Centipede, Colossal",creature-582,Titan Centipede,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+21ff233efaea16b8,"Air Elemental, Huge",creature-2976,Elemental Hurricane,1.0,1.0,0.97971,1.0,0.02029,1.0,1.0,parsing_or_extraction_limit
+2263f40967b3af6a,"Monstrous Centipede, Huge",creature-2876,Centipede Swarm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+22808c00640cc713,Fiendish Creature,creature-3361,Fiendish Flock,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+22d8f696c429cf32,Nixie,creature-4489,Nixie,1.0,1.0,0.972441,1.0,0.027559,1.0,1.0,parsing_or_extraction_limit
+2306b636fa1a0d06,"Dwarf, 1st-Level Warrior",creature-2857,Boggard Warrior,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+232236837dbf2237,"Werewolf, Human Form",creature-3236,Werewolf,1.0,1.0,0.979228,1.0,0.020772,1.0,1.0,parsing_or_extraction_limit
+23a748b2a918cb42,Wyvern,creature-2961,Wyvern,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+23b6b5f4d22221cc,Dragon Turtle,creature-2956,Dragon Turtle,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+23f305b4c1b73ffb,Mohrg,creature-729,Mohrg,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2476ecdc2c17966c,Formian Queen,creature-1672,Formian Queen,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2518357dc56c4c97,"Werewolf, Hybrid Form",creature-3236,Werewolf,1.0,1.0,0.979228,1.0,0.020772,1.0,1.0,parsing_or_extraction_limit
+25d8cb5ef49f8867,Phasm,creature-1354,Umasi,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2604f0f9032aeac2,Ape,creature-3272,Ghost Ape,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+267861a5afa83dd7,"Monstrous Scorpion, Small",creature-795,Cave Scorpion,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2681b058eb58b177,Gynosphinx,creature-3205,Sphinx,1.0,1.0,0.97619,1.0,0.02381,1.0,1.0,parsing_or_extraction_limit
+26aed0f5f3b6c9bd,Formian Myrmarch,creature-5108,Primordial Echo,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+27122ac36682def6,Dire Badger,creature-4276,Badger,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+274b577862acb4c4,Criosphinx,creature-3205,Sphinx,1.0,1.0,0.97619,1.0,0.02381,1.0,1.0,parsing_or_extraction_limit
+2756b2ea7578843a,Elder Xorn,creature-4305,Meladaemon,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2757b46b2670e3cf,Earth Mephit,creature-4867,Arth Wiltur,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2796bd36a1d7de32,Naga,creature-736,Lunar Naga,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+28934d7ff5e67cc9,Hell Hound,creature-3047,Hell Hound,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2935e3f2e51db23d,Wood Elf,creature-2670,Wood Scamp,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2938d45b3b4a8b48,Snake,creature-4553,Sea Snake,1.0,1.0,0.975352,1.0,0.024648,1.0,1.0,parsing_or_extraction_limit
+29ddba26b56dfc3a,"Air Elemental, Medium",creature-2985,Air Scamp,1.0,1.0,0.970588,1.0,0.029412,1.0,1.0,parsing_or_extraction_limit
+2a427796301a15cd,"Giant Ant, Worker",creature-2824,Giant Ant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2ab64d4b6ef6519e,Bodak,creature-573,Bodak,1.0,1.0,0.967667,1.0,0.032333,1.0,1.0,parsing_or_extraction_limit
+2b48b13cbaddaac9,"Water Elemental, Elder",creature-2344,Elder Elemental Tsunami,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2b6a6e195d488c18,"Horse, Light",creature-3060,War Horse,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2b83f97a9bfbaa91,"Wereboar, Hybrid Form",creature-857,Wereboar,1.0,1.0,0.982412,1.0,0.017588,1.0,1.0,parsing_or_extraction_limit
+2bc3a90f1b55893a,"Svirfneblin, 1st-Level Warrior",creature-232,Goblin Warrior,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+2bede77df665d582,Wild Elf,creature-5077,Wild Hunt Hound,1.0,1.0,0.966102,1.0,0.033898,1.0,1.0,parsing_or_extraction_limit
+2dfa958ccd8a73ea,Athach,creature-556,Athach,1.0,1.0,0.984163,1.0,0.015837,1.0,1.0,parsing_or_extraction_limit
+2e511263be3cdb89,Warrior,creature-1427,Biloko Warrior,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+31155c10aebfbc83,Sea Hag,creature-3040,Sea Hag,1.0,1.0,0.961538,1.0,0.038462,1.0,1.0,parsing_or_extraction_limit
+3191267cc7c1b44b,Wraith,creature-3243,Wraith,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+322c3d4e9404f347,"Owl, Giant",creature-2849,Giant Bat,1.0,1.0,0.965854,1.0,0.034146,1.0,1.0,parsing_or_extraction_limit
+3269b8164ae0956e,Drider,creature-207,Drider,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3311550e4b176256,Devil,creature-791,Sandpoint Devil,1.0,1.0,0.970276,1.0,0.029724,1.0,1.0,parsing_or_extraction_limit
+34266f8e41c012c4,"Angel, Planetar",creature-544,Planetar,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3552b528ecc4d4ea,"Snake, Tiny Viper",creature-3200,Viper,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+36cfec9178e8b784,Ettercap,creature-407,Web Lurker,1.0,1.0,0.974453,1.0,0.025547,1.0,1.0,parsing_or_extraction_limit
+376ab7bb91331968,Dire Rat,creature-2076,Vulture Rat,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+376ae275203c86b7,Frost Giant Jarl,creature-3013,Frost Giant,1.0,1.0,0.976667,1.0,0.023333,1.0,1.0,parsing_or_extraction_limit
+3777e2f41b84ea0d,Water Mephit,creature-30,Lantern Archon,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+386b261e3abadc60,Yrthak,creature-3268,Drthak,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3912100e18cf7ec3,"Air Elemental, Greater",creature-2976,Elemental Hurricane,1.0,1.0,0.97971,1.0,0.02029,1.0,1.0,parsing_or_extraction_limit
+3a6fb3ee10219fdd,Homunculus,creature-3056,Homunculus,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3abe0b52ebfdce54,Formian Warrior,creature-1427,Biloko Warrior,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3af6a9df10c52d6b,Dragonne,creature-686,Gorgon,1.0,1.0,0.977273,1.0,0.022727,1.0,1.0,parsing_or_extraction_limit
+3b0662e7bd6e9b31,Allip,creature-4762,Carexilia,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3b118dfc43fa942f,"Giant Ant, Soldier",creature-2824,Giant Ant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3b786f18f45c1775,Weasel,creature-1364,Weasel,1.0,1.0,0.965686,1.0,0.034314,1.0,1.0,parsing_or_extraction_limit
+3bce0d724fdc45c2,Barbed Devil (Hamatula),creature-609,Hamatula,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3bd54687b9827b0f,Mimic,creature-4475,Mimic,1.0,1.0,0.978395,1.0,0.021605,1.0,1.0,parsing_or_extraction_limit
+3bea3101981d8e46,Basilisk,creature-2847,Basilisk,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3c64c9297cff2597,"Earth Elemental, Greater",creature-2980,Elemental Avalanche,1.0,1.0,0.978125,1.0,0.021875,1.0,1.0,parsing_or_extraction_limit
+3c78ded2ea1c6dd4,Leonal,creature-1879,Llorona,1.0,1.0,0.966825,1.0,0.033175,1.0,1.0,parsing_or_extraction_limit
+3d9d3dd201839ac1,"Frost Giant Jarl, 8th-Level Blackguard",creature-2347,Kargstaad's Giant,1.0,1.0,0.980392,1.0,0.019608,1.0,1.0,parsing_or_extraction_limit
+3da2b8f5a06b51dd,Wolverine,creature-862,Wolverine,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3e03b8762eacecdb,Blink Dog,creature-571,Blink Dog,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3e2c7d6430ae0ec8,Ogre Barbarian,creature-1031,Ogre Hurler,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3e82705c25aab245,Will-O’-Wisp,creature-3240,Will-O'-Wisp,1.0,1.0,0.976667,1.0,0.023333,1.0,1.0,parsing_or_extraction_limit
+3e839bd2b64795db,Constrictor Snake,creature-4553,Sea Snake,1.0,1.0,0.975352,1.0,0.024648,1.0,1.0,parsing_or_extraction_limit
+3ed588cb8ad1993a,Rat Swarm,creature-3163,Rat Swarm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+3f24baf0f01538b0,Camel,creature-4291,Camel,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+4056433880e5784a,Elemental,creature-2984,Elemental Inferno,1.0,1.0,0.973783,1.0,0.026217,1.0,1.0,parsing_or_extraction_limit
+4079e9e6b88984fb,Unicorn,creature-3223,Unicorn,1.0,1.0,0.975265,1.0,0.024735,1.0,1.0,parsing_or_extraction_limit
+41ef588795e0634f,"Bear, Brown",creature-2850,Grizzly Bear,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+4242a716696a7977,"Monstrous Spider, Large",creature-3206,Spider Swarm,1.0,1.0,0.970339,1.0,0.029661,1.0,1.0,parsing_or_extraction_limit
+425410eef5d39ab2,Skeleton,creature-4546,Wolf Skeleton,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+425598cb5226ee14,Giant Fire Beetle,creature-2853,Giant Stag Beetle,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+43da23081595ddce,Spectre,creature-812,Specter,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+444498d12cfcfceb,Ooze Mephit,creature-4502,Ostovite,1.0,1.0,0.969432,1.0,0.030568,1.0,1.0,parsing_or_extraction_limit
+447a39f3e0c80725,Gibbering Mouther,creature-227,Gibbering Mouther,1.0,1.0,0.978528,1.0,0.021472,1.0,1.0,parsing_or_extraction_limit
+44d702d0c418a1be,Razor Boar,creature-454,Blood Boar,1.0,1.0,0.977273,1.0,0.022727,1.0,1.0,parsing_or_extraction_limit
+44de3f2dacee716a,Mule,creature-4214,Amelekana,1.0,1.0,0.97619,1.0,0.02381,1.0,1.0,parsing_or_extraction_limit
+45530978f495d905,Eight-Headed Hydra,creature-3064,Hydra,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+4638f82b79664599,Hippogriff,creature-3052,Hippogriff,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+465cafa84c804d2c,Tiger,creature-2867,Tiger,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+46cc5fb0a7f6e9d1,"Werebear, Human Form",creature-3237,Werebear,1.0,1.0,0.967742,1.0,0.032258,1.0,1.0,parsing_or_extraction_limit
+47171a9f889e2039,"Wererat, Dire Rat Form",creature-3235,Wererat,1.0,1.0,0.982716,1.0,0.017284,1.0,1.0,parsing_or_extraction_limit
+4719b0e9e615f217,Phantom Fungus,creature-2676,Pine Pangolin,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+47b80bf724e93642,Dark Naga,creature-306,Dark Naga,1.0,1.0,0.981723,1.0,0.018277,1.0,1.0,parsing_or_extraction_limit
+481668092f3f0141,"Werewolf, Wolf Form",creature-3236,Werewolf,1.0,1.0,0.979228,1.0,0.020772,1.0,1.0,parsing_or_extraction_limit
+492b769c88bfb3be,Giant Wasp,creature-3233,Giant Wasp,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+4a7c42781ed6ee3a,Worker,creature-1670,Formian Worker,1.0,1.0,0.967136,1.0,0.032864,1.0,1.0,parsing_or_extraction_limit
+4b9da289471d271e,"Monstrous Centipede, Gargantuan",creature-582,Titan Centipede,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+4d0bde4945cb75c8,Stone Giant Elders,creature-3012,Stone Giant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+4d567321f6ea5ec5,"Weretiger, Tiger Form",creature-3238,Weretiger,1.0,1.0,0.980282,1.0,0.019718,1.0,1.0,parsing_or_extraction_limit
+4de63a6b1a0d81c0,Bebilith,creature-568,Bebilith,1.0,1.0,0.981627,1.0,0.018373,1.0,1.0,parsing_or_extraction_limit
+4e25e8d746fc5033,Rast,creature-4633,Akashti,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+4e6559e4f13d9a84,"Elf, 1st-Level Warrior",creature-4599,Urdefhan Warrior,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+4f42c799310cac0f,"Bear, Black",creature-566,Black Bear,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+4fa949ea0c54896e,"Pony, War",creature-3059,War Pony,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+50beb96fb8983b96,Dire Tiger,creature-2867,Tiger,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+516f8c8db07b1de8,Shocker Lizard,creature-802,Shocker Lizard,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+536800c3fcb8b5f7,Medusa,creature-3096,Medusa,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+5390964819be37a6,Hyena,creature-3065,Hyena,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+543410fbee7fc5ba,Stone Giant,creature-3012,Stone Giant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+54645cf5ffd8039b,Dust Mephit,creature-4771,Durtik,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+5464d8bd3db8b2dc,Chimera,creature-2879,Chimera,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+54b60410b301ab1b,Porpoise,creature-2665,Ore Louse,1.0,1.0,0.950178,1.0,0.049822,1.0,1.0,parsing_or_extraction_limit
+564c52333c633f9e,Rust Monster,creature-354,Rust Monster,1.0,1.0,0.974638,1.0,0.025362,1.0,1.0,parsing_or_extraction_limit
+56d92df69d50a9a5,Hieracosphinx,creature-1317,Hieracosphinx,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+57652433c96ad7b9,Doppelganger,creature-126,Doppelganger,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+5803c4c74085c0f8,Cat,creature-5002,Cat Sith,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+58e02932ee5f0b80,Dire Ape,creature-3272,Ghost Ape,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+590bd2adb697e462,"Werewolf Lord, Human Form",creature-2317,Tiger Lord,1.0,1.0,0.980822,1.0,0.019178,1.0,1.0,parsing_or_extraction_limit
+5a2a58cf877f9fd7,Ooze,creature-1815,Tar Ooze,1.0,1.0,0.922509,1.0,0.077491,1.0,1.0,parsing_or_extraction_limit
+5a44005fe4d5eabd,Triton,creature-830,Triton,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+5a87d66c27ee6118,Dire Shark,creature-3307,Goblin Shark,1.0,1.0,0.973077,1.0,0.026923,1.0,1.0,parsing_or_extraction_limit
+5c2c3c0ec61e64b4,Halfling,creature-3045,Halfling Troublemaker,1.0,1.0,0.974265,1.0,0.025735,1.0,1.0,parsing_or_extraction_limit
+5ead0d067084e546,Kraken,creature-3075,Kraken,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+5fa44dc4aef8fb74,"Fiendish Monstrous Centipede, Medium",creature-2875,Giant Centipede,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+62b0eb1b5426849d,Choker,creature-583,Choker,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+62dd1528614e4fe1,Griffon,creature-3034,Griffon,1.0,1.0,0.982544,1.0,0.017456,1.0,1.0,parsing_or_extraction_limit
+6303fa17626797b7,Minor Xorn,creature-3312,Mirror Wolf,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+63208e5aa9eb0ed0,Phase Spider,creature-4398,Ether Spider,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+650b98e3bca295ff,Aranea,creature-3676,Trained Bat,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+662c7ea5e3b6bd52,Fiendish Dire Rat,creature-2076,Vulture Rat,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+66378cf7cb4dee1b,Boar,creature-2854,Boar,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+66c25bd57d21f056,Zelekhut,creature-537,Zelekhut,1.0,1.0,0.97491,1.0,0.02509,1.0,1.0,parsing_or_extraction_limit
+674dfecc92fcee5c,"Nightmare, Cauchemar",creature-3105,Nightmare,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+67a9a3a87ae06613,"Aboleth Mage, 10th-Level Wizard",creature-975,Children Of Mhar,1.0,1.0,0.978193,1.0,0.021807,1.0,1.0,parsing_or_extraction_limit
+67ba8a3a13378aa1,Leopard,creature-2865,Leopard,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+69c5c101404566c6,Whale,creature-4913,Clockwork Whale,1.0,1.0,0.935385,1.0,0.064615,1.0,1.0,parsing_or_extraction_limit
+69d18d3284a145d5,Hound Archon Hero,creature-551,Hound Archon,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+69e637293703efb7,Digester,creature-2846,Barghest,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+6b062f442f18b51e,Rhinoceros,creature-3168,Rhinoceros,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+6b11f5f05b727c7a,Elephant,creature-2993,Elephant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+6b688d79c474fee6,Spider Swarm,creature-4981,Dream Spider,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+6dfa7b10f2d1d53f,Juvenile Arrowhawk,creature-1427,Biloko Warrior,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+6e688787a7e08f4b,"Monstrous Scorpion, Huge",creature-3176,Scorpion Swarm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+6f11ef20ac9e3993,Horse,creature-3058,Riding Horse,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+6f353212e72b3e37,Toad,creature-3274,Stonefish,1.0,1.0,0.979104,1.0,0.020896,1.0,1.0,parsing_or_extraction_limit
+6f4f828b2a3742a8,Badger,creature-4276,Badger,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+70b2e6c252ce14f1,Cloud Giant,creature-3015,Cloud Giant,1.0,1.0,0.965602,1.0,0.034398,1.0,1.0,parsing_or_extraction_limit
+713220a45507f7a3,Dire Bear,creature-3273,Mist Bear,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+7184a1ba1510f53a,Eagle,creature-2968,Eagle,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+71f36a7b3caad77e,Titan,creature-4582,Thanatotic Titan,1.0,1.0,0.985597,1.0,0.014403,1.0,1.0,parsing_or_extraction_limit
+7344347759610280,Sahuagin,creature-3040,Sea Hag,1.0,1.0,0.961538,1.0,0.038462,1.0,1.0,parsing_or_extraction_limit
+73e3258ab4e5ae3e,"Shark, Huge",creature-3307,Goblin Shark,1.0,1.0,0.973077,1.0,0.026923,1.0,1.0,parsing_or_extraction_limit
+74ded1eaa867d783,"Fiendish Monstrous Centipede, Large",creature-2876,Centipede Swarm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+7537e41d5838c506,Harpy Archer,creature-3046,Harpy,1.0,1.0,0.9825,1.0,0.0175,1.0,1.0,parsing_or_extraction_limit
+75420060f40cf8fc,Pyrohydra,creature-3734,Phytohydra,1.0,1.0,0.977707,1.0,0.022293,1.0,1.0,parsing_or_extraction_limit
+762c155666d4afad,"Monstrous Centipede, Medium",creature-2875,Giant Centipede,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+76317dcc9d704579,Aasimar,creature-333,Aasimar Redeemer,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+76bbe97880f872bf,Angel,creature-4886,Carrion Angel,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+76d21ca67d501c99,"Monstrous Spider, Colossal",creature-3209,Goliath Spider,1.0,1.0,0.971193,1.0,0.028807,1.0,1.0,parsing_or_extraction_limit
+77227517aae18cc2,"Monstrous Spider, Gargantuan",creature-3209,Goliath Spider,1.0,1.0,0.971193,1.0,0.028807,1.0,1.0,parsing_or_extraction_limit
+7736bc182999bca1,Bat,creature-3285,Stony Bat,1.0,1.0,0.975089,1.0,0.024911,1.0,1.0,parsing_or_extraction_limit
+7752c1e2d5746051,Centipede Swarm,creature-2695,Bloodseeker Swarm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+77c06e37bc091b00,"Monstrous Scorpion, Medium",creature-795,Cave Scorpion,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+77e1223aa0c1710c,"Earth Elemental, Large",creature-2980,Elemental Avalanche,1.0,1.0,0.978125,1.0,0.021875,1.0,1.0,parsing_or_extraction_limit
+78bb02a1506ef6a4,Ankheg,creature-2822,Ankhrav,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+78bb2282335bd0c2,Shield Guardian,creature-2576,Guardian Aluum,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+7a5563aa2460703d,Grick,creature-2478,Grick,1.0,1.0,0.966346,1.0,0.033654,1.0,1.0,parsing_or_extraction_limit
+7b42bf3e88923c98,Magmin,creature-2644,Metal Scamp,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+7bfc9f7626e406d5,"Fire Elemental, Medium",creature-4387,Filth Fire,1.0,1.0,0.977707,1.0,0.022293,1.0,1.0,parsing_or_extraction_limit
+7cea99cf22857628,Frost Giant,creature-3013,Frost Giant,1.0,1.0,0.976667,1.0,0.023333,1.0,1.0,parsing_or_extraction_limit
+7da13950c3593de0,Cauchemar,creature-3156,Augnagar,1.0,1.0,0.984581,1.0,0.015419,1.0,1.0,parsing_or_extraction_limit
+7e38daa6300aa80e,Pseudodragon,creature-4135,Pearl Dragonet,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+7f7d92134ec194aa,Mummy,creature-1885,Ice Mummy,1.0,1.0,0.984305,1.0,0.015695,1.0,1.0,parsing_or_extraction_limit
+8118a84b8ef056e3,"Eagle, Giant",creature-2969,Giant Eagle,1.0,1.0,0.966507,1.0,0.033493,1.0,1.0,parsing_or_extraction_limit
+811a045326fd2f26,"Warhorse, Heavy",creature-3060,War Horse,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8165a7f7130d26ff,"Wererat, Hybrid Form",creature-3235,Wererat,1.0,1.0,0.982716,1.0,0.017284,1.0,1.0,parsing_or_extraction_limit
+817b0722b9c92d20,Pony,creature-3059,War Pony,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+82a132f78e53dd14,"Monstrous Centipede, Large",creature-2876,Centipede Swarm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+83094360caa7600d,Lizard,creature-802,Shocker Lizard,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8437837a17c915af,"Horse, Heavy",creature-3060,War Horse,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+883eb9079feebe75,"Snake, Large Viper",creature-3200,Viper,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+88c3add41f2ef76c,"Monstrous Spider, Small",creature-4981,Dream Spider,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+88f66137a96d672b,Celestial Porpoise,creature-1268,Giant Porcupine,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8913e44257c2ab04,Zombie,creature-2041,Zombie Hound,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+892e6efa5948ebc5,Kobold,creature-1032,Kobold Tunnelrunner,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8a6a4c7cadc88030,"Werewolf Lord, Dire Wolf Form",creature-5029,Hungersome Wolf,1.0,1.0,0.951049,1.0,0.048951,1.0,1.0,parsing_or_extraction_limit
+8a9259243f86ec45,Lantern Archon,creature-30,Lantern Archon,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8b17dbe1b68d5c0c,Roc,creature-3170,Roc,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8b648947172402bf,Destrachan,creature-605,Destrachan,1.0,1.0,0.966825,1.0,0.033175,1.0,1.0,parsing_or_extraction_limit
+8b834ce0705ed0cc,Cockatrice,creature-2883,Cockatrice,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8c16b26849dbbf9f,"Monstrous Scorpion, Tiny",creature-795,Cave Scorpion,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8c9b59cd6f347586,Roper,creature-353,Roper,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8cd66b494808dd16,"Monstrous Centipede, Colossal",creature-582,Titan Centipede,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8e6e6a967f2e9c32,Treant,creature-2831,Arboreal Regent,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8f7e720690082ce3,Swarm,creature-4495,Amoeba Swarm,1.0,1.0,0.959064,1.0,0.040936,1.0,1.0,parsing_or_extraction_limit
+8f8bc888ed5803c1,Nine-Headed Hydra,creature-3064,Hydra,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+8fbc90ff3499526c,Adult Arrowhawk,creature-4882,Vault Bat,1.0,1.0,0.975945,1.0,0.024055,1.0,1.0,parsing_or_extraction_limit
+9021f4da9386e64d,"Water Elemental, Greater",creature-1009,"Elemental Vessel, Water",1.0,1.0,0.979228,1.0,0.020772,1.0,1.0,parsing_or_extraction_limit
+903c4115976a62b0,Dire Animal,creature-3242,Dire Wolf,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+91d7fcf653de607e,Twelve-Headed Hydra,creature-3064,Hydra,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+92e73714355a99ad,Squid,creature-819,Vampire Squid,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+92ea1d1e32e93602,Greater Shadow,creature-3187,Greater Shadow,1.0,1.0,0.973978,1.0,0.026022,1.0,1.0,parsing_or_extraction_limit
+93f0462aacf1c074,Bulette,creature-61,Bulette,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+95116b3a1a14ff8d,Svirfneblin,creature-3340,Asmerelli,1.0,1.0,0.984375,1.0,0.015625,1.0,1.0,parsing_or_extraction_limit
+95e258d9e8b5df59,"Monstrous Centipede, Small",creature-2875,Giant Centipede,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+96e44596f3aaf8c2,Hobgoblin,creature-3055,Hobgoblin General,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+96f6b1ec3662d990,Forest Gnome,creature-4145,Forest Archdragon,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+970b40a58eee9d10,Manta Ray,creature-786,Manta Ray,1.0,1.0,0.938596,1.0,0.061404,1.0,1.0,parsing_or_extraction_limit
+98377df6b3c87e33,Nightmare,creature-3105,Nightmare,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+98860dfa7d6b42af,Chain Devil (Kyton),creature-791,Sandpoint Devil,1.0,1.0,0.970276,1.0,0.029724,1.0,1.0,parsing_or_extraction_limit
+999408b80f169b45,Scorpionfolk,creature-686,Gorgon,1.0,1.0,0.977273,1.0,0.022727,1.0,1.0,parsing_or_extraction_limit
+999bdc40d04a881d,Ogre,creature-3118,Ogre Warrior,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+9a1fb437440580f4,"Celestial Charger, 7th-Level Cleric",creature-4804,Greater Hellcat,1.0,1.0,0.985447,1.0,0.014553,1.0,1.0,parsing_or_extraction_limit
+9a8712475a97b300,Trumpet Archon,creature-552,Trumpet Archon,1.0,1.0,0.96875,1.0,0.03125,1.0,1.0,parsing_or_extraction_limit
+9b8867e63bbc7e05,"Ogre, 4th-Level Barbarian",creature-1031,Ogre Hurler,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+9b91de38000a2058,"Lizard, Monitor",creature-3088,Giant Monitor Lizard,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+9bbce7ca5358a0eb,Eleven-Headed Hydra,creature-3064,Hydra,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+9c0eeeb898880537,Tyrannosaurus,creature-2923,Tyrannosaurus,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+9cca3ae586cae313,Hellcat (Bezekira),creature-4437,Hellcat,1.0,1.0,0.984234,1.0,0.015766,1.0,1.0,parsing_or_extraction_limit
+9d426aa9e259fd29,Thoqqua,creature-2185,Thoqqua,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+9d91575a682b4b54,"Snake, Medium Viper",creature-3200,Viper,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+9e49a5eb22ef6740,Hill Giant,creature-220,Hill Giant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+9f2923b7ca11a829,Juvenile Tojanida,creature-4564,Cunning Fox,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+9ff036fc8e8c7064,Bat Swarm,creature-3285,Stony Bat,1.0,1.0,0.975089,1.0,0.024911,1.0,1.0,parsing_or_extraction_limit
+a013590311b96a83,Succubus,creature-2897,Succubus,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+a04d4d4afd30ce39,Hill Giant Dire Wereboar Dire Boar Form,creature-220,Hill Giant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+a07c6ab59e93e253,Bone Devil (Osyluth),creature-608,Osyluth,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+a1a1a322a1a27d0b,Ettin,creature-204,Ettin,1.0,1.0,0.972332,1.0,0.027668,1.0,1.0,parsing_or_extraction_limit
+a1b48646c4afed42,Gray Render,creature-2704,Gray Worm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+a2e981b65eb128ca,"Drow, 1st-Level Warrior",creature-1386,Drow Hunter,1.0,1.0,0.976027,1.0,0.023973,1.0,1.0,parsing_or_extraction_limit
+a3aa18c363116273,"Fire Elemental, Large",creature-2984,Elemental Inferno,1.0,1.0,0.973783,1.0,0.026217,1.0,1.0,parsing_or_extraction_limit
+a46a386ca1413854,Cheetah,creature-3695,Chetamog,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+a516b57ab63e38bb,Elder Tojanida,creature-594,Derghodaemon,1.0,1.0,0.983333,1.0,0.016667,1.0,1.0,parsing_or_extraction_limit
+a5f8a389fa85eae4,Grig,creature-390,Grig,1.0,1.0,0.979943,1.0,0.020057,1.0,1.0,parsing_or_extraction_limit
+a60c0ee60d4b1127,Drow,creature-165,Drow Fighter,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+a643192eafc450dc,"Snake, Small Viper",creature-3200,Viper,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+a672d57a851ee951,"Crocodile, Giant",creature-2887,Crocodile,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+a7fe748f6702000a,"Monstrous Scorpion, Colossal",creature-796,Black Scorpion,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+a8e5e09072e8d3ab,"Werebear, Bear Form",creature-3237,Werebear,1.0,1.0,0.967742,1.0,0.032258,1.0,1.0,parsing_or_extraction_limit
+a9d77c2d556aa902,Howler,creature-3829,Stelemora,1.0,1.0,0.976667,1.0,0.023333,1.0,1.0,parsing_or_extraction_limit
+aa78296563d354b2,"Monstrous Centipede, Tiny",creature-2875,Giant Centipede,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+aaa0409abb1e35c7,Goblin,creature-234,Goblin Pyro,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+aab97e7277b969a0,"Wereboar, Boar Form",creature-857,Wereboar,1.0,1.0,0.982412,1.0,0.017588,1.0,1.0,parsing_or_extraction_limit
+abefbc22838064ad,"Animated Object, Medium",creature-2820,Animated Statue,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ac0ce72ac8c78389,Adult Tojanida,creature-2026,Ulthadar,1.0,1.0,0.974074,1.0,0.025926,1.0,1.0,parsing_or_extraction_limit
+ac2d1e2a1fa449ee,Spirit Naga,creature-737,Spirit Naga,1.0,1.0,0.980282,1.0,0.019718,1.0,1.0,parsing_or_extraction_limit
+ac56f5e9bffbd428,Celestial Dog,creature-2924,Guard Dog,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ac65bf5bd17be49c,Night Hag,creature-257,Night Hag,1.0,1.0,0.970339,1.0,0.029661,1.0,1.0,parsing_or_extraction_limit
+ac92de192304b079,Ghost,creature-4406,Hungry Ghost,1.0,1.0,0.982456,1.0,0.017544,1.0,1.0,parsing_or_extraction_limit
+ad22f12a5efe0b93,Megaraptor,creature-2202,Megaloceros,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ad4cf53b70f8bac2,Owl,creature-4238,Stone-Breasted Owl,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ad7b336fa0489dea,Seven-Headed Hydra,creature-3064,Hydra,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ae614c9304a4c1e9,Lycanthrope,creature-2114,Xulgath Roughrider,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+aeef8383dcd59832,Mountain Dwarf,creature-3121,Mountain Oni,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+af0c838c2e33782b,"Monstrous Scorpion, Large",creature-3176,Scorpion Swarm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+afec12a724eef116,"Earth Elemental, Elder",creature-2344,Elder Elemental Tsunami,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+b01240c323e1172d,Ravid,creature-2542,Zridi,1.0,1.0,0.986641,1.0,0.013359,1.0,1.0,parsing_or_extraction_limit
+b039f6afca9b3081,Aboleth,creature-2,Alghollthu Master,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+b4e73b1bc117b800,Baleen Whale,creature-3969,Gale Frenzy,1.0,1.0,0.953846,1.0,0.046154,1.0,1.0,parsing_or_extraction_limit
+b531a7c52c5f771a,Water Naga,creature-306,Dark Naga,1.0,1.0,0.981723,1.0,0.018277,1.0,1.0,parsing_or_extraction_limit
+b53c5bf31a122f45,"Monstrous Spider, Huge",creature-4562,Ogre Spider,1.0,1.0,0.965517,1.0,0.034483,1.0,1.0,parsing_or_extraction_limit
+b5469660351b8eee,"Bear, Polar",creature-567,Polar Bear,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+b617b493a61be763,Golden Protector,creature-718,Leucrotta,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+b626ae9a642a5131,Skum,creature-3,Skum,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+b64ca1c2b42dcc2d,Fungus,creature-853,Violet Fungus,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+b7065d4282f0a12d,Average Salamander,creature-3986,Vengeful Shade,1.0,1.0,0.947103,1.0,0.052897,1.0,1.0,parsing_or_extraction_limit
+b8030c0e1539251b,"Dog, Riding",creature-2925,Riding Dog,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+b8d79a0dbeec84b3,Octopus,creature-745,Reef Octopus,1.0,1.0,0.981723,1.0,0.018277,1.0,1.0,parsing_or_extraction_limit
+b9e6173ced305860,Locust Swarm,creature-2695,Bloodseeker Swarm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ba266d8ae8479c81,Kapoacinth,creature-2060,Kapoacinth,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ba36d0302baec47e,Greater Barghest,creature-43,Greater Barghest,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+bb0cd6438f3cb4b8,Kolyarut,creature-10,Kolyarut,1.0,1.0,0.979167,1.0,0.020833,1.0,1.0,parsing_or_extraction_limit
+bc2b8fe1c967d97a,Chuul,creature-81,Chuul,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+bd0cd7f81ab31b0f,Vargouille,creature-2477,Vargouille,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+be7515ae19ad2e8e,Assassin Vine,creature-555,Assassin Vine,1.0,1.0,0.947368,1.0,0.052632,1.0,1.0,parsing_or_extraction_limit
+bff2e65b971a7638,Formian Worker,creature-1670,Formian Worker,1.0,1.0,0.967136,1.0,0.032864,1.0,1.0,parsing_or_extraction_limit
+c09533002a34ef9c,Lizardfolk,creature-2271,Lizardfolk Warrior,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+c19176857350ab07,Retriever,creature-2599,Grand Defender,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+c1a4b09d37181bd7,Spider Eater,creature-2227,Chew Spider,1.0,1.0,0.972549,1.0,0.027451,1.0,1.0,parsing_or_extraction_limit
+c1aa93405b6defce,Grimlock,creature-731,Morlock,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+c1b10bcda5e8301d,"Harpy Archer, 7th-Level Fighter",creature-3046,Harpy,1.0,1.0,0.9825,1.0,0.0175,1.0,1.0,parsing_or_extraction_limit
+c2113a4494fc4e3e,Hill Giant Dire Wereboar Giant Form,creature-220,Hill Giant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+c2131c173ee680f9,Deep Dwarf,creature-4314,Deep One,1.0,1.0,0.950704,1.0,0.049296,1.0,1.0,parsing_or_extraction_limit
+c218ab4997858c3f,Fire Mephit,creature-3825,Mirmicette,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+c2576b050d480b9a,Wight,creature-3239,Wight,1.0,1.0,0.982801,1.0,0.017199,1.0,1.0,parsing_or_extraction_limit
+c28c36164390fe93,Fire Giant,creature-3014,Fire Giant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+c290231ab5908678,Dire Lion,creature-2866,Lion,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+c48e1f6648917b7f,"Monstrous Scorpion, Gargantuan",creature-796,Black Scorpion,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+c57ffa730aa9cb10,Marut,creature-538,Marut,1.0,1.0,0.97971,1.0,0.02029,1.0,1.0,parsing_or_extraction_limit
+c5a8c8db59a85458,Air Mephit,creature-3825,Mirmicette,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+c7acc7c3cda58682,Girallon,creature-435,Grauladon,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+c7b565cfbe482289,Belker,creature-648,Belker,1.0,1.0,0.94697,1.0,0.05303,1.0,1.0,parsing_or_extraction_limit
+c7e78bf513aa9de8,Lacedon,creature-1865,Lacedon,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+c8e404c8c597cb33,Giant Stag Beetle,creature-2853,Giant Stag Beetle,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ca32e452f5243ae4,Giant,creature-678,Wood Giant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+cac559439a8ef72d,Dinosaur,creature-3945,Xulgath Dinosaur Cavalry,1.0,1.0,0.968889,1.0,0.031111,1.0,1.0,parsing_or_extraction_limit
+cbd9b626cdace0b1,Salt Mephit,creature-527,Gahlepod,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+cccd24003ce6a1e2,Dryad,creature-3112,Dryad,1.0,1.0,0.977049,1.0,0.022951,1.0,1.0,parsing_or_extraction_limit
+cd244f536d3d060c,Deep Halfling,creature-4314,Deep One,1.0,1.0,0.950704,1.0,0.049296,1.0,1.0,parsing_or_extraction_limit
+cd64b955569ec3fc,Five-Headed Hydra,creature-3064,Hydra,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+cdc2550132710567,Ghast,creature-219,Ghast,1.0,1.0,0.984881,1.0,0.015119,1.0,1.0,parsing_or_extraction_limit
+cde16d96bd24162d,Shrieker,creature-3906,Charau-Ka Shrieker Crew,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ce1aa1f8b7d048a3,Darkmantle,creature-2180,Darkmantle,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+cecd1aed83a81d01,Violet Fungus,creature-853,Violet Fungus,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+d1c2cb18dac064b8,Triceratops,creature-2921,Triceratops,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+d210a2de449dc60b,Centaur,creature-76,Centaur,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+d21be86f4fcf2eaa,Devourer,creature-612,Devourer,1.0,1.0,0.979412,1.0,0.020588,1.0,1.0,parsing_or_extraction_limit
+d3285cd8f90ac543,Manticore,creature-3093,Manticore,1.0,1.0,0.974729,1.0,0.025271,1.0,1.0,parsing_or_extraction_limit
+d456d6a740e8e435,Krenshar,creature-3324,Wereshark,1.0,1.0,0.96401,1.0,0.03599,1.0,1.0,parsing_or_extraction_limit
+d4596289b9ccf44c,"Fire Elemental, Greater",creature-2984,Elemental Inferno,1.0,1.0,0.973783,1.0,0.026217,1.0,1.0,parsing_or_extraction_limit
+d498b768f32d9bf3,Donkey,creature-4227,Gokeki,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+d4a4e3e8669f7250,Hound Archon,creature-551,Hound Archon,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+d4ff3b7bfc646639,Dire Bat,creature-2849,Giant Bat,1.0,1.0,0.965854,1.0,0.034146,1.0,1.0,parsing_or_extraction_limit
+d5de694f1fef7fea,"Fire Elemental, Huge",creature-2984,Elemental Inferno,1.0,1.0,0.973783,1.0,0.026217,1.0,1.0,parsing_or_extraction_limit
+d5ff70ab596c30df,Hellwasp Swarm,creature-2695,Bloodseeker Swarm,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+d6d3777d94bbbf02,"Octopus, Giant",creature-3115,Giant Octopus,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+d745203d4bba125e,Vampire,creature-3224,Vampire Servitor,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+d79ca433de9a974b,"Water Elemental, Large",creature-2992,Elemental Tsunami,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+d7ba3005b6ef8885,Gray Ooze,creature-753,Gray Ooze,1.0,1.0,0.969828,1.0,0.030172,1.0,1.0,parsing_or_extraction_limit
+d7ce7b32bd5d7dfd,Merfolk,creature-3097,Merfolk Warrior,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+d907532df48db4f8,Nightwalker,creature-1248,Nightmarchers,1.0,1.0,0.955272,1.0,0.044728,1.0,1.0,parsing_or_extraction_limit
+d92d9e5026ed28fd,Celestial Badger,creature-4276,Badger,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+da0358acfebedc6a,Imp,creature-3067,Imp,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+da18efe1ab2f2c75,Avoral,creature-3738,Azarpal,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+da28e93ca2974464,Hawk,creature-2973,Zephyr Hawk,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+daab56bbd98f76af,Balor,creature-104,Balor,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+db7fc07dd367110f,Giant Bee,creature-1609,Giant Worker Bee,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+dbbf4032048e3d6b,Gargoyle,creature-3001,Gargoyle,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+dc4132ad40917a31,Lich,creature-3082,Lich,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+dc83622c8c44abe1,"Shark, Large",creature-3307,Goblin Shark,1.0,1.0,0.973077,1.0,0.026923,1.0,1.0,parsing_or_extraction_limit
+ddc08349fed6cb88,Dire Wolverine,creature-862,Wolverine,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ddddaf6e0377a869,Lamia,creature-3077,Lamia,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+de233b66fdc2d0eb,Nightwing,creature-2151,Ancient Skaveling,1.0,1.0,0.969432,1.0,0.030568,1.0,1.0,parsing_or_extraction_limit
+df0cfbdbceb5fab8,Orca,creature-2927,Orca,1.0,1.0,0.970954,1.0,0.029046,1.0,1.0,parsing_or_extraction_limit
+e00194d38ad9e211,"Animated Object, Small",creature-2762,Animated Kite,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+e01666602ac5daf2,Erinyes,creature-4971,Erinys,1.0,1.0,0.983568,1.0,0.016432,1.0,1.0,parsing_or_extraction_limit
+e031a003041abace,"Air Elemental, Elder",creature-2344,Elder Elemental Tsunami,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+e0561ae2d7f0053f,Djinni,creature-2376,Fionn,1.0,1.0,0.971944,1.0,0.028056,1.0,1.0,parsing_or_extraction_limit
+e0bea39632f57557,Ghaele,creature-37,Ghaele,1.0,1.0,0.984649,1.0,0.015351,1.0,1.0,parsing_or_extraction_limit
+e36045ba50926841,Deinonychus,creature-2916,Deinonychus,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+e4fe96632226e086,Cachalot Whale,creature-3761,Aurochs Herd,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+e737b05db80140fb,Flamebrother Salamander,creature-3689,Lloyd The Leaper,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+e73c0aae5e9e921c,Derro,creature-3859,Dero Punk,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+e7b417eb967fe0e3,Lion,creature-2866,Lion,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+e8b01b5325af3b8c,"Giant Ant, Queen",creature-2824,Giant Ant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+e9d7b97393beb9e1,Giant Bombardier Beetle,creature-2853,Giant Stag Beetle,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ead864c35bd9be28,Dire Wolf,creature-3242,Dire Wolf,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ebaefe889991ece2,Ogre Mage,creature-3702,Ogre Bully,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ebdc6ae945177041,Owlbear,creature-328,Owlbear,1.0,1.0,0.98017,1.0,0.01983,1.0,1.0,parsing_or_extraction_limit
+ebeb86bba1e83bd9,Ten-Headed Hydra,creature-3064,Hydra,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ee3e7016dbaf35f0,Formian Taskmaster,creature-3405,Immortal Trickster,1.0,1.0,0.985043,1.0,0.014957,1.0,1.0,parsing_or_extraction_limit
+ee44d5d0bddb7d11,Pegasus,creature-3134,Pegasus,1.0,1.0,0.973282,1.0,0.026718,1.0,1.0,parsing_or_extraction_limit
+ee65881829c8595d,Ethereal Marauder,creature-4398,Ether Spider,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ee9d1d1cbbd74ca6,Sea Cat,creature-641,Sea Drake,1.0,1.0,0.981959,1.0,0.018041,1.0,1.0,parsing_or_extraction_limit
+eec0ac35dad61e95,Shadow Mastiff,creature-5055,Shadow Collector,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+eec3943f73c1c2c6,"Animated Object, Large",creature-4765,Animated Wardrobe,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+eef4f361c13b7e73,Dire Boar,creature-2854,Boar,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f06ec51ef0967619,Remorhaz,creature-351,Remorhaz,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f126ec5bb1be75f3,"Angel, Solar",creature-545,Solar,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f1686929e411a77f,Satyr,creature-3173,Satyr,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f202143b185aa5db,Giant Praying Mantis,creature-3094,Giant Mantis,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f29e90eb581e5456,"Wererat, Human Form",creature-3235,Wererat,1.0,1.0,0.982716,1.0,0.017284,1.0,1.0,parsing_or_extraction_limit
+f41c43b92b7541f2,Lammasu,creature-3077,Lamia,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f4203b1d22f91078,Nightcrawler,creature-1248,Nightmarchers,1.0,1.0,0.955272,1.0,0.044728,1.0,1.0,parsing_or_extraction_limit
+f424a10385937362,Hill Giant Dire Wereboar Hybrid Boar Form,creature-220,Hill Giant,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f43b4bde2abe3f1a,Mummy Lord,creature-1884,Decrepit Mummy,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f5a729342933cff8,Rat,creature-3162,Giant Rat,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f5a91b687b88df80,Janni,creature-5026,Bannik,1.0,1.0,0.979228,1.0,0.020772,1.0,1.0,parsing_or_extraction_limit
+f5f95bd2988f4c40,Elasmosaurus,creature-4377,Elasmosaurus,1.0,1.0,0.975524,1.0,0.024476,1.0,1.0,parsing_or_extraction_limit
+f609dcf6c3c65583,"Earth Elemental, Huge",creature-2980,Elemental Avalanche,1.0,1.0,0.978125,1.0,0.021875,1.0,1.0,parsing_or_extraction_limit
+f631c0983fa8d105,Worg,creature-3230,Warg,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f6de329ba7d06c3c,Chaos Beast,creature-3136,Phantom Beast,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f6dfe05c93dcf3d8,"Werewolf Lord, Hybrid Form",creature-2317,Tiger Lord,1.0,1.0,0.980822,1.0,0.019178,1.0,1.0,parsing_or_extraction_limit
+f74ced4e9e5c8c50,Achaierai,creature-5050,Remacera,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f979a409043c35f4,Monkey,creature-1231,Monkey,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+f983cf6b3d9899fd,Azer,creature-2834,Aesra,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+fa3281dbb6bfb8e9,Abyssal Greater Basilisk,creature-4804,Greater Hellcat,1.0,1.0,0.985447,1.0,0.014553,1.0,1.0,parsing_or_extraction_limit
+fb9fc4dc1d04fad3,Pixie,creature-3212,Pixie,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+fbe0b01b01ee3a18,Tallfellow Halfling,creature-3045,Halfling Troublemaker,1.0,1.0,0.974265,1.0,0.025735,1.0,1.0,parsing_or_extraction_limit
+fdccfec0032728ca,Cryohydra,creature-3064,Hydra,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+fe122bab143f4e0d,Bralani,creature-559,Bralani,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+fe2d0801dac5408d,Chromatic Dragons,creature-4909,Chromatic Ooze,1.0,1.0,0.977124,1.0,0.022876,1.0,1.0,parsing_or_extraction_limit
+ff6f40a435af6dfb,"Constrictor Snake, Giant",creature-3203,Giant Anaconda,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
+ff8a91250385d297,"Wereboar, Human Form",creature-857,Wereboar,1.0,1.0,0.982412,1.0,0.017588,1.0,1.0,parsing_or_extraction_limit
+ffed489ed753cf91,Golem,creature-4417,Golem,1.0,1.0,1.0,1.0,0.0,1.0,1.0,parsing_or_extraction_limit
