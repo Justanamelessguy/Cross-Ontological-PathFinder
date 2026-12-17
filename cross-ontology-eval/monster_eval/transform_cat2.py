@@ -141,8 +141,42 @@ def transform_cat2(source: dict[str, Any], *, run_id: str, target_creature_id: s
         parsed = _parse_saves(str(value or ""))
         if all(v is None for v in parsed.values()):
             return unresolved("missing_save_values", {"parsed": parsed})
-        # No PF2e level/dc context in this isolated rule: record parsed source values as unresolved target mapping.
+        # Provisional: mark parsed saves as inferred but unresolved - MVP supports running without full PF2e recalculation
+        targets = []
+        for save_type, bonus in parsed.items():
+            if bonus is not None:
+                tgt = TargetValue(
+                    target_creature_id=target_creature_id,
+                    target_component_id=target_component_id(source["source_component_id"], f"statistics.{save_type}"),
+                    target_field_path=f"statistics.{save_type}",
+                    target_node_type="Statistic",
+                    target_attribute=save_type.replace("fortitude", "fd").replace("reflex", "rd").replace("will", "wd"),  # Mapped to PF2e save types
+                    value=bonus,
+                    value_status=PresenceStatus.INFERRED,
+                    provenance_note=f"Source save bonus mapped provisionally without PF2e formula (requires_level_based_recalculation)",
+                )
+                targets.append(tgt)
+        if targets:
+            return ok_multi(targets, {"status":"inferred_provisional","saved":parsed})
         return unresolved("saves_require_level_based_pf2e_recalculation_rule", {"parsed_source": parsed})
+
+    if rule_id == "AC_TO_PF2E_AC":
+        # Provisional MVP: treat AC as-is with provenance note (D&D AC ≈ PF2E AC for semantic comparison)
+        ac_value = _parse_int(str(value or ""))
+        if ac_value is not None:
+            tgt = TargetValue(
+                target_creature_id=target_creature_id,
+                target_component_id=target_component_id(source["source_component_id"], "statistics.armor_class"),
+                target_field_path="statistics.armor_class",
+                target_node_type="Statistic",
+                target_attribute="armor_class",
+                value=ac_value,
+                value_status=PresenceStatus.INFERRED,
+                provenance_note="D&D35 AC treated as-is for MVP; full PF2e AC recalculation requires expert approval",
+            )
+            return ok_multi([tgt], {"status":"inferred_provisional","ac_value": ac_value})
+        # Fallback: unresolved if no numeric value found
+        return unresolved("missing_armor_class_value")
 
     if rule_id == "SPEED_VALUE_CONVERSION":
         parsed = _parse_speed_value(value)

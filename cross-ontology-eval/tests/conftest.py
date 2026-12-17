@@ -17,6 +17,9 @@ from monster_eval.graph import build_graph  # noqa: E402
 from monster_eval.loader import adapt_pf2e  # noqa: E402
 from monster_eval.normalize import build_ir  # noqa: E402
 
+# Import test modules for auto-discovery
+import tests.test_cat2_transformations  # noqa: F401
+
 
 @pytest.fixture(scope="session")
 def config() -> RunConfig:

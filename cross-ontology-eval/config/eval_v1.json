@@ -58,8 +58,8 @@
       "monster_equivalences/reviewed.json",
       "monster_equivalences_expanded/reviewed.json"
     ],
-    "policy": "best_guess_only",
-    "source": "monster_equivalences_expanded/best_guess.json"
+    "policy": "identical_only",
+    "source": "monster_equivalences_llm/identical_dict.json"
   },
   "parser_version": "1.0.0",
   "paths": {

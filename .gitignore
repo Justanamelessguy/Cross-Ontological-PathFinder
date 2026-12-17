@@ -1,6 +1,45 @@
 # Rohdaten (nicht versionieren)
 monster_data/
 
+# Monster equivalences: Exclude redundant/generated variants, keep only reviewed and final identical pairs
+# Ignore LLM-generated best guesses and intermediate candidates
+monster_equivalences/best_guess.json
+monster_equivalences/candidates.json
+monster_equivalences/surviving_pf2e.json
+monster_equivalences/unmatched.json
+
+# Keep only reviewed.json for curated equivalences
+
+# monster_equivalences_llm: Ignore LLM-generated best guesses and intermediate outputs
+monster_equivalences_llm/llm_best_guess.json
+monster_equivalences_llm/llm_best_guess.jsonl
+monster_equivalences_llm/denied.json
+monster_equivalences_llm/not_identical.json
+
+# Keep identical.json (human-validated list) - version this
+# Note: identical_dict.json is a generated dict version for programmatic use - can be ignored or kept based on needs
+
+# monster_equivalences_expanded: Ignore generated/generated variants
+monster_equivalences_expanded/best_guess.json
+monster_equivalences_expanded/candidates.json
+monster_equivalences_expanded/surviving_pf2e.json
+monster_equivalences_expanded/unmatched.json
+
+# Keep reviewed.json files in each equivalences directory (human-curated only)
+
+# All generated artifacts, test runs, pilot outputs (can be regenerated)
+artifacts/
+docs/
+
+# Test results and cache
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+dist/
+build/
+
 # Python
 __pycache__/
 *.py[cod]
@@ -14,9 +53,14 @@ llm_transform/data/
 llm_transform/logs/*
 !llm_transform/logs/.gitkeep
 
-# Editor / OS
-.vscode/
-.idea/
+# Logs (can be regenerated)
+*.log
+monster_scrape.log
+llm_matching.log
+
+# Temporary files and editor artifacts
 .DS_Store
 Thumbs.db
 ~$*
+.idea/
+.vscode/
